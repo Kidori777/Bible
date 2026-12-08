@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>오늘 밤에 너에게서 너의 혼을? — 영혼의 급사</title>
+<meta name="description" content="예고 없이 찾아오는 죽음, 그리고 예고 없이 닥칠 심판. 부산교회 2구역이 당신을 초대합니다.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="오늘 밤에 너에게서 너의 혼을? — 영혼의 급사">
+<meta property="og:description" content="예고 없이 찾아오는 죽음, 그리고 예고 없이 닥칠 심판. 부산교회 2구역이 당신을 초대합니다.">
+<meta property="og:image" content="%EC%98%A4%EB%8A%98%20%EB%B0%A4%EC%97%90%20%EB%84%88%EC%97%90%EA%B2%8C%EC%84%9C%20%EB%84%88%EC%9D%98%20%ED%98%BC%EC%9D%84%20%EC%98%81%ED%98%BC%EC%9D%98%20%EA%B8%89%EC%82%AC.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700;900&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbf6ee; --card:#ffffff; --ink:#111111; --ink2:#262626;
+  --red:#b01e4a; --red2:#8f1238; --gold:#c8921a; --goldsoft:#fff1d2;
+  --serif:'Noto Serif KR','Noto Serif CJK KR','Batang',serif;
+  --sans:'Noto Sans KR','Noto Sans CJK KR','Malgun Gothic',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box;font-style:normal}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.9;font-size:17px;word-break:keep-all;overflow-x:hidden}
+a{color:inherit}
+
+/* 스크롤 진행 바 */
+#sp{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,var(--red),var(--gold));z-index:100}
+
+/* ===== 첫 화면 (영상) ===== */
+#hero{position:relative;height:100vh;height:100svh;min-height:560px;overflow:hidden;background:radial-gradient(ellipse at 50% 30%,#fffdf8 0%,#f7ecdb 70%,#f1e2c8 100%)}
+#ecg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.stage{position:absolute;left:0;right:0;top:11%;height:36%;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 22px}
+#cap{font-family:var(--serif);font-weight:900;color:var(--ink);font-size:clamp(25px,5.6vw,50px);line-height:1.55;max-width:900px;opacity:0;transform:translateY(18px) scale(.98);transition:opacity .5s ease,transform .6s ease}
+#cap.show{opacity:1;transform:none}
+#tb{position:absolute;left:0;right:0;top:0;bottom:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 22px;opacity:0;pointer-events:none;transition:opacity 1s ease}
+#tb.show{opacity:1}
+#tb .t1{font-family:var(--serif);font-weight:900;color:var(--ink);font-size:clamp(26px,6.2vw,58px);line-height:1.4;transform:translateY(20px);transition:transform 1.1s ease}
+#tb .t2{font-family:var(--serif);font-weight:900;color:var(--red);font-size:clamp(24px,5vw,44px);letter-spacing:.08em;margin-top:8px;transform:translateY(20px);transition:transform 1.4s ease}
+#tb.show .t1,#tb.show .t2{transform:none}
+.flash{position:absolute;inset:0;background:var(--red);opacity:0;pointer-events:none}
+.flash.go{animation:fl .9s ease-out}
+@keyframes fl{0%{opacity:.22}100%{opacity:0}}
+.ctrl{position:absolute;left:0;right:0;bottom:26px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:0 14px;z-index:5}
+.btn{display:inline-flex;align-items:center;gap:8px;font-family:var(--sans);font-weight:700;font-size:15px;line-height:1;padding:13px 18px;border-radius:10px;border:2px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer;text-decoration:none;transition:transform .2s,background .2s,color .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.15)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn.main{background:var(--red);border-color:var(--red);color:#fff}
+.btn.main:hover{background:var(--red2)}
+#hero.done .btn.main{animation:ring 1.8s infinite}
+#hero.done #rp{background:var(--ink);color:#fff}
+@keyframes ring{0%{box-shadow:0 0 0 0 rgba(176,30,74,.55)}70%{box-shadow:0 0 0 16px rgba(176,30,74,0)}100%{box-shadow:0 0 0 0 rgba(176,30,74,0)}}
+#bar{position:absolute;left:0;bottom:0;height:5px;width:0;background:var(--red);z-index:6}
+.hint{position:absolute;left:0;right:0;bottom:84px;text-align:center;font-weight:700;font-size:14px;color:var(--ink);opacity:0;transition:opacity .8s;z-index:4}
+#hero.done .hint{opacity:1}
+.hint span{display:inline-block;animation:bob 1.4s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
+
+/* ===== 본문 공통 ===== */
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+.card{background:var(--card);border-radius:16px;padding:38px 36px;margin:30px 0;box-shadow:0 8px 30px rgba(60,30,10,.09);border-left:7px solid var(--red);position:relative;overflow:hidden}
+.card.blue{border-left-color:var(--gold)}
+.label{font-family:var(--serif);font-weight:900;font-size:22px;color:var(--red);display:block;margin-bottom:14px}
+.lines .ln{display:block;color:var(--ink);font-weight:500;font-size:17px;line-height:1.95}
+.hl{color:var(--red);font-weight:900;font-size:1.12em;background:linear-gradient(transparent 62%,#ffd9a0 62%) no-repeat;background-size:0 100%;transition:background-size 1s ease .7s}
+.in .hl{background-size:100% 100%}
+.verse{margin:26px 0;padding:22px 26px;border-left:6px solid var(--red);background:linear-gradient(90deg,var(--goldsoft),rgba(255,241,210,0));font-family:var(--serif);font-weight:700;border-radius:0 12px 12px 0}
+.verse .ln{font-family:var(--serif);font-weight:700;font-size:18px;line-height:2.05}
+.gap{height:14px}
+
+/* 심전도 구분선 */
+.div{display:block;margin:26px auto;width:min(380px,80%);height:40px;overflow:visible}
+.div path{fill:none;stroke:var(--red);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.8s ease}
+.div.in path{stroke-dashoffset:0}
+
+/* 등장 효과 */
+.js .rv{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s ease}
+.js .rv.in{opacity:1;transform:none}
+.js .lines .ln{opacity:0;transform:translateY(16px);transition:opacity .7s ease var(--d),transform .7s ease var(--d)}
+.js .lines.in .ln{opacity:1;transform:none}
+
+/* 통계 */
+.stat{border-left-color:var(--red)}
+.stat::after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;background:linear-gradient(90deg,var(--red),var(--gold));transform:scaleX(0);transform-origin:left;transition:transform 2.2s ease .4s}
+.stat.in::after{transform:scaleX(1)}
+
+/* 섹션 제목 */
+.sec{margin:60px 0 10px;padding:26px 28px;border-radius:16px;background:linear-gradient(120deg,var(--red2),var(--red) 60%,#d0452b);color:#fff;font-family:var(--serif);font-weight:900;font-size:clamp(21px,3.8vw,28px);line-height:1.5;text-align:center;box-shadow:0 14px 34px rgba(176,30,74,.3);position:relative;overflow:hidden}
+.sec::after{content:"";position:absolute;top:0;bottom:0;width:90px;left:-120px;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-18deg);animation:shine 4.5s ease-in-out infinite}
+@keyframes shine{0%,55%{left:-120px}100%{left:110%}}
+
+/* 단계 바 */
+#steps{position:sticky;top:8px;z-index:40;display:flex;gap:6px;margin:18px 0 6px;padding:8px;background:rgba(255,255,255,.94);border-radius:14px;box-shadow:0 6px 22px rgba(0,0,0,.12)}
+#steps a{flex:1;text-align:center;text-decoration:none;font-weight:700;font-size:14px;line-height:1.3;padding:9px 4px;border-radius:9px;color:var(--ink);background:#f3ebdd;transition:background .3s,color .3s,transform .3s}
+#steps a b{display:block;font-size:15px;font-weight:900}
+#steps a.on{background:var(--red);color:#fff;transform:translateY(-2px)}
+#steps a.past{background:var(--goldsoft)}
+h3.step{font-family:var(--serif);font-weight:900;font-size:clamp(20px,3.6vw,25px);line-height:1.5;color:var(--red);margin:0 0 16px;scroll-margin-top:90px;display:block;position:relative;padding-bottom:12px}
+h3.step::after{content:"";position:absolute;left:0;bottom:0;height:4px;width:0;background:var(--gold);transition:width 1.2s ease .2s}
+h3.step.in::after{width:120px}
+
+/* 기도 */
+.prayer{text-align:center;border:3px solid var(--red);border-left-width:3px;padding:46px 30px}
+.prayer .ico{display:flex;justify-content:center;gap:18px;margin-bottom:18px}
+.prayer .ico svg{width:46px;height:46px}
+.prayer .ico .ht{animation:hb 1.4s ease-in-out infinite;transform-origin:center}
+@keyframes hb{0%,100%{transform:scale(1)}20%{transform:scale(1.18)}40%{transform:scale(1)}60%{transform:scale(1.12)}}
+.prayer .lines .ln{font-size:19px;line-height:2.15;font-weight:500}
+.prayer .lines .ln:first-child{font-family:var(--serif);font-weight:900;font-size:23px;color:var(--red);margin-bottom:6px}
+
+/* ===== 초대장 ===== */
+#invite{margin:70px 0 0;padding:70px 0 90px;background:linear-gradient(180deg,var(--bg) 0%,#f8e6c3 100%);position:relative;overflow:hidden}
+.inv{background:#fff;border-radius:22px;padding:54px 34px 44px;text-align:center;box-shadow:0 20px 60px rgba(120,70,10,.22);border:3px solid var(--gold);position:relative;overflow:hidden}
+.inv::before{content:"";position:absolute;top:0;bottom:0;width:120px;left:-160px;background:linear-gradient(100deg,transparent,rgba(255,226,160,.6),transparent);transform:skewX(-18deg);animation:shine 5s ease-in-out infinite}
+.inv>*{position:relative;z-index:1}
+.inv .church{font-family:var(--serif);font-weight:700;font-size:20px;color:var(--red);letter-spacing:.18em;margin-bottom:8px}
+.inv h2{font-family:var(--serif);font-weight:900;font-size:clamp(34px,8vw,56px);line-height:1.3;color:var(--ink);margin-bottom:26px}
+.inv .msg{display:block;font-size:18px;font-weight:500;line-height:2;color:var(--ink);max-width:620px;margin:0 auto 12px}
+.info{display:grid;grid-template-columns:1fr;gap:12px;margin:34px auto 30px;max-width:560px;text-align:left}
+.info div{display:flex;align-items:center;gap:16px;background:var(--goldsoft);border-radius:12px;padding:16px 20px}
+.info dt{flex:none;width:58px;font-weight:900;color:var(--red);font-size:17px}
+.info dd{font-weight:700;font-size:18px;color:var(--ink);line-height:1.6}
+.acts{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.acts .btn{font-size:18px;padding:17px 28px}
+.acts .btn.main{animation:ring 1.8s infinite}
+
+/* 떠 있는 버튼 */
+#fab{position:fixed;right:16px;bottom:18px;z-index:90;transform:translateY(120px);opacity:0;transition:transform .5s ease,opacity .5s ease;box-shadow:0 10px 26px rgba(176,30,74,.4)}
+#fab.show{transform:none;opacity:1}
+
+@media(max-width:600px){
+  body{font-size:16px}
+  .card{padding:28px 20px;margin:22px 0}
+  .lines .ln{font-size:16px}
+  .verse{padding:18px 16px}
+  .verse .ln{font-size:16.5px}
+  .btn{font-size:14px;padding:12px 14px}
+  .stage{top:9%;height:38%}
+  .hint{bottom:132px}
+  .info div{flex-direction:column;align-items:flex-start;gap:2px}
+  .inv{padding:44px 20px 36px}
+  #steps a{font-size:12px}
+  #steps a b{font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<div id="sp"></div>
+
+<!-- 첫 화면 : 영상 -->
+<header id="hero">
+  <canvas id="ecg"></canvas>
+  <div class="flash" id="fl"></div>
+  <div class="stage">
+    <div id="cap"></div>
+    <div id="tb">
+      <div class="t1">「오늘 밤에 너에게서 너의 혼을?」</div>
+      <div class="t2">— 영혼의 급사 —</div>
+    </div>
+  </div>
+  <div class="hint"><span>아래로 내려 말씀을 읽어 보세요 ▼</span></div>
+  <div class="ctrl">
+    <button class="btn" id="pp" type="button" aria-label="일시정지">
+      <svg id="ppi" viewBox="0 0 24 24" fill="currentColor"><rect x="5" y="4" width="5" height="16" rx="1"/><rect x="14" y="4" width="5" height="16" rx="1"/></svg><span id="ppt">일시정지</span>
+    </button>
+    <button class="btn" id="rp" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 3-6.2"/><path d="M4 3v5h5"/></svg>다시보기
+    </button>
+    <a class="btn main" href="#invite">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 7 9-7"/></svg>초대장 바로가기
+    </a>
+  </div>
+  <div id="bar"></div>
+</header>
+
+<main class="wrap">
+
+  <!-- 통계 자료 -->
+  <section class="card stat rv">
+    <span class="label">통계 자료:</span>
+    <p class="lines">
+      국가통계연구원에서는 24년 전 세계 연간 사망자 ≈ 62,000,000명이고 한국에서는 연간 사망자가 358,569명이라고 합니다.<br>
+      2024년 기준 순환계통 질환(심장질환·뇌혈관질환 포함) 사망률은 인구 만 명당 약 13.5명입니다.<br>
+      언론 보도 기준으로는 "한 해 약 2만~2만5천명이 급성심근경색증으로 돌연사할 수 있다"는 추정이 있습니다.<br>
+      또 "원인불명 사망(급사 증후군 포함) 수치가 최근 증가하여, 한 해 원인불명 사망이 약 4만 명을 넘어섰다"는 보도도 있습니다.
+    </p>
+  </section>
+
+  <svg class="div rv" viewBox="0 0 400 40" aria-hidden="true"><path pathLength="1" d="M0 22H120L130 22L138 10L146 34L156 3L166 40L174 22H200L212 15L224 22H400"/></svg>
+
+  <!-- 서문 -->
+  <section class="card blue rv">
+    <span class="label">서문:</span>
+    <p class="lines">
+      예고 없이 찾아오는 죽음, 그리고 예고 없이 닥칠 심판<br>
+      사람의 육신은 예고 없이 멈출 수 있습니다.<br>
+      오늘까지 건강하던 사람이 내일 아침 깨어나지 않을 수도 있습니다.<br>
+      의학은 그것을 '급사'라고 부릅니다.<br>
+      그러나 성경은 그보다 더 깊은 진실을 말합니다.
+    </p>
+    <div class="verse lines">
+      "하나님께서 그에게 '어리석은 사람아, 오늘 밤에 너에게서<br>
+      너의 혼을 도로 찾아갈 것이다. 그러면 네가 장만해 둔 것이 누구의 것이 되겠느냐?'" -누가복음 12장 20절-
+    </div>
+    <p class="lines">
+      부자는 자신의 창고를 넓히며, "내 영혼에게, 편히 쉬고 먹고 마시고 즐거워하여라."라고 말했습니다.<br>
+      그러나 하나님은 그의 육신보다 먼저 그의 영혼을 찾아가셨습니다.<br>
+      그가 쌓은 것은 곡식이었지만, 그의 영혼은 텅 비어 있었습니다.<br>
+      육신의 급사보다 더 무서운 것은,<br>
+      <strong class="hl">영혼의 급사</strong> — 준비되지 않은 채 하나님을 만나는 일입니다.<br>
+      부자는 영혼의 양식이 아닌, 물질의 풍요로 영혼을 채우려 하였지만 그의 혼은 진짜로 쉴 수 없었습니다. 왜냐하면 참된 안식과 쉼은 하나님 안에서만 주어지기 때문입니다.<br>
+      부자는 영혼의 필요를 육체의 쾌락으로 착각했습니다.<br>
+      이는 오늘날 우리가 '마음의 공허'를 돈·성공·물질로 달래려는 모습과 똑같습니다.<br>
+      그러나
+    </p>
+    <div class="verse lines">
+      시편 103편 2절에<br>
+      내 혼아! 여호와를 찬양하여라. 그분께 받은 모든 혜택을 잊지 마라.<br>
+      라고 하며 "내 영혼아"라고 똑같이 부르지만 부자는 자기 혼을 세상적 만족으로 달래려 했고,<br>
+      다윗은 자기 혼을 하나님께로 이끌어가려 했습니다
+    </div>
+  </section>
+
+  <!-- 1. 영혼의 권총 -->
+  <section id="s1">
+    <h2 class="sec rv">1. 영혼의 권총 : 당신의 영혼에도 장전이 되어 있다</h2>
+
+    <nav id="steps" aria-label="단계">
+      <a href="#st1" data-n="1"><b>1단계</b>장전</a>
+      <a href="#st2" data-n="2"><b>2단계</b>방아쇠</a>
+      <a href="#st3" data-n="3"><b>3단계</b>발사</a>
+      <a href="#st4" data-n="4"><b>4단계</b>제거</a>
+    </nav>
+
+    <div class="card blue rv">
+      <p class="lines">
+        의학에서 말하듯, 급사는 두 가지 단계로 일어납니다.<br>
+        총알이 장전되는 시간과 방아쇠가 당겨지는 순간.<br>
+        영적으로도 동일합니다.<br>
+        우리의 마음에도 불신의 총알이 서서히 장전되는 과정이 있습니다.<br>
+        그리고 방아쇠가 당겨지는 순간,<br>
+        그 영혼은 하나님 앞에서 심판의 총알을 맞게 됩니다.
+      </p>
+    </div>
+
+    <div class="card rv" id="stc1">
+      <h3 class="step" id="st1">1단계.총알 장전 — 죄의 댓가</h3>
+      <p class="lines">
+        육체의 동맥경화가 수년 동안 조용히 진행되듯,<br>
+        우리 영혼의 죄도 눈에 보이지 않게 누적됩니다.<br>
+        교만, 미움, 탐욕, 거짓, 음욕…<br>
+        하나님 없이 사는 매일의 선택이 하나씩 총알을 장전하는 것입니다.<br>
+        사람은 그때마다 스스로 이렇게 말합니다.<br>
+        "이 정도야 괜찮아."<br>
+        "나중에 회개하지 뭐."<br>
+        그러나 동맥이 어느 날 폭발하듯,<br>
+        죄의 본질도 언젠가 폭발합니다.
+      </p>
+      <div class="verse lines">"죄의 대가는 죽음이지만…" - 로마서 6장23절-</div>
+    </div>
+
+    <div class="card rv" id="stc2">
+      <h3 class="step" id="st2">2단계. 방아쇠 당김 — 마지막 순간의 선택</h3>
+      <p class="lines">
+        방아쇠는 작은 힘으로도 당겨집니다.<br>
+        그날, 그 사고, 그 질병, 그 한순간의 심장 박동이 멈추면<br>
+        우리의 시간은 끝납니다.<br>
+        그리고 그 순간, 하나님은 묻습니다.<br>
+        "너는 네 영혼을 위하여 무엇을 준비했느냐?"<br>
+        그때 아무 대답도 할 수 없다면,<br>
+        그것이 바로 영적 급사,<br>
+        곧 하나님 없는 죽음입니다.
+      </p>
+    </div>
+
+    <div class="card rv" id="stc3">
+      <h3 class="step" id="st3">3단계.총알 발사 — 심판의 현실</h3>
+      <p class="lines">
+        의학의 급사는 심장이 멈추는 것이지만,<br>
+        영혼의 급사는 하나님과의 단절입니다.
+      </p>
+      <div class="verse lines">"한 번 죽는 것은 사람들에게 정해진 운명이고, 그 후에는 심판이 있습니다." - 히브리서 9장 27절-</div>
+      <p class="lines">
+        하나님을 떠난 인생은<br>
+        이미 심판의 총알이 발사된 것과 같습니다.<br>
+        그 누구도 스스로 멈출 수 없습니다.
+      </p>
+    </div>
+
+    <div class="card blue rv" id="stc4">
+      <h3 class="step" id="st4">4단계.총알을 제거하는 유일한 방법 — 예수 그리스도</h3>
+      <p class="lines">
+        그러나 복음은 희망을 말합니다.<br>
+        이미 장전된 죄의 총알을 제거할 수 있는 유일한 길이 있습니다.<br>
+        그것이 바로 예수 그리스도의 십자가입니다.<br>
+        그분은 우리의 마음속 깊은 곳의 우리의 잘못과 죄악의 무거운 짐들을 대신 짊어지셨습니다.<br>
+        그리고 자신의 피로 그 총알을 녹여 없애셨습니다.
+      </p>
+      <div class="verse lines">
+        "우리가 아직 죄인이었을 때에, 그리스도께서 우리를<br>
+        위하여 죽으심으로써, 하나님은 우리에 대한 자기의 사랑을 나타내셨습니다."<br>
+        - 로마서 5장 8절-
+      </div>
+      <p class="lines">
+        이제 예수님께 나아오는 자에게<br>
+        그분은 이렇게 말씀하십니다.<br>
+        "두려워하지 말라. 내가 네 죄를 기억하지 아니하리라."<br>
+        그 순간, 영혼의 권총은 완전히 비워집니다.<br>
+        총알이 제거되고, 방아쇠는 풀리고,<br>
+        더 이상 우리는 심판의 대상이 아니라 하나님의 자녀가 되는 것입니다.
+      </p>
+    </div>
+  </section>
+
+  <svg class="div rv" viewBox="0 0 400 40" aria-hidden="true"><path pathLength="1" d="M0 22H120L130 22L138 10L146 34L156 3L166 40L174 22H200L212 15L224 22H400"/></svg>
+
+  <!-- 기도 -->
+  <section class="card prayer rv">
+    <div class="ico" aria-hidden="true">
+      <svg viewBox="0 0 48 48" fill="none" stroke="#b01e4a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M24 3v9M20 7h8"/><path d="M24 12L10 22v22h28V22z"/><path d="M20 44V32h8v12"/></svg>
+      <svg class="ht" viewBox="0 0 48 48"><path d="M24 42S5 30 5 17.5C5 11 10 7 15 7c4 0 7 2.2 9 5.5C26 9.200 29 7 33 7c5 0 10 4 10 10.500C43 30 24 42 24 42z" fill="#b01e4a"/></svg>
+    </div>
+    <div class="lines">
+      주 예수님! 당신의 고귀한 사랑에 감사드립니다.<br>
+      나의 잘못과 죄악을 짊어지시고 십자가에서<br>
+      돌아가신 그 사랑이<br>
+      나의 영혼을 살리셨고 또한 나를 하나님의<br>
+      자녀가 되게 하심을 감사드립니다.
+    </div>
+  </section>
+</main>
+
+<!-- 초대장 -->
+<section id="invite">
+  <div class="wrap">
+    <div class="inv rv">
+      <div class="church">부산교회 2구역</div>
+      <h2>당신을 초대합니다</h2>
+      <p class="msg">인생의 마지막을 생각해 보는 일은 두려운 일이 아니라, 오늘을 더 귀하게 살아가는 시작이 될 수 있습니다.</p>
+      <p class="msg">하나님은 지금도 우리를 부르고 계십니다. 부담 없이 오셔서 함께 말씀을 들어 보십시오.</p>
+      <dl class="info">
+        <div><dt>일시</dt><dd>주일 오전 11시</dd></div>
+        <div><dt>장소</dt><dd>사하구 하신번영로 201번길 10, 2층</dd></div>
+        <div><dt>문의</dt><dd>HP 010-9362-7642</dd></div>
+      </dl>
+      <div class="acts">
+        <a class="btn main" href="tel:01093627642">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.600l2.200-2.200a1 1 0 0 1 1-.25 11.400 11.400 0 0 0 3.600.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.500a1 1 0 0 1 1 1c0 1.300.2 2.500.6 3.600a1 1 0 0 1-.25 1z"/></svg>전화 연결
+        </a>
+        <a class="btn" href="sms:01093627642">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M4 4h16v12H9l-5 4z"/></svg>문자 보내기
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<a class="btn main" id="fab" href="#invite">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 7 9-7"/></svg>초대장 바로가기
+</a>
+
+<script>
+(function(){
+  var root=document.documentElement; root.classList.add('js');
+  var $=function(s){return document.querySelector(s)}, $$=function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
+
+  /* 줄 단위 등장 */
+  $$('.lines').forEach(function(el){
+    var parts=el.innerHTML.split(/<br\s*\/?>/i).map(function(s){return s.trim()}).filter(Boolean);
+    el.innerHTML=parts.map(function(p,i){return '<span class="ln" style="--d:'+Math.min(i*0.14,1.4).toFixed(2)+'s">'+p+'</span>'}).join('');
+  });
+
+  /* 등장 관찰 */
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:0.12,rootMargin:'0px 0px -6% 0px'});
+  $$('.rv,.lines,h3.step').forEach(function(el){io.observe(el)});
+
+  /* ===== 첫 화면 영상 ===== */
+  var hero=$('#hero'), cv=$('#ecg'), ctx=cv.getContext('2d');
+  var cap=$('#cap'), tb=$('#tb'), fl=$('#fl'), bar=$('#bar');
+  var W=0,H=0;
+  function size(){var d=Math.min(window.devicePixelRatio||1,2);W=hero.clientWidth;H=hero.clientHeight;cv.width=W*d;cv.height=H*d;ctx.setTransform(d,0,0,d,0,0)}
+  size(); window.addEventListener('resize',size);
+
+  var D=26;
+  var scenes=[
+    {t:0,txt:'예고 없이 찾아오는 죽음, 그리고 예고 없이 닥칠 심판'},
+    {t:4.5,txt:'사람의 육신은 예고 없이 멈출 수 있습니다.'},
+    {t:8.5,txt:'오늘까지 건강하던 사람이 내일 아침 깨어나지 않을 수도 있습니다.'},
+    {t:13,txt:'의학은 그것을 \'급사\'라고 부릅니다.'},
+    {t:17,txt:'그러나 성경은 그보다 더 깊은 진실을 말합니다.'},
+    {t:21,title:true}
+  ];
+  var clock=0, playing=true, heroVis=true, cur=-1, tm=0, flashed=false, last=performance.now();
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce){clock=D+3;playing=false}
+
+  function g(p,c,w,a){var x=(p-c)/w;return a*Math.exp(-x*x)}
+  function beat(p){return g(p,.14,.045,.12)+g(p,.27,.012,-.12)+g(p,.305,.014,1)+g(p,.34,.014,-.28)+g(p,.56,.06,.22)}
+  function ampAt(t){
+    if(t<12.5)return 1;
+    if(t<14.5)return Math.max(0,1-(t-12.5)*2.5);
+    if(t<22)return 0;
+    return Math.min(.55,(t-22)*.3);
+  }
+  function setScene(i){
+    cur=i; var s=scenes[i]; clearTimeout(tm);
+    if(s.title){cap.classList.remove('show');tb.classList.add('show')}
+    else{tb.classList.remove('show');cap.classList.remove('show');tm=setTimeout(function(){cap.textContent=s.txt;cap.classList.add('show')},320)}
+  }
+  function draw(){
+    var t=clock, P=340, base=H*.68, ampPx=Math.min(H*.15,120), hx=W*.82, speed=230;
+    var scroll=t*speed;
+    ctx.clearRect(0,0,W,H);
+    /* 모니터 격자 */
+    ctx.strokeStyle='rgba(176,30,74,.07)';ctx.lineWidth=1;ctx.beginPath();
+    var off=scroll%40;
+    for(var x=-off;x<W;x+=40){ctx.moveTo(x,0);ctx.lineTo(x,H)}
+    for(var y=0;y<H;y+=40){ctx.moveTo(0,y);ctx.lineTo(W,y)}
+    ctx.stroke();
+    /* 십자가와 빛 */
+    if(t>=21){
+      var a=Math.min(1,(t-21)/2), cx=W/2, cy=H*.36, ch=Math.min(W,H)*.3, rot=t*.04, len=Math.max(W,H);
+      ctx.fillStyle='rgba(212,150,20,'+(.09*a)+')';
+      for(var k=0;k<24;k+=2){
+        var a1=rot+k*Math.PI/12, a2=a1+Math.PI/48;
+        ctx.beginPath();ctx.moveTo(cx,cy);ctx.lineTo(cx+Math.cos(a1)*len,cy+Math.sin(a1)*len);ctx.lineTo(cx+Math.cos(a2)*len,cy+Math.sin(a2)*len);ctx.closePath();ctx.fill();
+      }
+      ctx.save();ctx.shadowColor='rgba(212,150,20,'+a+')';ctx.shadowBlur=40;
+      ctx.fillStyle='rgba(212,150,20,'+(.22*a)+')';
+      var bw=ch*.16;
+      ctx.fillRect(cx-bw/2,cy-ch,bw,ch*2.1);
+      ctx.fillRect(cx-ch*.55,cy-ch*.42,ch*1.1,bw);
+      ctx.restore();
+    }
+    /* 번쩍 */
+    if(t>=12.5&&t<12.7&&!flashed){flashed=true;fl.classList.remove('go');void fl.offsetWidth;fl.classList.add('go')}
+    /* 심전도 */
+    var amp=ampAt(t), m=t<21?0:Math.min(1,(t-21)/2);
+    var r=Math.round(176+(200-176)*m), gg=Math.round(30+(146-30)*m), b=Math.round(74+(26-74)*m);
+    var col=r+','+gg+','+b;
+    var gr=ctx.createLinearGradient(0,0,hx,0);
+    gr.addColorStop(0,'rgba('+col+',0)');gr.addColorStop(1,'rgba('+col+',1)');
+    ctx.strokeStyle=gr;ctx.lineWidth=3.2;ctx.lineJoin='round';ctx.lineCap='round';
+    ctx.shadowColor='rgba('+col+',.6)';ctx.shadowBlur=10;
+    ctx.beginPath();var started=false,hy=base;
+    for(var xx=0;xx<=hx;xx+=3){
+      var s=scroll-(hx-xx); if(s<0)continue;
+      var p=(s%P)/P, yy=base-amp*ampPx*beat(p);
+      if(!started){ctx.moveTo(xx,yy);started=true}else ctx.lineTo(xx,yy);
+      hy=yy;
+    }
+    ctx.stroke();
+    ctx.shadowBlur=0;
+    ctx.fillStyle='rgb('+col+')';ctx.fillRect(hx-5,hy-5,10,10);
+  }
+  function frame(now){
+    var dt=Math.min((now-last)/1000,.1);last=now;
+    if(heroVis){
+      if(playing)clock+=dt;
+      var idx=0;for(var i=0;i<scenes.length;i++){if(clock>=scenes[i].t)idx=i}
+      if(idx!==cur)setScene(idx);
+      var done=clock>=D; hero.classList.toggle('done',done);
+      bar.style.width=(Math.min(clock/D,1)*100)+'%';
+      draw();
+    }
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+
+  var ppt=$('#ppt'), ppi=$('#ppi');
+  var ICON_PAUSE='<rect x="5" y="4" width="5" height="16" rx="1"/><rect x="14" y="4" width="5" height="16" rx="1"/>';
+  var ICON_PLAY='<path d="M7 4l13 8-13 8z"/>';
+  function ui(){ppt.textContent=playing?'일시정지':'재생';ppi.innerHTML=playing?ICON_PAUSE:ICON_PLAY}
+  $('#pp').addEventListener('click',function(){playing=!playing;ui()});
+  $('#rp').addEventListener('click',function(){clock=0;cur=-1;flashed=false;playing=true;ui();window.scrollTo({top:0,behavior:'smooth'})});
+  ui();
+  new IntersectionObserver(function(es){heroVis=es[0].isIntersecting},{threshold:0}).observe(hero);
+
+  /* ===== 스크롤 반응 ===== */
+  var sp=$('#sp'), fab=$('#fab'), inv=$('#invite'), steps=$$('#steps a'), heads=['st1','st2','st3','st4'].map(function(i){return document.getElementById(i)});
+  var tick=false;
+  function onScroll(){
+    var vh=window.innerHeight, sc=window.scrollY, dh=document.documentElement.scrollHeight-vh;
+    sp.style.width=(dh>0?sc/dh*100:0)+'%';
+    var hb=hero.getBoundingClientRect().bottom, it=inv.getBoundingClientRect().top;
+    fab.classList.toggle('show',hb<0&&it>vh*0.7);
+    var act=-1;
+    heads.forEach(function(h,i){if(h.getBoundingClientRect().top<vh*0.55)act=i});
+    steps.forEach(function(a,i){a.classList.toggle('on',i===act);a.classList.toggle('past',i<act)});
+    tick=false;
+  }
+  window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});
+  window.addEventListener('resize',onScroll);
+  onScroll();
+})();
+</script>
+</body>
+</html>
