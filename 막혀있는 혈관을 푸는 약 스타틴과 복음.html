@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>막혀있는 혈관을 푸는 약, 스타틴과 복음</title>
+<meta name="description" content="혈관은 조용히 막힙니다. 영혼도 그렇습니다. 막혀있는 혈관을 푸는 약, 스타틴과 복음 — 부산교회 2구역">
+<meta property="og:type" content="website">
+<meta property="og:title" content="막혀있는 혈관을 푸는 약, 스타틴과 복음">
+<meta property="og:description" content="혈관은 조용히 막힙니다. 영혼도 그렇습니다. 부산교회 2구역이 당신을 초대합니다.">
+<meta property="og:image" content="막혀있는 혈관을 푸는 약 스타틴과 복음.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f4f7f9;
+  --paper2:#e9eff3;
+  --ink:#14181c;
+  --ink2:#2b3238;
+  --blood:#b0112a;
+  --blood-d:#8a0c20;
+  --gold:#b98414;
+  --gold-l:#f1d98a;
+  --line:#cfd8de;
+  --serif:'Noto Serif KR','Noto Serif CJK KR',serif;
+  --sans:'Noto Sans KR','Noto Sans CJK KR',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:18px;line-height:1.95;word-break:keep-all;-webkit-font-smoothing:antialiased}
+em,i{font-style:normal}
+a{color:inherit}
+button{font-family:var(--sans);cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+/* 읽기 진행바 */
+#progress{position:fixed;left:0;top:0;height:4px;width:0;background:linear-gradient(90deg,var(--blood),var(--gold));z-index:50}
+
+/* ========== 첫 화면 영상 ========== */
+.hero{position:relative;height:100vh;min-height:560px;background:linear-gradient(180deg,#f7fafc 0%,#e7eef3 100%);overflow:hidden}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero-top{position:absolute;left:0;right:0;top:0;padding:22px 24px;text-align:center;font-family:var(--sans);font-size:15px;font-weight:500;color:var(--ink2);letter-spacing:.02em;z-index:3}
+.caption{position:absolute;left:50%;top:21%;transform:translateX(-50%);width:min(880px,90vw);text-align:center;z-index:3;pointer-events:none}
+.cap{position:absolute;left:0;right:0;top:0;opacity:0;transform:translateY(14px);transition:opacity 1s ease,transform 1s ease;font-weight:700;font-size:clamp(22px,3.7vw,40px);line-height:1.6;color:var(--ink);text-shadow:0 0 18px rgba(244,247,249,.95),0 0 6px rgba(244,247,249,.95)}
+.cap.on{opacity:1;transform:none}
+.cap small{display:block;margin-top:10px;font-family:var(--sans);font-weight:400;font-size:clamp(14px,1.8vw,18px);color:var(--ink2)}
+.cap.big{font-size:clamp(26px,4.6vw,52px);color:var(--blood-d)}
+.cap.grace{color:var(--ink)}
+.hero-ctrl{position:absolute;left:0;right:0;bottom:26px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;z-index:4;padding:0 14px}
+.hero-ctrl button,.hero-ctrl a{font-family:var(--sans);font-size:15px;font-weight:500;padding:11px 20px;border-radius:999px;border:1.5px solid var(--ink);background:rgba(244,247,249,.9);color:var(--ink);text-decoration:none;transition:background .2s,color .2s}
+.hero-ctrl button:hover,.hero-ctrl a:hover{background:var(--ink);color:#fff}
+.hero-ctrl .go{background:var(--blood);border-color:var(--blood);color:#fff}
+.hero-ctrl .go:hover{background:var(--blood-d);border-color:var(--blood-d)}
+.scrollhint{position:absolute;left:50%;bottom:86px;transform:translateX(-50%);font-family:var(--sans);font-size:14px;color:var(--ink2);opacity:0;transition:opacity 1.2s;z-index:3;text-align:center}
+.scrollhint.on{opacity:1}
+.scrollhint span{display:block;font-size:22px;animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
+
+/* ========== 본문 ========== */
+main{max-width:780px;margin:0 auto;padding:0 22px 40px}
+.title-block{padding:84px 0 18px;text-align:center}
+.title-block h1{font-weight:900;font-size:clamp(28px,5.2vw,46px);line-height:1.45;color:var(--ink)}
+.title-block h1 .red{color:var(--blood)}
+.ref{margin:34px 0 10px;border:1.5px solid var(--ink);background:#fff;padding:24px 26px;font-family:var(--sans);font-size:16px;line-height:1.85}
+.ref .ref-h{font-weight:700;margin-bottom:12px;font-size:16px}
+.ref .row{display:flex;gap:14px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line)}
+.ref .row:first-of-type{border-top:0}
+.tag{flex:none;min-width:58px;text-align:center;font-weight:700;color:#fff;padding:2px 8px;border-radius:4px;font-size:15px}
+.tag.ldl{background:var(--blood)}
+.tag.hdl{background:#1b6f63}
+
+section.chap{padding:70px 0 10px}
+section.chap h2{font-weight:900;font-size:clamp(24px,4vw,34px);line-height:1.5;margin-bottom:26px;padding-bottom:14px;border-bottom:3px solid var(--ink)}
+section.chap p{margin:0 0 20px}
+.q{font-weight:700}
+.quote{margin:26px 0;padding:20px 24px;background:#fff;border-left:6px solid var(--gold)}
+.quote .v{font-weight:600;line-height:1.85}
+.quote .c{display:block;margin-top:8px;font-family:var(--sans);font-size:15px;color:var(--ink2);text-align:right}
+.hl{background:linear-gradient(transparent 58%,var(--gold-l) 58%);font-weight:700}
+.pull{margin:34px 0;padding:6px 0;text-align:center;font-weight:900;font-size:clamp(22px,3.6vw,30px);line-height:1.6;color:var(--blood-d)}
+
+/* 혈관 위젯 */
+.vessel-box{margin:30px 0 38px;background:#fff;border:1.5px solid var(--ink);padding:14px 14px 16px}
+.vessel-box canvas{display:block;width:100%;height:170px;border-radius:2px;background:linear-gradient(180deg,#f7fafc,#e9eff3)}
+.vb-bar{display:flex;align-items:center;gap:12px;margin-top:12px;font-family:var(--sans);font-size:15px;flex-wrap:wrap}
+.vb-bar .flow{margin-left:auto;font-weight:700;color:var(--blood-d)}
+.vb-bar input[type=range]{flex:1;min-width:140px;accent-color:var(--blood)}
+.vb-bar button{padding:10px 18px;border-radius:999px;border:1.5px solid var(--blood);background:var(--blood);color:#fff;font-size:15px;font-weight:700}
+.vb-bar button:hover{background:var(--blood-d)}
+.vb-bar button.ghost{background:#fff;color:var(--blood-d)}
+.vb-note{margin-top:8px;font-family:var(--sans);font-size:14px;color:var(--ink2)}
+
+/* 초대장 */
+.invite{margin:70px 0 30px;position:relative;background:#fff;border:2px solid var(--ink);padding:48px 28px 40px;text-align:center;overflow:hidden}
+.invite::before{content:"";position:absolute;left:0;right:0;top:0;height:10px;background:linear-gradient(90deg,var(--blood),var(--gold))}
+.invite .church{font-family:var(--sans);font-weight:700;font-size:17px;color:var(--blood-d)}
+.invite h2{border:0;margin:6px 0 20px;padding:0;font-weight:900;font-size:clamp(30px,6vw,46px)}
+.invite p.msg{max-width:560px;margin:0 auto 30px}
+.info{max-width:520px;margin:0 auto 30px;text-align:left;font-family:var(--sans)}
+.info div{display:flex;gap:18px;padding:13px 0;border-top:1px solid var(--line)}
+.info div:last-child{border-bottom:1px solid var(--line)}
+.info dt{flex:none;width:52px;font-weight:700;color:var(--blood-d)}
+.info dd{font-weight:500}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btns a{font-family:var(--sans);font-weight:700;font-size:17px;padding:14px 30px;border-radius:999px;text-decoration:none;border:2px solid var(--blood);transition:background .2s,color .2s}
+.btns a.call{background:var(--blood);color:#fff}
+.btns a.call:hover{background:var(--blood-d);border-color:var(--blood-d)}
+.btns a.sms{background:#fff;color:var(--blood-d)}
+.btns a.sms:hover{background:var(--blood);color:#fff}
+footer{padding:30px 0 60px;text-align:center;font-family:var(--sans);font-size:14px;color:var(--ink2)}
+
+/* 스크롤 등장: 첫 화면 이후 본문 섹션 한 번만 */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:560px){
+  body{font-size:17px}
+  .hero-top{font-size:13px;padding:16px 14px}
+  .ref{padding:18px 16px}
+  .quote{padding:16px 16px}
+  .invite{padding:42px 18px 32px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rv{opacity:1;transform:none;transition:none}
+  .cap{transition:none}
+  .scrollhint span{animation:none}
+}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+
+<!-- ========== 첫 화면 영상 ========== -->
+<header class="hero" id="top">
+  <canvas id="heroCanvas" aria-label="막혀가는 혈관이 십자가의 은혜로 뚫리는 애니메이션"></canvas>
+  <div class="hero-top">“막혀있는 혈관을 푸는 약, 스타틴과 복음”</div>
+  <div class="caption" id="caption" aria-live="polite"></div>
+  <div class="scrollhint" id="scrollhint">아래로 내려 읽어 보세요<span>⌄</span></div>
+  <div class="hero-ctrl">
+    <button type="button" id="btnPause">일시정지</button>
+    <button type="button" id="btnReplay">다시보기</button>
+    <a href="#invite" class="go">초대장 바로가기</a>
+  </div>
+</header>
+
+<main>
+  <div class="title-block rv">
+    <h1>“막혀있는 혈관을 푸는 약,<br><span class="red">스타틴과 복음</span>”</h1>
+  </div>
+
+  <div class="ref rv">
+    <div class="ref-h">*참조 : 콜레스테롤 지질단백질(lipoprotein)</div>
+    <div class="row"><span class="tag ldl">LDL</span><span>LDL(Low Density Lipoprotein) – 저밀도 지질단백질, 간에서 세포로 콜레스테롤을 이동하는 운반선 역할</span></div>
+    <div class="row"><span class="tag hdl">HDL</span><span>HDL(High Density Lipoprotein) – 고밀도 지질 단백질로 세포에서 간으로 콜레스테롤을 회수하는 운반선 역할</span></div>
+  </div>
+
+  <!-- 1 -->
+  <section class="chap" id="s1">
+    <h2 class="rv">💔 1. 침묵 속에서 막히는 길</h2>
+    <div class="rv">
+      <p>우리는 늘 바쁘게 살아가죠.<br>회사 일, 인간관계, 스트레스, 경쟁 속에서 마음이 답답하고 곤고해도 “괜찮겠지” 하며 그냥 넘깁니다.</p>
+      <p>그런데, 조용히 우리 안에서는 보이지 않는 변화가 일어나고 있습니다.<br>혈관 속에는 콜레스테롤이 서서히 쌓이고, 영혼 속에는 죄와 교만이 조금씩 켜켜이 쌓입니다.</p>
+    </div>
+
+    <div class="vessel-box rv">
+      <canvas id="v1"></canvas>
+      <div class="vb-bar">
+        <span>읽어 내려갈수록 길이 좁아집니다</span>
+        <span class="flow" id="flow1">혈류 100%</span>
+      </div>
+    </div>
+
+    <div class="rv">
+      <p>혈관이 막히면 생명이 끊어지듯, 영혼이 막히면 하나님과의 관계가 끊어집니다.</p>
+      <p>의사들은 말합니다.</p>
+      <div class="pull">“혈관은 조용히 막힌다.”</div>
+      <p>성경도 말합니다.</p>
+      <div class="quote"><span class="v">“죄의 대가는 죽음이지만.”</span><span class="c">- 로마서 6장 23절 -</span></div>
+      <p>우리의 육신도, 영혼도, 미처 생각지 않았던 ‘막힘’ 속에서 서서히 죽어가고 있었던 것입니다.</p>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section class="chap" id="s2">
+    <h2 class="rv">⚠️ 2. 콜레스테롤의 역할과 문제 — “필요하지만 넘치면 치명적”</h2>
+    <div class="rv">
+      <p>콜레스테롤은 나쁜 것만은 아닙니다.<br>세포막을 만들고, 호르몬과 비타민 D를 만드는 데 꼭 필요하죠.<br>그러나 “너무 많아지면” 그것이 문제입니다.</p>
+    </div>
+
+    <div class="vessel-box rv">
+      <canvas id="v2"></canvas>
+      <div class="vb-bar">
+        <span>쌓이는 양</span>
+        <input type="range" id="range2" min="0" max="100" value="12" aria-label="콜레스테롤이 쌓이는 양">
+        <span class="flow" id="flow2">혈류 100%</span>
+      </div>
+      <div class="vb-note">막대를 움직여 보세요. 필요한 만큼은 생명이지만, 넘치면 길이 막힙니다.</div>
+    </div>
+
+    <div class="rv">
+      <p>영혼의 세계도 마찬가지입니다.<br>율법은 선하고 좋은 것이지만 율법의 행위 아래에 있는 사람은 저주 아래 있다고 하였습니다.</p>
+      <div class="quote"><span class="v">율법의 행위에 속한 사람들은 다 저주 아래 있습니다.</span><span class="c">– 갈라디아서3장 26절 -</span></div>
+      <p>율법은 우리의 영혼을 치료 받을 수 있게끔 하는 인솔자인 것입니다.</p>
+      <div class="quote"><span class="v">그러므로 율법은 우리가 믿음으로 의롭게 되도록, 우리를 그리스도께 이끄는 어린이 인솔자가 되었습니다</span><span class="c">– 갈라디아서 3장24절 -</span></div>
+      <p>“나는 괜찮아.나는 착하게 살고 있어.” 그 말 속에는 이미 <strong class="hl">영적 LDL(자기 의)</strong>이 쌓이고 있습니다.<br>그 결과, 하나님의 은혜가 흘러 들어올 길이 점점 좁아집니다.</p>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section class="chap" id="s3">
+    <h2 class="rv">➕ 3. 스타틴의 작용 — “내 안의 불신과 교만을 낮추는 복음”</h2>
+    <div class="rv">
+      <p>스타틴은 간에서 콜레스테롤을 만드는 과정을 차단합니다.<br>넘쳐나는 LDL이 혈관에 쌓여 막히는 것을 방지하기 위하여 스타틴이 약효를 발휘하면 LDL, 즉 ‘저밀도 콜레스테롤’의 생성을 줄여 줌으로해서 혈관에 쌓이는 찌꺼기가 없도록 하는 것입니다.</p>
+      <p>복음도 마찬가지입니다.<br>예수님의 십자가는 인간의 교만과 자기의(義)를 잘라냅니다.<br>내가 쌓아온 ‘의로움의 콜레스테롤’을 제거하고 오직 은혜의 피가 흐르도록 합니다.</p>
+    </div>
+
+    <div class="vessel-box rv">
+      <canvas id="v3"></canvas>
+      <div class="vb-bar">
+        <button type="button" id="btnGrace">십자가의 은혜 흘려보내기</button>
+        <button type="button" id="btnReset" class="ghost">처음 상태로</button>
+        <span class="flow" id="flow3">혈류 18%</span>
+      </div>
+    </div>
+
+    <div class="rv">
+      <p>내가 아무리 식단을 조절하고 운동을 해도 혈관 속 찌꺼기가 완전히 사라지지 않듯, 인간의 노력만으로는 죄의 막힘을 풀 수 없습니다.<br>그래서 하나님은 말씀하십니다.</p>
+      <div class="quote"><span class="v">사람이 의롭게 되는 것이 율법의 행위로써가 아니라 예수 그리스도를 믿음으로 말미암는다는 것을 알고, 우리도 그리스도 예수님을 믿었습니다.</span><span class="c">– 갈라디아서2장 16절 –</span></div>
+      <p>스타틴이 간의 합성 효소를 억제하듯, 복음은 내 안의 불신과 교만의 효소를 억제하고 차단합니다.<br>그때 비로소 영혼의 혈관에 그리스도의 생명의 피가 흐르기 시작합니다.</p>
+      <p class="q">난 예수님을 믿고 싶은데 어떻게 믿을 수 있나요?</p>
+      <div class="quote"><span class="v">왜냐하면 사람이 마음으로 믿어 의에 이르고, 입으로 시인하여 구원에 이르기 때문입니다.</span><span class="c">– 로마서 10장 10절 –</span></div>
+      <div class="quote"><span class="v">“누구든지 주님의 이름을 부르는 사람은 구원을 받을 것입니다.”</span><span class="c">- 로마서 10장 13절 -</span></div>
+      <p>지금 이 순간 나의 영혼을 두고 주님 앞에 나와서 주님의 이름을 불러보세요. 그러면 주님은 당신에게 생명의 생수를 주실 것입니다.</p>
+    </div>
+  </section>
+
+  <!-- 초대장 -->
+  <section class="invite rv" id="invite">
+    <div class="church">부산교회 2구역</div>
+    <h2>당신을 초대합니다</h2>
+    <p class="msg">인생의 마지막을 생각해 보는 일은 두려운 일이 아니라, 오늘을 더 귀하게 살아가는 시작이 될 수 있습니다.<br>하나님은 지금도 우리를 부르고 계십니다. 부담 없이 오셔서 함께 말씀을 들어 보십시오.</p>
+    <dl class="info">
+      <div><dt>일시</dt><dd>주일 오전 11시</dd></div>
+      <div><dt>장소</dt><dd>사하구 하신번영로 201번길 10, 2층</dd></div>
+      <div><dt>문의</dt><dd>HP 010-9362-7642</dd></div>
+    </dl>
+    <div class="btns">
+      <a class="call" href="tel:01093627642">전화 연결</a>
+      <a class="sms" href="sms:01093627642">문자 보내기</a>
+    </div>
+  </section>
+
+  <footer>부산교회 2구역</footer>
+</main>
+
+<script>
+(function(){
+'use strict';
+
+/* ================= 공통 혈관 그리기 ================= */
+function rnd(a,b){return a+Math.random()*(b-a)}
+function clamp(v,a,b){return Math.max(a,Math.min(b,v))}
+
+function Vessel(canvas,opt){
+  opt=opt||{};
+  this.c=canvas; this.ctx=canvas.getContext('2d');
+  this.g=opt.g||0;            // 막힘 정도 0~1
+  this.target=this.g;
+  this.hero=!!opt.hero;
+  this.cells=[];
+  this.t=0;
+  this.cross=0;               // 십자가 빛 0~1
+  this.crossY=0;
+  this.glow=0;
+  this.ecg=!!opt.ecg;
+  this.ecgBuf=[];
+  this.ecgPhase=0;
+  this.cy=opt.cy||0.5;
+  this.half=opt.half||0.5;    // 혈관 반경(캔버스 높이 비율의 절반 단위)
+  this.bumps=[
+    {x:.10,w:.09,h:1.00,s:-1},{x:.22,w:.10,h:.85,s:1},{x:.34,w:.09,h:1.05,s:-1},
+    {x:.46,w:.10,h:.95,s:1},{x:.58,w:.09,h:.90,s:-1},{x:.70,w:.10,h:1.00,s:1},
+    {x:.82,w:.09,h:.88,s:-1},{x:.92,w:.08,h:.80,s:1},{x:.16,w:.07,h:.55,s:1},{x:.64,w:.07,h:.6,s:-1}
+  ];
+  for(var i=0;i<(opt.cells||46);i++){this.cells.push({x:Math.random(),f:rnd(-.9,.9),r:rnd(.8,1.15),sp:rnd(.7,1.3),ph:rnd(0,6.28)})}
+  this.resize();
+}
+Vessel.prototype.resize=function(){
+  var dpr=Math.min(window.devicePixelRatio||1,2);
+  var r=this.c.getBoundingClientRect();
+  this.w=Math.max(1,r.width); this.h=Math.max(1,r.height);
+  this.c.width=Math.round(this.w*dpr); this.c.height=Math.round(this.h*dpr);
+  this.ctx.setTransform(dpr,0,0,dpr,0,0);
+};
+// x(0~1) 위치에서 위/아래 플라크 두께 (0~1, 반경 대비)
+Vessel.prototype.plq=function(x,side){
+  var s=0;
+  for(var i=0;i<this.bumps.length;i++){
+    var b=this.bumps[i]; if(b.s!==side) continue;
+    var d=(x-b.x)/b.w; s+=b.h*Math.exp(-d*d*1.6);
+  }
+  return Math.min(s,1.15);
+};
+Vessel.prototype.geom=function(){
+  var h=this.h, w=this.w;
+  this.Y=h*this.cy;
+  this.R=h*this.half;          // 혈관 안쪽 반경
+};
+Vessel.prototype.lumen=function(x){
+  // 위/아래 안쪽 경계 y 반환
+  var g=this.g, R=this.R, Y=this.Y;
+  var top=this.plq(x,-1)*g*R*0.86, bot=this.plq(x,1)*g*R*0.86;
+  return {top:Y-R+top, bot:Y+R-bot};
+};
+Vessel.prototype.update=function(dt){
+  this.t+=dt;
+  var k=1-Math.pow(0.0009,dt);       // 부드러운 접근
+  this.g+= (this.target-this.g)*k*0.9;
+  if(Math.abs(this.target-this.g)<0.0005) this.g=this.target;
+  var open=1-this.g*0.9;
+  var spd=(0.035+0.11*open)*(this.boost||1);
+  for(var i=0;i<this.cells.length;i++){
+    var c=this.cells[i];
+    c.x+=spd*c.sp*dt;
+    if(c.x>1.05){c.x=-0.05;c.f=rnd(-.9,.9)}
+  }
+};
+Vessel.prototype.draw=function(){
+  var ctx=this.ctx,w=this.w,h=this.h; this.geom();
+  var R=this.R,Y=this.Y,self=this;
+  ctx.clearRect(0,0,w,h);
+  var N=140;
+  // 혈관 벽
+  var wall=Math.max(10,R*0.28);
+  ctx.fillStyle='#e8a4a6';
+  ctx.fillRect(0,Y-R-wall,w,2*(R+wall));
+  ctx.fillStyle='#cf5d66';
+  ctx.fillRect(0,Y-R-wall*0.45,w,2*(R+wall*0.45));
+  // 내강(피)
+  var grd=ctx.createLinearGradient(0,Y-R,0,Y+R);
+  var bright=this.glow;
+  grd.addColorStop(0,this.mix('#8f0f26','#c8283f',bright));
+  grd.addColorStop(.5,this.mix('#a8132b','#e0415a',bright));
+  grd.addColorStop(1,this.mix('#8f0f26','#c8283f',bright));
+  ctx.fillStyle=grd; ctx.fillRect(0,Y-R,w,2*R);
+  // 혈구
+  var open=1-this.g*0.9;
+  for(var i=0;i<this.cells.length;i++){
+    var c=this.cells[i], x=c.x; if(x<-0.03||x>1.03) continue;
+    var L=this.lumen(clamp(x,0,1));
+    var mid=(L.top+L.bot)/2, half=(L.bot-L.top)/2;
+    if(half<3) continue;
+    var y=mid+c.f*half*0.78+Math.sin(this.t*2+c.ph)*1.2;
+    var rr=Math.min(R*0.2*c.r,half*0.8);
+    if(rr<2) continue;
+    var px=x*w;
+    ctx.beginPath(); ctx.ellipse(px,y,rr*1.15,rr*0.88,0,0,6.283);
+    ctx.fillStyle=this.mix('#d9283f','#ff6a7e',bright*0.8); ctx.fill();
+    ctx.beginPath(); ctx.ellipse(px,y,rr*0.5,rr*0.34,0,0,6.283);
+    ctx.fillStyle=this.mix('#a8132b','#e0415a',bright*0.7); ctx.fill();
+  }
+  // 플라크 (위/아래)
+  for(var side=-1;side<=1;side+=2){
+    ctx.beginPath();
+    var started=false;
+    for(var j=0;j<=N;j++){
+      var xx=j/N; var L2=this.lumen(xx); var yy=side<0?L2.top:L2.bot;
+      var px2=xx*w;
+      if(!started){ctx.moveTo(px2,side<0?Y-R-wall*0.45:Y+R+wall*0.45);ctx.lineTo(px2,yy);started=true}
+      else ctx.lineTo(px2,yy);
+    }
+    ctx.lineTo(w,side<0?Y-R-wall*0.45:Y+R+wall*0.45); ctx.closePath();
+    var pg=ctx.createLinearGradient(0,Y-R,0,Y+R);
+    pg.addColorStop(0,'#d9b24f'); pg.addColorStop(.5,'#ecd07e'); pg.addColorStop(1,'#d9b24f');
+    ctx.fillStyle='#e6c468'; ctx.fill();
+    ctx.strokeStyle='#f6e6a8'; ctx.lineWidth=Math.max(2,R*0.04);
+    ctx.beginPath(); started=false;
+    for(var m=0;m<=N;m++){
+      var x3=m/N; var L3=this.lumen(x3); var y3=side<0?L3.top:L3.bot;
+      if(!started){ctx.moveTo(x3*w,y3);started=true}else ctx.lineTo(x3*w,y3);
+    }
+    ctx.stroke();
+  }
+  // 은혜의 빛 (확산)
+  if(this.glow>0.01){
+    var gg=ctx.createRadialGradient(w*0.5,Y,0,w*0.5,Y,w*0.6);
+    gg.addColorStop(0,'rgba(255,224,130,'+(0.55*this.glow)+')');
+    gg.addColorStop(1,'rgba(255,224,130,0)');
+    ctx.fillStyle=gg; ctx.fillRect(0,Y-R-wall,w,2*(R+wall));
+  }
+};
+Vessel.prototype.mix=function(a,b,t){
+  t=clamp(t,0,1);
+  var pa=parseInt(a.slice(1),16), pb=parseInt(b.slice(1),16);
+  var r=Math.round(((pa>>16)&255)*(1-t)+((pb>>16)&255)*t);
+  var g=Math.round(((pa>>8)&255)*(1-t)+((pb>>8)&255)*t);
+  var bl=Math.round((pa&255)*(1-t)+(pb&255)*t);
+  return 'rgb('+r+','+g+','+bl+')';
+};
+Vessel.prototype.flowPct=function(){return Math.round((1-this.g*0.9)*100)};
+
+/* ================= 첫 화면 영상 ================= */
+var hc=document.getElementById('heroCanvas');
+var hv=new Vessel(hc,{hero:true,g:0,cy:.60,half:.115,cells:60});
+var caption=document.getElementById('caption');
+var hint=document.getElementById('scrollhint');
+
+// 자막 타임라인 (초) — 원문 문장 그대로
+var scenes=[
+  {s:0.8, e:4.6,  cls:'',    html:'우리는 늘 바쁘게 살아가죠.', g:0.00},
+  {s:5.2, e:11.2, cls:'',    html:'회사 일, 인간관계, 스트레스, 경쟁 속에서<br>마음이 답답하고 곤고해도<br>“괜찮겠지” 하며 그냥 넘깁니다.', g:0.10},
+  {s:11.8,e:16.6, cls:'',    html:'그런데, 조용히 우리 안에서는<br>보이지 않는 변화가 일어나고 있습니다.', g:0.28},
+  {s:17.2,e:23.4, cls:'',    html:'혈관 속에는 콜레스테롤이 서서히 쌓이고,<br>영혼 속에는 죄와 교만이<br>조금씩 켜켜이 쌓입니다.', g:0.60},
+  {s:24.0,e:29.6, cls:'',    html:'혈관이 막히면 생명이 끊어지듯,<br>영혼이 막히면<br>하나님과의 관계가 끊어집니다.', g:0.90},
+  {s:30.2,e:35.6, cls:'big', html:'“혈관은 조용히 막힌다.”<small>당신의 영혼의 혈관은 지금 어떻습니까?</small>', g:0.96},
+  {s:36.4,e:42.4, cls:'grace',html:'예수님의 십자가는<br>인간의 교만과 자기의(義)를 잘라냅니다.', g:0.96, cross:true},
+  {s:43.0,e:50.0, cls:'grace',html:'그때 비로소 영혼의 혈관에<br>그리스도의 생명의 피가 흐르기 시작합니다.', g:0.0, cross:true, clear:true}
+];
+var END=51.0;
+var capEls=scenes.map(function(sc){
+  var d=document.createElement('div'); d.className='cap '+sc.cls; d.innerHTML=sc.html; caption.appendChild(d); return d;
+});
+var clock=0, paused=false, ended=false, last=performance.now();
+
+function setScene(t){
+  var gTarget=0, crossOn=false, clearing=false;
+  for(var i=0;i<scenes.length;i++){
+    var sc=scenes[i], on=(t>=sc.s&&t<sc.e);
+    capEls[i].classList.toggle('on',on);
+    if(t>=sc.s){gTarget=sc.g; if(sc.cross)crossOn=true; if(sc.clear)clearing=true}
+  }
+  hv.target=gTarget;
+  hv.crossOn=crossOn; hv.clearing=clearing;
+  hv.boost=(t>=17&&t<36)?0.5:1;
+  hint.classList.toggle('on',t>=END-1);
+}
+// 십자가·은혜의 빛 그리기 (히어로 전용)
+function drawHeroExtras(){
+  var ctx=hv.ctx,w=hv.w,h=hv.h,Y=hv.Y,R=hv.R;
+  // 십자가 하강
+  var tgt=hv.crossOn?1:0;
+  hv.cross+=(tgt-hv.cross)*0.04;
+  hv.glow+=((hv.clearing?1:(hv.crossOn?0.35:0))-hv.glow)*0.025;
+  if(hv.cross<0.01) return;
+  var cx=w*0.5, ch=Math.min(h*0.62,w*0.7), cw=ch*0.5;
+  var top=Y-R-ch*0.25-(1-hv.cross)*h*0.7;
+  var a=Math.min(1,hv.cross*1.4);
+  ctx.save(); ctx.globalAlpha=a;
+  // 빛줄기
+  var rg=ctx.createRadialGradient(cx,top+ch*0.3,0,cx,top+ch*0.3,ch*1.1);
+  rg.addColorStop(0,'rgba(255,226,140,.85)'); rg.addColorStop(1,'rgba(255,226,140,0)');
+  ctx.fillStyle=rg; ctx.fillRect(0,0,w,h);
+  var bw=Math.max(10,ch*0.07);
+  var grd=ctx.createLinearGradient(cx-bw,0,cx+bw,0);
+  grd.addColorStop(0,'#b98414'); grd.addColorStop(.5,'#f1d98a'); grd.addColorStop(1,'#b98414');
+  ctx.fillStyle=grd;
+  ctx.fillRect(cx-bw/2,top,bw,ch*1.15);
+  ctx.fillRect(cx-cw/2,top+ch*0.28,cw,bw);
+  ctx.restore();
+}
+function frame(now){
+  var dt=Math.min(0.05,(now-last)/1000); last=now;
+  if(!paused&&!ended){clock+=dt; if(clock>=END){clock=END;ended=true}}
+  setScene(clock);
+  if(!paused){hv.update(dt)}
+  hv.draw(); drawHeroExtras();
+  // 플라크 제거 시 흩어지는 빛 입자
+  drawSparks(dt);
+  requestAnimationFrame(frame);
+}
+var sparks=[];
+function drawSparks(dt){
+  var ctx=hv.ctx;
+  if(hv.clearing&&!paused&&Math.random()<0.7&&hv.g>0.03){
+    for(var i=0;i<2;i++){sparks.push({x:rnd(0.05,0.95)*hv.w,y:hv.Y+rnd(-1,1)*hv.R*0.7,vx:rnd(-8,8),vy:rnd(-30,-8),l:1})}
+  }
+  for(var i=sparks.length-1;i>=0;i--){
+    var s=sparks[i]; if(!paused){s.x+=s.vx*dt;s.y+=s.vy*dt;s.l-=dt*0.6}
+    if(s.l<=0){sparks.splice(i,1);continue}
+    ctx.beginPath(); ctx.arc(s.x,s.y,2.2,0,6.283); ctx.fillStyle='rgba(255,232,150,'+s.l+')'; ctx.fill();
+  }
+}
+document.getElementById('btnPause').addEventListener('click',function(){
+  paused=!paused; this.textContent=paused?'계속 재생':'일시정지';
+});
+document.getElementById('btnReplay').addEventListener('click',function(){
+  clock=0;ended=false;paused=false;sparks.length=0;
+  hv.g=0;hv.target=0;hv.cross=0;hv.glow=0;
+  document.getElementById('btnPause').textContent='일시정지';
+});
+
+/* ================= 본문 혈관 위젯 ================= */
+function mini(id,g,cells){
+  var cv=document.getElementById(id);
+  var v=new Vessel(cv,{g:g,cy:.5,half:.30,cells:cells||26});
+  return v;
+}
+var v1=mini('v1',0.02), v2=mini('v2',0.12), v3=mini('v3',0.96);
+var f1=document.getElementById('flow1'), f2=document.getElementById('flow2'), f3=document.getElementById('flow3');
+var s1=document.getElementById('s1');
+
+// 1번: 스크롤에 따라 막힘 진행
+function scrollG1(){
+  var r=s1.getBoundingClientRect(), vh=window.innerHeight;
+  var p=clamp((vh*0.9-r.top)/(r.height+vh*0.2),0,1);
+  v1.target=0.02+p*0.94;
+}
+// 2번: 슬라이더
+var range2=document.getElementById('range2');
+range2.addEventListener('input',function(){v2.target=this.value/100*0.96});
+v2.target=0.12*0.96;
+// 3번: 버튼
+document.getElementById('btnGrace').addEventListener('click',function(){v3.target=0;v3.glow=1});
+document.getElementById('btnReset').addEventListener('click',function(){v3.target=0.96;v3.glow=0});
+
+var minis=[v1,v2,v3], vis=new Map();
+var io=new IntersectionObserver(function(es){es.forEach(function(e){vis.set(e.target,e.isIntersecting)})},{threshold:0});
+minis.forEach(function(v){io.observe(v.c)});
+var lastM=performance.now();
+function miniLoop(now){
+  var dt=Math.min(0.05,(now-lastM)/1000); lastM=now;
+  scrollG1();
+  minis.forEach(function(v,i){
+    if(!vis.get(v.c)) return;
+    v.update(dt);
+    if(i===2){ v.glow+=((v.target<0.5?1:0)-v.glow)*0.04 }
+    v.draw();
+  });
+  f1.textContent='혈류 '+v1.flowPct()+'%';
+  f2.textContent='혈류 '+v2.flowPct()+'%';
+  f3.textContent='혈류 '+v3.flowPct()+'%';
+  requestAnimationFrame(miniLoop);
+}
+requestAnimationFrame(miniLoop);
+requestAnimationFrame(frame);
+
+window.addEventListener('resize',function(){hv.resize();minis.forEach(function(v){v.resize()})});
+
+/* 읽기 진행바 + 등장 */
+var pb=document.getElementById('progress');
+window.addEventListener('scroll',function(){
+  var h=document.documentElement.scrollHeight-window.innerHeight;
+  pb.style.width=(h>0?window.scrollY/h*100:0)+'%';
+},{passive:true});
+var rio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');rio.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){rio.observe(el)});
+})();
+</script>
+</body>
+</html>
