@@ -21,7 +21,6 @@
   --sans:'Noto Sans KR','Noto Sans CJK KR','Malgun Gothic',sans-serif;
 }
 *{margin:0;padding:0;box-sizing:border-box;font-style:normal}
-html{scroll-behavior:smooth}
 body{font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.9;font-size:17px;word-break:keep-all;overflow-x:hidden}
 a{color:inherit}
 
@@ -44,10 +43,11 @@ a{color:inherit}
 @keyframes fl{0%{opacity:.22}100%{opacity:0}}
 .ctrl{position:absolute;left:0;right:0;bottom:26px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:0 14px;z-index:5}
 .btn{display:inline-flex;align-items:center;gap:8px;font-family:var(--sans);font-weight:700;font-size:15px;line-height:1;padding:13px 18px;border-radius:10px;border:2px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer;text-decoration:none;transition:transform .2s,background .2s,color .2s,box-shadow .2s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.15)}
+.btn{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+@media(hover:hover){.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.15)}}
 .btn svg{width:18px;height:18px;flex:none}
 .btn.main{background:var(--red);border-color:var(--red);color:#fff}
-.btn.main:hover{background:var(--red2)}
+@media(hover:hover){.btn.main:hover{background:var(--red2)}}
 #hero.done .btn.main{animation:ring 1.8s infinite}
 #hero.done #rp{background:var(--ink);color:#fff}
 @keyframes ring{0%{box-shadow:0 0 0 0 rgba(176,30,74,.55)}70%{box-shadow:0 0 0 16px rgba(176,30,74,0)}100%{box-shadow:0 0 0 0 rgba(176,30,74,0)}}
@@ -126,8 +126,8 @@ h3.step.in::after{width:120px}
 .acts .btn.main{animation:ring 1.8s infinite}
 
 /* 떠 있는 버튼 */
-#fab{position:fixed;right:16px;bottom:18px;z-index:90;transform:translateY(120px);opacity:0;transition:transform .5s ease,opacity .5s ease;box-shadow:0 10px 26px rgba(176,30,74,.4)}
-#fab.show{transform:none;opacity:1}
+#fab{pointer-events:none;position:fixed;right:16px;bottom:18px;z-index:90;transform:translateY(120px);opacity:0;transition:transform .5s ease,opacity .5s ease;box-shadow:0 10px 26px rgba(176,30,74,.4)}
+#fab.show{transform:none;opacity:1;pointer-events:auto}
 
 @media(max-width:600px){
   body{font-size:16px}
@@ -364,6 +364,15 @@ h3.step.in::after{width:120px}
 <script>
 (function(){
   var root=document.documentElement; root.classList.add('js');
+  if('scrollRestoration' in history)history.scrollRestoration='manual';
+  if(location.hash)history.replaceState(null,'',location.pathname+location.search);
+  window.scrollTo(0,0);
+  window.addEventListener('pageshow',function(e){if(e.persisted)window.scrollTo(0,0)});
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href^="#"]'); if(!a)return;
+    var t=document.getElementById(a.getAttribute('href').slice(1)); if(!t)return;
+    e.preventDefault(); t.scrollIntoView({behavior:'smooth',block:'start'});
+  });
   var $=function(s){return document.querySelector(s)}, $$=function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
 
   /* 줄 단위 등장 */
