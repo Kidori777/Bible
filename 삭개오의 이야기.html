@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="ko" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>삭개오의 이야기 — 주님은 잃어버린 사람을 찾아오셨습니다</title>
+<meta name="description" content="“삭개오여, 어서 내려오십시오. 오늘 내가 그대의 집에 머물러야 하겠습니다.” 누가복음 19장 1~10절">
+<meta property="og:type" content="article">
+<meta property="og:title" content="삭개오의 이야기 — 주님은 잃어버린 사람을 찾아오셨습니다">
+<meta property="og:description" content="“삭개오여, 어서 내려오십시오. 오늘 내가 그대의 집에 머물러야 하겠습니다.” 누가복음 19장 1~10절">
+<meta property="og:image" content="%EC%82%AD%EA%B0%9C%EC%98%A4%EC%9D%98%20%EC%9D%B4%EC%95%BC%EA%B8%B0.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@500;700&family=Noto+Serif+KR:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sky:#DDEBE6; --warm:#FFF1CC; --paper:#FCFDF9; --ink:#1A1B17; --leaf:#46703B; --leaf-deep:#2E4F2B;
+  --gold:#D9A32B; --gold-deep:#7A4E0C; --gold-soft:#F8E8B6; --mint:#EDF4EA; --line:#CFDDC6;
+}
+*{box-sizing:border-box;margin:0;padding:0;font-style:normal}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font-family:"Noto Serif KR",serif;font-size:18px;line-height:2;word-break:keep-all;overflow-wrap:break-word}
+.hero{background:linear-gradient(180deg,var(--sky) 0,#EAF2E4 60%,#F3F3DD 100%);padding:clamp(40px,7vw,84px) 22px 0;text-align:left}
+.hero-text{max-width:1100px;margin:0 auto}
+.hero h1{font-weight:700;font-size:clamp(34px,6.2vw,68px);line-height:1.25;letter-spacing:-.01em;color:var(--ink)}
+.hero h1 .sub{display:block;margin-top:.45em;font-size:clamp(17px,2.5vw,27px);font-weight:600;color:var(--leaf-deep);letter-spacing:0}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.scene{max-width:1200px;margin:clamp(18px,3vw,36px) auto 0;aspect-ratio:1200/640;position:relative}
+.scene svg{display:block;width:100%;height:100%}
+@media(max-width:760px){.scene{aspect-ratio:4/3.3}}
+.scene .beam,.scene .gaze,.scene .called{opacity:0}
+.go .beam{animation:fadeIn 1.6s ease .5s forwards}
+.go .gaze{animation:fadeIn 1.4s ease 1.5s forwards}
+.go .called{animation:rise 1.6s ease 2.4s forwards}
+@keyframes fadeIn{to{opacity:1}}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.beam{opacity:0}
+main{max-width:700px;margin:0 auto;padding:56px 22px 110px}
+.bible{background:var(--mint);border:1px solid var(--line);border-left:5px solid var(--leaf);border-radius:4px;padding:26px 26px 18px;margin-bottom:46px}
+.bible .ref{font-family:"Noto Sans KR",sans-serif;font-weight:700;font-size:15px;color:var(--leaf-deep);margin-bottom:12px;line-height:1.6}
+.bible p{margin:0 0 10px;font-size:17.5px;line-height:1.95}
+p{margin:0 0 1.25em}
+.key{background:linear-gradient(transparent 52%,var(--gold-soft) 52%);font-weight:600}
+h2{font-weight:700;font-size:clamp(22px,3.6vw,27px);line-height:1.5;margin:3.2em 0 1.1em;padding-top:1.1em;border-top:1px solid var(--line);color:var(--ink)}
+h2 .num{display:inline-block;min-width:1.6em;margin-right:.35em;color:var(--leaf);font-weight:700}
+.verse{margin:0 0 1.5em;padding:6px 0 6px 20px;border-left:4px solid var(--gold)}
+.verse p{margin:0 0 .6em;font-size:17.5px;line-height:1.95}
+.verse p:last-child{margin-bottom:0}
+.calling{position:relative;margin:2em -6px 2.2em;padding:34px 28px;text-align:center;border-radius:6px;background:radial-gradient(120% 120% at 50% 0%,#FFF6D6 0,#FFFDF4 62%);border:1px solid #EBD79B;box-shadow:0 0 0 6px rgba(255,236,170,.25)}
+.calling p{margin:0;font-size:clamp(20px,3.4vw,26px);line-height:1.75;font-weight:700;color:var(--gold-deep)}
+.story{margin:2em 0 2.2em;padding:24px 24px 8px;background:var(--mint);border:1px solid var(--line);border-radius:6px}
+.story .tag{font-family:"Noto Sans KR",sans-serif;font-weight:700;font-size:15px;color:var(--leaf-deep);margin:0 0 .9em;line-height:1.6}
+.story p{font-size:17.5px}
+.journey{list-style:none;margin:1.4em 0 2.4em;padding:0 0 0 6px;position:relative}
+.journey::before{content:"";position:absolute;left:19px;top:14px;bottom:14px;width:2px;background:linear-gradient(var(--leaf),var(--gold))}
+.journey li{position:relative;padding:0 0 1.5em 54px}
+.journey li:last-child{padding-bottom:0}
+.journey .n{position:absolute;left:0;top:2px;width:28px;height:28px;border-radius:50%;background:var(--paper);border:2px solid var(--leaf);color:var(--leaf-deep);font-family:"Noto Sans KR",sans-serif;font-weight:700;font-size:14px;line-height:24px;text-align:center}
+.journey li:last-child .n{border-color:var(--gold);color:var(--gold-deep)}
+.journey .t{display:block;font-weight:700;margin-bottom:.1em}
+.journey .d{display:block;font-size:17px;line-height:1.85}
+.close-h{font-weight:700;font-size:clamp(20px,3.3vw,24px);margin:3em 0 1em;color:var(--leaf-deep);line-height:1.5}
+.ask{margin:2em 0;padding:26px 24px;text-align:center;font-weight:700;font-size:clamp(19px,3vw,23px);line-height:1.8;background:var(--gold-soft);border-radius:6px}
+.rv{opacity:0;transform:translateY(12px);transition:opacity .8s ease,transform .8s ease}
+.rv.on{opacity:1;transform:none}
+.no-js .rv{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  .scene .beam,.scene .gaze,.scene .called{opacity:1;animation:none!important}
+  .rv{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+@media(max-width:520px){body{font-size:17px}.bible{padding:22px 18px 14px}.story{padding:20px 18px 6px}.calling{margin-left:0;margin-right:0;padding:28px 18px}}
+</style>
+</head>
+<body>
+
+<header class="hero" id="top">
+  <div class="hero-text">
+    <h1>삭개오의 이야기<span class="vh"> — </span><span class="sub">주님은 잃어버린 사람을 찾아오셨습니다</span></h1>
+  </div>
+  <div class="scene" role="img" aria-label="돌무화과나무 위의 삭개오와 그를 올려다보시며 부르시는 예수님">
+    <svg viewBox="0 90 1200 670" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DDEBE6"/><stop offset=".55" stop-color="#F3F3DD"/><stop offset="1" stop-color="#FFF1CC"/></linearGradient>
+ <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE59A" stop-opacity=".04"/><stop offset="1" stop-color="#FFD66B" stop-opacity=".55"/></linearGradient>
+ <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE9A6" stop-opacity=".75"/><stop offset="1" stop-color="#FFE9A6" stop-opacity="0"/></radialGradient>
+ <linearGradient id="hill1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D9E9C8"/><stop offset="1" stop-color="#C6DDB0"/></linearGradient>
+ <linearGradient id="hill2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BDD9A5"/><stop offset="1" stop-color="#A5C98C"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="1200" height="760" fill="url(#sky)"/>
+<path class="beam" d="M 360 -20 L 600 -20 L 830 450 L 690 460 Z" fill="url(#beam)"/>
+<path d="M0 610 C 200 560 400 600 600 585 C 800 570 1000 590 1200 560 L1200 760 L0 760Z" fill="url(#hill1)"/>
+<path d="M0 690 C 300 660 700 680 1200 650 L1200 760 L0 760Z" fill="url(#hill2)"/>
+<!-- tree -->
+<g fill="#6A4B30" stroke="#6A4B30" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M 815 764 C 828 650 824 540 838 430 L 884 430 C 894 540 904 650 922 764 Z" stroke="none"/>
+ <path d="M 850 480 C 810 455 770 430 680 395" fill="none" stroke-width="20"/>
+ <path d="M 862 450 C 900 400 960 380 1050 336" fill="none" stroke-width="18"/>
+ <path d="M 858 430 C 846 360 856 300 886 236" fill="none" stroke-width="16"/>
+ <path d="M 880 440 C 940 450 1000 430 1090 440" fill="none" stroke-width="12"/>
+</g>
+<g><ellipse cx="863" cy="323" rx="33" ry="21" transform="rotate(59 863 323)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="876" cy="343" rx="33" ry="17" transform="rotate(-44 876 343)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="1063" cy="374" rx="44" ry="26" transform="rotate(-64 1063 374)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="1024" cy="357" rx="41" ry="16" transform="rotate(17 1024 357)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="717" cy="202" rx="33" ry="20" transform="rotate(-66 717 202)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="901" cy="353" rx="37" ry="20" transform="rotate(-0 901 353)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="838" cy="319" rx="26" ry="18" transform="rotate(60 838 319)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="897" cy="121" rx="26" ry="16" transform="rotate(9 897 121)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="826" cy="474" rx="24" ry="17" transform="rotate(49 826 474)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="873" cy="483" rx="25" ry="22" transform="rotate(-14 873 483)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="761" cy="143" rx="43" ry="23" transform="rotate(-23 761 143)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="616" cy="287" rx="38" ry="17" transform="rotate(-2 616 287)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="675" cy="270" rx="29" ry="26" transform="rotate(-40 675 270)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="728" cy="260" rx="37" ry="16" transform="rotate(50 728 260)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="729" cy="208" rx="31" ry="18" transform="rotate(38 729 208)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="1076" cy="162" rx="37" ry="18" transform="rotate(-16 1076 162)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="1068" cy="205" rx="39" ry="25" transform="rotate(-43 1068 205)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="995" cy="258" rx="26" ry="16" transform="rotate(-2 995 258)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="944" cy="222" rx="38" ry="16" transform="rotate(-45 944 222)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="878" cy="358" rx="25" ry="17" transform="rotate(16 878 358)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="1029" cy="136" rx="29" ry="16" transform="rotate(-12 1029 136)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="684" cy="248" rx="44" ry="22" transform="rotate(55 684 248)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="902" cy="470" rx="42" ry="20" transform="rotate(13 902 470)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="622" cy="352" rx="39" ry="19" transform="rotate(-2 622 352)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="652" cy="318" rx="42" ry="23" transform="rotate(33 652 318)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="801" cy="142" rx="26" ry="24" transform="rotate(-4 801 142)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="1094" cy="328" rx="32" ry="21" transform="rotate(17 1094 328)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="675" cy="208" rx="31" ry="25" transform="rotate(-12 675 208)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="935" cy="277" rx="26" ry="23" transform="rotate(47 935 277)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="784" cy="143" rx="43" ry="16" transform="rotate(-67 784 143)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="980" cy="295" rx="31" ry="17" transform="rotate(55 980 295)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="723" cy="174" rx="37" ry="20" transform="rotate(57 723 174)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="721" cy="274" rx="42" ry="25" transform="rotate(43 721 274)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="728" cy="161" rx="42" ry="15" transform="rotate(-21 728 161)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="705" cy="281" rx="28" ry="20" transform="rotate(-31 705 281)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="901" cy="365" rx="41" ry="22" transform="rotate(30 901 365)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="1007" cy="327" rx="40" ry="15" transform="rotate(-27 1007 327)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="837" cy="182" rx="29" ry="24" transform="rotate(38 837 182)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="671" cy="313" rx="31" ry="16" transform="rotate(20 671 313)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="874" cy="381" rx="29" ry="19" transform="rotate(-45 874 381)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="1140" cy="300" rx="27" ry="24" transform="rotate(70 1140 300)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="1132" cy="385" rx="33" ry="22" transform="rotate(-52 1132 385)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="821" cy="326" rx="40" ry="25" transform="rotate(53 821 326)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="679" cy="202" rx="26" ry="18" transform="rotate(-15 679 202)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="619" cy="302" rx="31" ry="20" transform="rotate(-65 619 302)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="883" cy="121" rx="25" ry="24" transform="rotate(43 883 121)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="909" cy="371" rx="33" ry="26" transform="rotate(58 909 371)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="900" cy="368" rx="42" ry="21" transform="rotate(-8 900 368)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="658" cy="194" rx="30" ry="23" transform="rotate(4 658 194)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="1118" cy="207" rx="43" ry="25" transform="rotate(24 1118 207)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="1152" cy="309" rx="28" ry="21" transform="rotate(10 1152 309)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="911" cy="127" rx="35" ry="26" transform="rotate(58 911 127)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="885" cy="373" rx="35" ry="20" transform="rotate(-61 885 373)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="681" cy="275" rx="42" ry="20" transform="rotate(44 681 275)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="671" cy="269" rx="29" ry="23" transform="rotate(-66 671 269)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="1015" cy="203" rx="34" ry="21" transform="rotate(-0 1015 203)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="959" cy="383" rx="42" ry="15" transform="rotate(28 959 383)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="842" cy="311" rx="28" ry="22" transform="rotate(-48 842 311)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="732" cy="192" rx="36" ry="17" transform="rotate(6 732 192)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="962" cy="242" rx="36" ry="25" transform="rotate(-45 962 242)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="755" cy="147" rx="32" ry="24" transform="rotate(47 755 147)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="929" cy="246" rx="31" ry="23" transform="rotate(45 929 246)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="1035" cy="301" rx="28" ry="16" transform="rotate(26 1035 301)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="953" cy="454" rx="28" ry="16" transform="rotate(-3 953 454)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="869" cy="401" rx="33" ry="21" transform="rotate(-24 869 401)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="728" cy="252" rx="25" ry="17" transform="rotate(19 728 252)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="864" cy="391" rx="28" ry="17" transform="rotate(-13 864 391)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="1054" cy="233" rx="41" ry="25" transform="rotate(-58 1054 233)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="1136" cy="326" rx="36" ry="19" transform="rotate(-43 1136 326)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="767" cy="154" rx="27" ry="25" transform="rotate(34 767 154)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="999" cy="402" rx="32" ry="23" transform="rotate(37 999 402)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="1057" cy="225" rx="42" ry="26" transform="rotate(-56 1057 225)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="731" cy="264" rx="26" ry="21" transform="rotate(-45 731 264)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="970" cy="376" rx="44" ry="15" transform="rotate(37 970 376)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="671" cy="200" rx="34" ry="23" transform="rotate(-8 671 200)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="820" cy="147" rx="42" ry="21" transform="rotate(-35 820 147)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="843" cy="308" rx="26" ry="20" transform="rotate(48 843 308)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="653" cy="337" rx="25" ry="25" transform="rotate(36 653 337)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="826" cy="479" rx="35" ry="22" transform="rotate(50 826 479)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="1139" cy="270" rx="36" ry="19" transform="rotate(4 1139 270)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="881" cy="213" rx="37" ry="23" transform="rotate(60 881 213)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="1033" cy="258" rx="39" ry="16" transform="rotate(56 1033 258)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="1117" cy="273" rx="43" ry="18" transform="rotate(-3 1117 273)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="1006" cy="129" rx="26" ry="24" transform="rotate(-12 1006 129)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="906" cy="157" rx="37" ry="20" transform="rotate(-8 906 157)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="968" cy="369" rx="39" ry="24" transform="rotate(-19 968 369)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="744" cy="153" rx="40" ry="22" transform="rotate(55 744 153)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="1016" cy="376" rx="30" ry="18" transform="rotate(-43 1016 376)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="891" cy="358" rx="38" ry="22" transform="rotate(-43 891 358)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="762" cy="272" rx="26" ry="21" transform="rotate(17 762 272)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="1033" cy="457" rx="29" ry="26" transform="rotate(-47 1033 457)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="878" cy="190" rx="39" ry="24" transform="rotate(-22 878 190)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="1059" cy="280" rx="41" ry="23" transform="rotate(45 1059 280)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="848" cy="208" rx="31" ry="22" transform="rotate(43 848 208)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="1028" cy="460" rx="31" ry="16" transform="rotate(-10 1028 460)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="926" cy="294" rx="30" ry="24" transform="rotate(26 926 294)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="784" cy="456" rx="38" ry="20" transform="rotate(15 784 456)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="794" cy="445" rx="37" ry="19" transform="rotate(-39 794 445)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="791" cy="278" rx="42" ry="23" transform="rotate(13 791 278)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="855" cy="415" rx="30" ry="19" transform="rotate(-27 855 415)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="1111" cy="204" rx="31" ry="19" transform="rotate(-19 1111 204)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="937" cy="413" rx="31" ry="19" transform="rotate(33 937 413)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="1078" cy="324" rx="39" ry="25" transform="rotate(-45 1078 324)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="1065" cy="194" rx="27" ry="18" transform="rotate(-62 1065 194)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="975" cy="416" rx="35" ry="24" transform="rotate(-61 975 416)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="797" cy="214" rx="30" ry="15" transform="rotate(-55 797 214)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="973" cy="203" rx="39" ry="21" transform="rotate(-39 973 203)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="831" cy="238" rx="37" ry="20" transform="rotate(66 831 238)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="956" cy="128" rx="44" ry="19" transform="rotate(36 956 128)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="1061" cy="427" rx="43" ry="22" transform="rotate(54 1061 427)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="1123" cy="203" rx="37" ry="23" transform="rotate(-47 1123 203)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="724" cy="271" rx="43" ry="16" transform="rotate(-29 724 271)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="1019" cy="225" rx="42" ry="25" transform="rotate(-48 1019 225)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="620" cy="293" rx="30" ry="17" transform="rotate(42 620 293)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="732" cy="199" rx="36" ry="17" transform="rotate(30 732 199)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="1111" cy="263" rx="43" ry="22" transform="rotate(57 1111 263)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="879" cy="209" rx="42" ry="19" transform="rotate(54 879 209)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="1042" cy="145" rx="32" ry="17" transform="rotate(51 1042 145)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="1059" cy="256" rx="34" ry="18" transform="rotate(4 1059 256)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="978" cy="200" rx="33" ry="19" transform="rotate(-68 978 200)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="1009" cy="340" rx="27" ry="19" transform="rotate(-48 1009 340)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="957" cy="306" rx="35" ry="17" transform="rotate(-63 957 306)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="1070" cy="432" rx="26" ry="18" transform="rotate(45 1070 432)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="906" cy="448" rx="26" ry="23" transform="rotate(27 906 448)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="1090" cy="225" rx="32" ry="25" transform="rotate(41 1090 225)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="1048" cy="277" rx="32" ry="20" transform="rotate(-65 1048 277)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="787" cy="264" rx="44" ry="22" transform="rotate(8 787 264)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="669" cy="260" rx="43" ry="24" transform="rotate(-5 669 260)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="859" cy="438" rx="34" ry="18" transform="rotate(30 859 438)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="867" cy="114" rx="40" ry="17" transform="rotate(69 867 114)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="921" cy="143" rx="32" ry="16" transform="rotate(-44 921 143)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="1139" cy="324" rx="31" ry="24" transform="rotate(31 1139 324)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="710" cy="183" rx="33" ry="23" transform="rotate(-65 710 183)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="737" cy="170" rx="32" ry="16" transform="rotate(-53 737 170)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="725" cy="166" rx="34" ry="25" transform="rotate(27 725 166)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="619" cy="262" rx="44" ry="24" transform="rotate(28 619 262)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="1162" cy="311" rx="28" ry="18" transform="rotate(-33 1162 311)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="670" cy="253" rx="40" ry="24" transform="rotate(1 670 253)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="1010" cy="206" rx="30" ry="18" transform="rotate(5 1010 206)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="890" cy="164" rx="44" ry="21" transform="rotate(30 890 164)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="1006" cy="466" rx="25" ry="22" transform="rotate(9 1006 466)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="686" cy="292" rx="31" ry="16" transform="rotate(-12 686 292)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="863" cy="387" rx="35" ry="21" transform="rotate(-37 863 387)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="924" cy="210" rx="44" ry="24" transform="rotate(57 924 210)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="813" cy="173" rx="40" ry="20" transform="rotate(14 813 173)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="1136" cy="360" rx="37" ry="23" transform="rotate(-27 1136 360)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="955" cy="353" rx="27" ry="20" transform="rotate(37 955 353)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="690" cy="257" rx="27" ry="21" transform="rotate(10 690 257)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="1014" cy="409" rx="34" ry="16" transform="rotate(-14 1014 409)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="840" cy="347" rx="39" ry="23" transform="rotate(27 840 347)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="1108" cy="286" rx="38" ry="24" transform="rotate(57 1108 286)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="927" cy="454" rx="35" ry="20" transform="rotate(4 927 454)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="790" cy="131" rx="42" ry="23" transform="rotate(32 790 131)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="1155" cy="291" rx="42" ry="21" transform="rotate(-55 1155 291)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="831" cy="200" rx="42" ry="26" transform="rotate(-60 831 200)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="817" cy="318" rx="27" ry="22" transform="rotate(9 817 318)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="927" cy="453" rx="40" ry="16" transform="rotate(-56 927 453)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="932" cy="282" rx="39" ry="15" transform="rotate(-29 932 282)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="1067" cy="261" rx="36" ry="16" transform="rotate(-20 1067 261)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="865" cy="229" rx="27" ry="24" transform="rotate(-25 865 229)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="1102" cy="187" rx="38" ry="16" transform="rotate(50 1102 187)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="1079" cy="245" rx="27" ry="25" transform="rotate(-4 1079 245)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="1016" cy="229" rx="41" ry="23" transform="rotate(56 1016 229)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="798" cy="474" rx="32" ry="17" transform="rotate(39 798 474)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="891" cy="222" rx="40" ry="21" transform="rotate(-32 891 222)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="940" cy="197" rx="43" ry="22" transform="rotate(-28 940 197)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="869" cy="139" rx="25" ry="25" transform="rotate(58 869 139)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="946" cy="218" rx="40" ry="16" transform="rotate(-35 946 218)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="958" cy="458" rx="24" ry="25" transform="rotate(12 958 458)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="971" cy="247" rx="40" ry="21" transform="rotate(22 971 247)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="1073" cy="351" rx="39" ry="21" transform="rotate(68 1073 351)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="1047" cy="173" rx="29" ry="20" transform="rotate(15 1047 173)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="1050" cy="411" rx="34" ry="17" transform="rotate(-37 1050 411)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="948" cy="209" rx="43" ry="16" transform="rotate(-42 948 209)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="1099" cy="178" rx="24" ry="20" transform="rotate(-49 1099 178)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="892" cy="385" rx="25" ry="16" transform="rotate(50 892 385)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="929" cy="316" rx="29" ry="17" transform="rotate(41 929 316)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="848" cy="374" rx="39" ry="24" transform="rotate(45 848 374)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="889" cy="357" rx="32" ry="18" transform="rotate(1 889 357)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="997" cy="426" rx="25" ry="20" transform="rotate(40 997 426)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="1001" cy="377" rx="27" ry="23" transform="rotate(64 1001 377)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="865" cy="393" rx="29" ry="25" transform="rotate(-65 865 393)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="661" cy="321" rx="43" ry="26" transform="rotate(-4 661 321)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="1021" cy="197" rx="35" ry="18" transform="rotate(-35 1021 197)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="658" cy="196" rx="43" ry="25" transform="rotate(-27 658 196)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="632" cy="263" rx="25" ry="19" transform="rotate(21 632 263)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="729" cy="254" rx="32" ry="18" transform="rotate(-63 729 254)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="1060" cy="292" rx="36" ry="23" transform="rotate(-14 1060 292)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="860" cy="487" rx="41" ry="17" transform="rotate(25 860 487)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="845" cy="128" rx="43" ry="22" transform="rotate(-31 845 128)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="712" cy="210" rx="42" ry="23" transform="rotate(-15 712 210)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="1018" cy="405" rx="29" ry="24" transform="rotate(-51 1018 405)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="825" cy="142" rx="31" ry="23" transform="rotate(54 825 142)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="985" cy="225" rx="34" ry="17" transform="rotate(15 985 225)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="943" cy="122" rx="32" ry="21" transform="rotate(-26 943 122)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="899" cy="318" rx="33" ry="19" transform="rotate(-26 899 318)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="1077" cy="313" rx="27" ry="21" transform="rotate(-7 1077 313)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="737" cy="221" rx="28" ry="15" transform="rotate(-22 737 221)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="1028" cy="293" rx="39" ry="23" transform="rotate(-68 1028 293)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="985" cy="459" rx="38" ry="22" transform="rotate(-40 985 459)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="660" cy="273" rx="25" ry="19" transform="rotate(-15 660 273)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="901" cy="392" rx="40" ry="20" transform="rotate(57 901 392)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="1003" cy="320" rx="24" ry="19" transform="rotate(28 1003 320)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="762" cy="253" rx="30" ry="23" transform="rotate(49 762 253)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="791" cy="252" rx="40" ry="25" transform="rotate(-28 791 252)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="873" cy="344" rx="31" ry="21" transform="rotate(64 873 344)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="1042" cy="348" rx="32" ry="20" transform="rotate(17 1042 348)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="648" cy="286" rx="43" ry="19" transform="rotate(-7 648 286)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="993" cy="214" rx="33" ry="15" transform="rotate(-1 993 214)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="718" cy="197" rx="29" ry="15" transform="rotate(25 718 197)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="916" cy="433" rx="26" ry="24" transform="rotate(37 916 433)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="1153" cy="237" rx="42" ry="18" transform="rotate(-21 1153 237)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="726" cy="261" rx="28" ry="17" transform="rotate(-48 726 261)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="958" cy="296" rx="31" ry="18" transform="rotate(9 958 296)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="984" cy="299" rx="31" ry="23" transform="rotate(20 984 299)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="1023" cy="443" rx="40" ry="25" transform="rotate(68 1023 443)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="673" cy="282" rx="34" ry="17" transform="rotate(38 673 282)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="1056" cy="259" rx="29" ry="23" transform="rotate(30 1056 259)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="969" cy="158" rx="29" ry="17" transform="rotate(34 969 158)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="739" cy="180" rx="36" ry="25" transform="rotate(-68 739 180)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="760" cy="213" rx="37" ry="19" transform="rotate(-35 760 213)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="1009" cy="155" rx="30" ry="23" transform="rotate(-64 1009 155)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="837" cy="454" rx="41" ry="17" transform="rotate(47 837 454)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="1080" cy="218" rx="36" ry="23" transform="rotate(-15 1080 218)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="916" cy="414" rx="28" ry="16" transform="rotate(-49 916 414)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="1103" cy="274" rx="42" ry="18" transform="rotate(-49 1103 274)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="763" cy="196" rx="31" ry="18" transform="rotate(-2 763 196)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="1036" cy="365" rx="31" ry="17" transform="rotate(-69 1036 365)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="628" cy="244" rx="35" ry="17" transform="rotate(8 628 244)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="978" cy="347" rx="43" ry="25" transform="rotate(-31 978 347)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="930" cy="468" rx="41" ry="25" transform="rotate(-63 930 468)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="905" cy="418" rx="39" ry="19" transform="rotate(41 905 418)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="1073" cy="402" rx="26" ry="25" transform="rotate(68 1073 402)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="1080" cy="265" rx="36" ry="15" transform="rotate(56 1080 265)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="737" cy="258" rx="37" ry="24" transform="rotate(-18 737 258)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="961" cy="281" rx="25" ry="22" transform="rotate(-26 961 281)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="663" cy="237" rx="28" ry="23" transform="rotate(34 663 237)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="781" cy="188" rx="27" ry="19" transform="rotate(-21 781 188)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="851" cy="114" rx="32" ry="19" transform="rotate(0 851 114)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="1080" cy="399" rx="27" ry="16" transform="rotate(-67 1080 399)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="851" cy="476" rx="32" ry="23" transform="rotate(-39 851 476)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="828" cy="460" rx="40" ry="21" transform="rotate(53 828 460)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="962" cy="302" rx="26" ry="24" transform="rotate(9 962 302)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="1027" cy="276" rx="41" ry="21" transform="rotate(-5 1027 276)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="946" cy="328" rx="25" ry="22" transform="rotate(2 946 328)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="641" cy="233" rx="31" ry="18" transform="rotate(5 641 233)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="1164" cy="263" rx="27" ry="26" transform="rotate(51 1164 263)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="672" cy="181" rx="40" ry="17" transform="rotate(59 672 181)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="1057" cy="304" rx="25" ry="25" transform="rotate(69 1057 304)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="802" cy="307" rx="28" ry="15" transform="rotate(-21 802 307)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="720" cy="216" rx="25" ry="21" transform="rotate(20 720 216)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="888" cy="131" rx="43" ry="16" transform="rotate(52 888 131)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="1065" cy="178" rx="43" ry="26" transform="rotate(-23 1065 178)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="712" cy="258" rx="36" ry="25" transform="rotate(49 712 258)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="908" cy="230" rx="43" ry="21" transform="rotate(64 908 230)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="822" cy="420" rx="41" ry="25" transform="rotate(28 822 420)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="948" cy="374" rx="27" ry="23" transform="rotate(-45 948 374)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="755" cy="241" rx="30" ry="15" transform="rotate(17 755 241)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="997" cy="390" rx="30" ry="19" transform="rotate(-20 997 390)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="650" cy="211" rx="36" ry="18" transform="rotate(-18 650 211)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="894" cy="468" rx="38" ry="18" transform="rotate(-22 894 468)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="654" cy="356" rx="34" ry="17" transform="rotate(-38 654 356)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="947" cy="280" rx="32" ry="18" transform="rotate(-61 947 280)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="979" cy="212" rx="24" ry="22" transform="rotate(23 979 212)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="840" cy="160" rx="29" ry="20" transform="rotate(55 840 160)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="1041" cy="150" rx="33" ry="17" transform="rotate(22 1041 150)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="941" cy="375" rx="40" ry="25" transform="rotate(69 941 375)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="964" cy="288" rx="33" ry="18" transform="rotate(-19 964 288)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="975" cy="133" rx="24" ry="24" transform="rotate(-39 975 133)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="1074" cy="357" rx="44" ry="16" transform="rotate(28 1074 357)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="977" cy="410" rx="34" ry="21" transform="rotate(60 977 410)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="817" cy="164" rx="39" ry="16" transform="rotate(-15 817 164)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="1147" cy="374" rx="42" ry="22" transform="rotate(40 1147 374)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="875" cy="446" rx="27" ry="19" transform="rotate(-9 875 446)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="624" cy="243" rx="35" ry="16" transform="rotate(5 624 243)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="897" cy="222" rx="29" ry="20" transform="rotate(39 897 222)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="1164" cy="334" rx="26" ry="17" transform="rotate(-46 1164 334)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="1063" cy="301" rx="35" ry="17" transform="rotate(-50 1063 301)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="953" cy="438" rx="32" ry="15" transform="rotate(65 953 438)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="1056" cy="152" rx="32" ry="18" transform="rotate(33 1056 152)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="970" cy="432" rx="32" ry="16" transform="rotate(-64 970 432)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="911" cy="360" rx="42" ry="17" transform="rotate(-11 911 360)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="1140" cy="326" rx="42" ry="19" transform="rotate(0 1140 326)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="1053" cy="256" rx="31" ry="16" transform="rotate(21 1053 256)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="906" cy="318" rx="28" ry="16" transform="rotate(-14 906 318)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="628" cy="247" rx="34" ry="21" transform="rotate(63 628 247)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="615" cy="265" rx="24" ry="22" transform="rotate(65 615 265)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="817" cy="224" rx="36" ry="18" transform="rotate(15 817 224)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="972" cy="252" rx="35" ry="16" transform="rotate(-57 972 252)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="794" cy="231" rx="40" ry="22" transform="rotate(45 794 231)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="1170" cy="296" rx="26" ry="17" transform="rotate(-15 1170 296)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="968" cy="118" rx="39" ry="21" transform="rotate(61 968 118)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="1071" cy="292" rx="37" ry="25" transform="rotate(-23 1071 292)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="994" cy="163" rx="38" ry="24" transform="rotate(36 994 163)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="1077" cy="363" rx="26" ry="16" transform="rotate(7 1077 363)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="997" cy="358" rx="41" ry="16" transform="rotate(-54 997 358)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="910" cy="429" rx="41" ry="20" transform="rotate(-53 910 429)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="887" cy="276" rx="34" ry="20" transform="rotate(42 887 276)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="1026" cy="173" rx="28" ry="19" transform="rotate(12 1026 173)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="975" cy="253" rx="38" ry="20" transform="rotate(42 975 253)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="1082" cy="246" rx="34" ry="26" transform="rotate(12 1082 246)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="661" cy="296" rx="31" ry="20" transform="rotate(19 661 296)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="754" cy="134" rx="32" ry="23" transform="rotate(45 754 134)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="711" cy="267" rx="32" ry="16" transform="rotate(4 711 267)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="1032" cy="149" rx="41" ry="15" transform="rotate(-27 1032 149)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="807" cy="171" rx="34" ry="20" transform="rotate(-1 807 171)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="1049" cy="193" rx="35" ry="22" transform="rotate(-42 1049 193)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="701" cy="182" rx="44" ry="19" transform="rotate(-46 701 182)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="814" cy="471" rx="30" ry="24" transform="rotate(31 814 471)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="810" cy="176" rx="37" ry="18" transform="rotate(55 810 176)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="684" cy="294" rx="30" ry="18" transform="rotate(-32 684 294)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="695" cy="258" rx="35" ry="16" transform="rotate(45 695 258)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="915" cy="389" rx="37" ry="25" transform="rotate(5 915 389)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="1135" cy="248" rx="29" ry="20" transform="rotate(40 1135 248)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="804" cy="192" rx="29" ry="23" transform="rotate(20 804 192)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="652" cy="319" rx="43" ry="23" transform="rotate(10 652 319)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="927" cy="155" rx="30" ry="25" transform="rotate(68 927 155)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="1142" cy="363" rx="32" ry="17" transform="rotate(-50 1142 363)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="1125" cy="316" rx="38" ry="16" transform="rotate(-9 1125 316)" fill="#7DAF62" opacity=".93"/>
+<ellipse cx="808" cy="300" rx="38" ry="20" transform="rotate(-42 808 300)" fill="#86B56B" opacity=".93"/>
+<ellipse cx="1114" cy="207" rx="29" ry="17" transform="rotate(-39 1114 207)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="621" cy="296" rx="38" ry="22" transform="rotate(13 621 296)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="787" cy="174" rx="27" ry="25" transform="rotate(38 787 174)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="996" cy="308" rx="39" ry="24" transform="rotate(11 996 308)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="818" cy="474" rx="32" ry="18" transform="rotate(-40 818 474)" fill="#4B7A3E" opacity=".93"/>
+<ellipse cx="798" cy="242" rx="39" ry="18" transform="rotate(-68 798 242)" fill="#3F6A38" opacity=".93"/>
+<ellipse cx="902" cy="244" rx="43" ry="20" transform="rotate(21 902 244)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="694" cy="206" rx="40" ry="19" transform="rotate(-3 694 206)" fill="#6FA05A" opacity=".93"/>
+<ellipse cx="990" cy="342" rx="35" ry="21" transform="rotate(13 990 342)" fill="#5E8C4A" opacity=".93"/>
+<ellipse cx="713" cy="198" rx="31" ry="23" transform="rotate(-28 713 198)" fill="#7DAF62" opacity=".93"/></g>
+<!-- Zacchaeus -->
+<g>
+ <path d="M 736 410 L 722 433 L 725 454" fill="none" stroke="#7A6240" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+ <ellipse cx="724" cy="457" rx="9" ry="4" fill="#4A3524"/>
+ <path d="M 726 410 C 722 385 726 365 738 360 C 752 357 758 380 756 410 Z" fill="#C79A45"/>
+ <path d="M 726 396 L 756 396" stroke="#3E7C74" stroke-width="6"/>
+ <path d="M 750 372 L 764 350" stroke="#E8C39B" stroke-width="7" stroke-linecap="round"/>
+ <path d="M 730 392 L 716 400" stroke="#E8C39B" stroke-width="7" stroke-linecap="round"/>
+ <ellipse cx="740" cy="346" rx="12" ry="13.5" transform="rotate(-14 740 346)" fill="#E8C39B"/>
+ <path d="M 728 342 C 726 330 742 326 752 336 C 746 336 738 338 733 346 Z" fill="#4A3524"/>
+</g>
+<g>
+ <ellipse cx="780" cy="352" rx="34" ry="19" transform="rotate(-25 780 352)" fill="#5E8C4A"/>
+ <ellipse cx="795" cy="382" rx="32" ry="18" transform="rotate(20 795 382)" fill="#6FA05A"/>
+ <ellipse cx="772" cy="408" rx="28" ry="15" transform="rotate(-10 772 408)" fill="#4B7A3E"/>
+</g>
+<ellipse cx="540" cy="702" rx="64" ry="9" fill="#3F6A38" opacity=".22"/>
+<g opacity="0.75" fill="#A9BFA4"><path d="M 59.6 680 C 59.6 606.8 70.2 590.3 95.0 590.3 C 119.8 590.3 130.4 606.8 130.4 680 Z"/><ellipse cx="95" cy="575.0" rx="11.9" ry="13.0"/></g>
+<g opacity="0.75" fill="#B2C6AE"><path d="M 153.4 682 C 153.4 606.4 164.4 589.3 190.0 589.3 C 215.6 589.3 226.6 606.4 226.6 682 Z"/><ellipse cx="190" cy="573.4" rx="12.3" ry="13.4"/></g>
+<g opacity="0.75" fill="#A5BBA0"><path d="M 250.2 680 C 250.2 608.1 260.6 591.8 285.0 591.8 C 309.4 591.8 319.8 608.1 319.8 680 Z"/><ellipse cx="285" cy="576.8" rx="11.7" ry="12.8"/></g>
+<g opacity="0.75" fill="#AFC4AB"><path d="M 344.0 684 C 344.0 609.6 354.8 592.8 380.0 592.8 C 405.2 592.8 416.0 609.6 416.0 684 Z"/><ellipse cx="380" cy="577.2" rx="12.1" ry="13.2"/></g>
+<g opacity="0.75" fill="#A9BFA4"><path d="M 949.0 684 C 949.0 609.6 959.8 592.8 985.0 592.8 C 1010.2 592.8 1021.0 609.6 1021.0 684 Z"/><ellipse cx="985" cy="577.2" rx="12.1" ry="13.2"/></g>
+<g opacity="0.75" fill="#B2C6AE"><path d="M 1049.6 682 C 1049.6 608.8 1060.2 592.3 1085.0 592.3 C 1109.8 592.3 1120.4 608.8 1120.4 682 Z"/><ellipse cx="1085" cy="577.0" rx="11.9" ry="13.0"/></g>
+<g opacity="0.75" fill="#A5BBA0"><path d="M 1133.4 684 C 1133.4 608.4 1144.4 591.3 1170.0 591.3 C 1195.6 591.3 1206.6 608.4 1206.6 684 Z"/><ellipse cx="1170" cy="575.4" rx="12.3" ry="13.4"/></g>
+<g opacity="0.88" fill="#7F9A7B"><path d="M 8.4 708 C 8.4 601.4 23.9 577.3 60.0 577.3 C 96.1 577.3 111.6 601.4 111.6 708 Z"/><ellipse cx="60" cy="554.9" rx="17.4" ry="18.9"/></g>
+<g opacity="0.88" fill="#8AA486"><path d="M 92.0 710 C 92.0 610.8 106.4 588.4 140.0 588.4 C 173.6 588.4 188.0 610.8 188.0 710 Z"/><ellipse cx="140" cy="567.6" rx="16.2" ry="17.6"/></g>
+<g opacity="0.88" fill="#789474"><path d="M 172.2 708 C 172.2 598.9 188.0 574.2 225.0 574.2 C 262.0 574.2 277.8 598.9 277.8 708 Z"/><ellipse cx="225" cy="551.4" rx="17.8" ry="19.4"/></g>
+<g opacity="0.88" fill="#86A082"><path d="M 260.8 710 C 260.8 608.3 275.6 585.4 310.0 585.4 C 344.4 585.4 359.2 608.3 359.2 710 Z"/><ellipse cx="310" cy="564.0" rx="16.6" ry="18.0"/></g>
+<g opacity="0.88" fill="#7B9777"><path d="M 344.0 708 C 344.0 602.6 359.3 578.8 395.0 578.8 C 430.7 578.8 446.0 602.6 446.0 708 Z"/><ellipse cx="395" cy="556.7" rx="17.2" ry="18.7"/></g>
+<g opacity="0.88" fill="#86A082"><path d="M 895.2 710 C 895.2 607.1 910.1 583.8 945.0 583.8 C 979.9 583.8 994.8 607.1 994.8 710 Z"/><ellipse cx="945" cy="562.3" rx="16.8" ry="18.3"/></g>
+<g opacity="0.88" fill="#7B9777"><path d="M 977.8 708 C 977.8 600.1 993.5 575.8 1030.0 575.8 C 1066.5 575.8 1082.2 600.1 1082.2 708 Z"/><ellipse cx="1030" cy="553.1" rx="17.6" ry="19.1"/></g>
+<g opacity="0.88" fill="#8AA486"><path d="M 1067.0 710 C 1067.0 610.8 1081.4 588.4 1115.0 588.4 C 1148.6 588.4 1163.0 610.8 1163.0 710 Z"/><ellipse cx="1115" cy="567.6" rx="16.2" ry="17.6"/></g>
+<g opacity="0.88" fill="#789474"><path d="M 1139.0 708 C 1139.0 602.6 1154.3 578.8 1190.0 578.8 C 1225.7 578.8 1241.0 602.6 1241.0 708 Z"/><ellipse cx="1190" cy="556.7" rx="17.2" ry="18.7"/></g>
+<!-- Jesus -->
+<circle cx="540" cy="580" r="190" fill="url(#glow)"/>
+<g>
+ <path d="M 506 702 C 510 640 514 585 520 548 L 560 548 C 566 585 570 640 574 702 Q 540 714 506 702 Z" fill="#FFFDF4" stroke="#E4D2A0" stroke-width="1.5"/>
+ <path d="M 518 546 Q 498 606 497 694 L 523 698 Q 523 622 548 582 L 560 548 Z" fill="#9DB8CC"/>
+ <path d="M 558 552 L 608 528" stroke="#E4D2A0" stroke-width="15" stroke-linecap="round"/>
+ <path d="M 558 552 L 608 528" stroke="#FFFDF4" stroke-width="12" stroke-linecap="round"/>
+ <ellipse cx="615" cy="525" rx="8" ry="5" transform="rotate(-24 615 525)" fill="#EBC9A0"/>
+ <rect x="533" y="524" width="14" height="26" fill="#EBC9A0"/>
+ <path d="M 556 492 C 528 478 512 500 520 528 L 524 562 L 550 554 Z" fill="#5A3F2A"/>
+ <ellipse cx="542" cy="508" rx="15" ry="19" transform="rotate(-16 542 508)" fill="#EBC9A0"/>
+ <path d="M 527 502 C 530 485 554 486 558 500 C 548 495 538 497 531 510 Z" fill="#5A3F2A"/>
+</g>
+<path class="gaze" d="M 556 488 C 604 430 664 384 722 344" fill="none" stroke="#E0A526" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="0.1 11"/>
+<g class="called" text-anchor="end" font-family="Noto Serif KR, Noto Serif CJK KR, serif" font-weight="700" font-size="34"><text x="560" y="395" fill="none" stroke="#FFF8E0" stroke-width="7" stroke-linejoin="round">삭개오야</text><text x="560" y="395" fill="#7A4E0C">삭개오야</text></g>
+</svg>
+  </div>
+</header>
+<main>
+<section class="bible">
+<p class="ref">성경: 누가복음 19장 1~10절</p>
+<p>예수님께서 여리고에 들어가셔서 거리를 지나가고 계셨다.</p>
+<p>마침 거기에 삭개오라는 사람이 있었는데, 그는 세리장이고 또한 부자였다.</p>
+<p>그는 예수님께서 어떤 분이신지 보려고 애를 썼지만, 무리 때문에 볼 수가 없었다. 왜냐하면 그는 키가 작았기 때문이다.</p>
+<p>그래서 그는 예수님을 보려고 앞질러 달려가서 돌무화과나무에 올라갔다. 왜냐하면 예수님께서 거기를 곧 지나가실 것이기 때문이었다.</p>
+<p>예수님께서 거기에 이르시어 위를 쳐다보시며 “삭개오여, 어서 내려오십시오. 오늘 내가 그대의 집에 머물러야 하겠습니다.”라고 하시니,</p>
+<p>삭개오가 급히 내려와, 기뻐하며 예수님을 영접하였다.</p>
+<p>이것을 보고서, 사람들이 모두 “그가 죄인과 함께 묵으러 들어갔구나.”라고 하며 투덜거렸다.</p>
+<p>삭개오가 서서 주님께 “주님, 보십시오, 내 소유의 절반을 가난한 사람들에게 주고, 내가 누구의 것을 속여 빼앗았다면 네 배로 갚겠습니다.”라고 하니,</p>
+<p>예수님께서 그에게 말씀하셨다. “구원이 오늘 이 집에 이르렀습니다. 왜냐하면 이 사람도 아브라함의 자손이기 때문입니다.</p>
+<p>사람의 아들이 온 것은 잃어버린 사람을 찾아 구원하기 위한 것입니다.”</p>
+</section>
+
+<p>삭개오의 이야기는 단순히 한 세리가 예수님을 만나 회개하고 변화된 이야기가 아닙니다. 이 이야기 안에는 사람을 향한 하나님의 마음과 하나님의 경륜이 담겨 있습니다.</p>
+<p><span class="key">특히 우리가 주목해야 할 것은 삭개오가 예수님을 찾아 나섰다는 사실보다 예수님께서 삭개오를 찾아오셨다는 사실입니다.</span></p>
+<p>이것이 이 이야기의 중심입니다.</p>
+
+<h2 class="rv"><span class="num">1.</span>삭개오의 직업은 그를 사람들로부터 멀어지게 했습니다</h2>
+<p>누가복음 19장 2절은 이렇게 말씀합니다.</p>
+<div class="verse"><p>"보십시오, 삭개오라는 사람이 있었는데, 그는 세리장이요 또한 부자였습니다."</p></div>
+<p>삭개오는 세리장이었습니다.</p>
+<p>당시 이스라엘은 로마의 지배를 받고 있었고, 세리는 로마를 위해 세금을 거두는 일을 했습니다. 더욱이 세금 징수 과정에서 부당하게 더 많은 돈을 거두는 일도 있었기 때문에 세리는 사람들에게 미움을 받았습니다.</p>
+<p>삭개오는 단순히 세금을 걷는 사람이 아니라 세리들을 관리하는 세리장이었습니다. 그러니 사람들의 시선이 얼마나 차가웠겠습니까?</p>
+<p>그는 부자였습니다. 그러나 돈이 많다고 해서 사람들의 마음을 얻을 수 있었던 것은 아닙니다.</p>
+<p>사람들은 그를 부자로 보았지만, 그를 가까이하고 싶어 하지는 않았을 것입니다. 그와 함께 식사하고 싶어 하지 않았을 것이며, 그를 신뢰하지도 않았을 것입니다.</p>
+<p>여기서 우리는 한 가지 중요한 사실을 발견합니다.</p>
+<p><span class="key">사람은 많은 것을 소유하고 있어도 정작 사람과의 관계에서는 가난할 수 있습니다.</span></p>
+<p>삭개오에게는 돈이 있었지만 사람들의 사랑과 신뢰가 없었습니다. 세상에서 성공한 것처럼 보였지만 마음 깊은 곳에는 채워지지 않는 무언가가 있었을 것입니다.</p>
+<p>그렇다고 성경이 삭개오의 내면에 어떤 감정이 있었는지 직접 기록하지는 않습니다. 그러나 그가 예수님을 만나려고 적극적으로 나섰다는 사실은 주목할 만합니다.</p>
+
+<h2 class="rv"><span class="num">2.</span>그는 사람들 틈에 들어갈 수 없어서 나무 위로 올라갔습니다</h2>
+<p>누가복음 19장 3~4절입니다.</p>
+<div class="verse"><p>" 그는 예수님께서 어떤 분이신지 보려고 애를 썼지만, 무리 때문에 볼 수가 없었다. 왜냐하면 그는 키가 작았기 때문이다.</p>
+<p>그래서 그는 예수님을 보려고 앞질러 달려가서 돌무화과나무에 올라갔다. 왜냐하면 예수님께서 거기를 곧 지나가실 것이기 때문이었다."</p></div>
+<p>이 장면을 조금 천천히 생각해 보겠습니다.</p>
+<p>예수님께서 여리고를 지나가신다는 소문이 퍼졌습니다. 많은 사람이 예수님을 보려고 모여들었습니다.</p>
+<p>그런데 삭개오도 예수님을 보고 싶었습니다.</p>
+<p>여기서 한 가지 재미있는 장면이 나옵니다.</p>
+<p>그는 세리장이었고 부자였습니다. 아마 사회적으로는 상당한 지위와 권력을 가지고 있었을 것입니다. 그런데 예수님을 보려는 순간, 그는 그 지위와 체면으로 아무것도 할 수 없었습니다.</p>
+<p>사람들이 앞을 가로막고 있었기 때문입니다.</p>
+<p>키도 작았으니 사람들 사이로 들어가 예수님을 볼 수 없었습니다.</p>
+<p>결국 그는 앞서 달려가 돌무화과나무 위로 올라갔습니다.</p>
+<p>여러분, 이 장면을 생각해 보십시오.</p>
+<p>사람들에게 손가락질 받던 세리장이 나무 위에 올라가 있습니다. 다른 사람들의 눈에는 우스꽝스러운 모습이었을지도 모릅니다.</p>
+<p><span class="key">그러나 삭개오에게는 체면보다 예수님을 보는 것이 더 중요했습니다.</span></p>
+<p>그는 사람들 사이에 섞이지 못했지만, 예수님을 보고 싶은 마음만은 포기하지 않았습니다.</p>
+<p>여기서 돌무화과나무를 단순히 키가 작은 삭개오가 올라간 나무로만 볼 필요는 없습니다. 이 장면은 예수님을 향해 나아가려는 한 사람의 간절한 모습을 보여 줍니다.</p>
+<div class="story rv">
+<p class="tag">쉬운 예화</p>
+<p>어떤 사람이 오랫동안 사람들에게 외면당하며 살아왔다고 생각해 보십시오.</p>
+<p>그 사람은 사람들과 함께 웃고 이야기하는 자리에서도 마음 한구석이 늘 외롭습니다. 누군가 자신에게 다가오면 혹시 자신을 이용하려는 것은 아닌지 의심하고, 자신을 받아 주지 않을 것이라고 생각합니다.</p>
+<p>그러던 어느 날, 자신을 조건 없이 받아 주는 분이 오셨다는 이야기를 듣습니다.</p>
+<p>그분을 만나고 싶지만 사람들 사이로 들어갈 용기가 없습니다.</p>
+<p>그래서 멀리서라도 그분을 보려고 높은 곳에 올라갑니다.</p>
+<p>이것이 삭개오의 모습과 닮아 있습니다.</p>
+</div>
+<p>그런데 놀라운 일이 일어납니다.</p>
+<p>삭개오는 예수님을 보려고 나무 위에 올라갔지만, 정작 예수님께서는 그를 먼저 보셨습니다.</p>
+
+<h2 class="rv"><span class="num">3.</span>예수님은 삭개오를 먼저 알아보셨습니다</h2>
+<p>누가복음 19장 5절입니다.</p>
+<div class="calling rv"><p>" 예수님께서 거기에 이르시어 위를 쳐다보시며 “삭개오여, 어서 내려오십시오. 오늘 내가 그대의 집에 머물러야 하겠습니다.”라고 하시니,"</p></div>
+<p>저는 이 말씀이 참 감동적이라고 생각합니다.</p>
+<p>삭개오는 예수님이 어떤 분인지 알고 싶었습니다. 그러나 예수님은 이미 삭개오가 누구인지 알고 계셨습니다.</p>
+<p>사람들은 삭개오를 세리장이라고 불렀습니다. 죄인이라고 불렀습니다. 가까이해서는 안 될 사람이라고 여겼습니다.</p>
+<p><span class="key">그러나 예수님은 그를 보시고 "삭개오야!" 하고 이름을 불러 주셨습니다.</span></p>
+<p>이름을 부르셨다는 것은 참으로 의미가 있습니다.</p>
+<p>사람들은 그에게 붙여진 직업과 사회적 평가를 보았지만, 주님은 한 사람을 보셨습니다.</p>
+<p>사람들은 그의 과거를 보았지만, 주님은 그 사람을 찾아오셨습니다.</p>
+<p>더 놀라운 것은 예수님께서 이렇게 말씀하셨다는 사실입니다.</p>
+<div class="verse"><p>" 오늘 내가 그대의 집에 머물러야 하겠습니다."</p></div>
+<p>예수님은 단지 길에서 삭개오를 만나 몇 마디 말씀을 나누려고 하신 것이 아닙니다. 그의 집에 들어가 함께 머무시겠다고 하셨습니다.</p>
+<p>여기서 하나님의 경륜을 볼 수 있습니다.</p>
+<p>하나님께서 원하시는 것은 단순히 죄인을 멀리서 용서해 주시는 것만이 아닙니다. 하나님 자신이 사람 안으로 들어오셔서 사람과 함께 거하시고, 사람의 생명이 되시는 것입니다.</p>
+<p>주님은 삭개오의 삶 바깥에서 그를 평가하신 것이 아니라 그의 집 안으로 들어가기를 원하셨습니다.</p>
+<div class="story rv">
+<p class="tag">쉬운 예화</p>
+<p>어떤 사람이 오랫동안 잘못된 생활을 했다고 생각해 보십시오.</p>
+<p>사람들은 그에게 말합니다.</p>
+<p>"당신은 먼저 생활을 고쳐야 합니다. 잘못한 것을 바로잡고, 사람들에게 인정받을 만한 사람이 되면 그때 우리와 함께할 수 있습니다."</p>
+<p>그런데 어떤 분이 찾아와 이렇게 말합니다.</p>
+<p>"당신이 먼저 모든 것을 고쳐야 내가 당신을 찾아가는 것이 아닙니다. 내가 당신과 함께하면서 당신의 삶을 새롭게 하겠습니다. 오늘 당신의 집에 들어가겠습니다."</p>
+<p>이것이 삭개오에게 일어난 일입니다.</p>
+</div>
+<p>주님은 삭개오에게 먼저 삶을 정돈하라고 요구하지 않으셨습니다. 먼저 그를 찾아가셨고, 그의 집에 들어가기를 원하셨습니다.</p>
+<p>우리는 흔히 이렇게 생각합니다.</p>
+<p>'내가 좀 더 깨끗해지면 주님께 나아가야지.'</p>
+<p>'내가 나쁜 습관을 끊으면 주님을 제대로 믿어야지.'</p>
+<p>그러나 복음은 순서가 다릅니다.</p>
+<p><span class="key">주님을 먼저 영접하는 것이고, 주님께서 들어오실 때 우리의 삶이 변화되기 시작하는 것입니다.</span></p>
+
+<h2 class="rv"><span class="num">4.</span>주님을 영접하자 삭개오의 삶이 달라졌습니다</h2>
+<p>누가복음 19장 6~8절입니다.</p>
+<div class="verse"><p>" 삭개오가 급히 내려와, 기뻐하며 예수님을 영접하였다.</p>
+<p>이것을 보고서, 사람들이 모두 “그가 죄인과 함께 묵으러 들어갔구나.”라고 하며 투덜거렸다.</p>
+<p>삭개오가 서서 주님께 “주님, 보십시오, 내 소유의 절반을 가난한 사람들에게 주고, 내가 누구의 것을 속여 빼앗았다면 네 배로 갚겠습니다.”라고 하니,"</p></div>
+<p>그런데 8절을 보면 놀라운 변화가 나타납니다.</p>
+<div class="verse"><p>"삭개오가 서서 주님께 말씀드렸습니다. 주님, 보십시오, 내 소유의 절반을 가난한 사람들에게 주고, 내가 누구의 것을 속여 빼앗았다면 네 배로 갚겠습니다."</p></div>
+<p>여기서 우리는 무엇을 보게 됩니까?</p>
+<p>삭개오는 예수님을 만나기 전에도 부자였습니다. 그러나 예수님을 영접한 후에는 자신의 재산을 바라보는 관점이 달라졌습니다.</p>
+<p>이전에는 돈을 모으는 것이 중요했을지 모르지만, 이제는 다른 사람의 것을 돌려주고 가난한 사람을 돕겠다고 합니다.</p>
+<p>이것은 단순히 마음이 착해진 정도의 변화가 아닙니다.</p>
+<p>그의 마음을 지배하던 가치관이 바뀐 것입니다.</p>
+<p>돈이 그의 삶의 중심에 있었지만, 이제 주님을 만난 후에는 돈이 더 이상 그의 주인이 될 수 없었습니다.</p>
+<p>여기서 한 가지 중요한 사실을 보아야 합니다.</p>
+<p>삭개오는 재산의 절반을 나누고 네 배로 갚았기 때문에 구원받은 것이 아닙니다. 주님을 영접한 결과로 그의 생활에 변화가 나타난 것입니다.</p>
+<p><span class="key">구원은 우리가 선한 일을 많이 해서 얻는 보상이 아닙니다. 주님께서 우리 안에 들어오셔서 우리의 생명이 되실 때 나타나는 변화입니다.</span></p>
+<div class="story rv">
+<p class="tag">쉬운 예화 — 집에 새로운 주인이 들어오면</p>
+<p>오랫동안 어둡고 정돈되지 않은 집이 있다고 생각해 보십시오.</p>
+<p>집 안에는 오래된 물건이 쌓여 있고, 창문은 닫혀 있으며, 공기도 탁합니다.</p>
+<p>그런데 그 집에 빛이 들어오기 시작합니다.</p>
+<p>창문을 열고 햇빛이 들어오면 어두웠던 곳이 밝아집니다. 먼지가 보이기 시작하고, 정리해야 할 것들이 드러납니다.</p>
+<p>빛이 들어오기 전에는 어둠 속에 무엇이 있는지도 몰랐습니다.</p>
+<p>그러나 빛이 들어오면 무엇을 정리해야 하는지 알게 됩니다.</p>
+<p>우리의 마음도 그렇습니다.</p>
+<p>주님께서 우리 안에 들어오시면 이전에는 당연하게 생각했던 생활방식이 달라지기 시작합니다.</p>
+<p>돈을 바라보는 관점도 달라지고, 사람을 대하는 태도도 달라지고, 과거에 붙들고 있던 것들을 내려놓게 됩니다.</p>
+<p>이것이 생명의 변화입니다.</p>
+</div>
+<p>주님은 우리의 행동 몇 가지를 고치시는 분에 그치지 않으십니다. 우리 안에 들어오셔서 우리 존재 전체를 변화시키기를 원하십니다.</p>
+
+<h2 class="rv"><span class="num">5.</span>사람들은 죄인이라고 했지만, 주님은 구원이 이 집에 이르렀다고 하셨습니다</h2>
+<p>누가복음 19장 7절을 보면 사람들이 수군거렸습니다.</p>
+<div class="verse"><p>" 그가 죄인과 함께 묵으러 들어갔구나."</p></div>
+<p>사람들의 관점에서는 예수님께서 잘못된 일을 하시는 것처럼 보였습니다.</p>
+<p>왜 하필 저런 사람의 집에 들어가시는가?</p>
+<p>왜 저런 죄인과 함께하시는가?</p>
+<p>그러나 예수님께서는 전혀 다른 말씀을 하셨습니다.</p>
+<p>누가복음 19장 9절입니다.</p>
+<div class="verse"><p>" 예수님께서 그에게 말씀하셨다. “구원이 오늘 이 집에 이르렀습니다. 왜냐하면 이 사람도 아브라함의 자손이기 때문입니다."</p></div>
+<p>사람들은 삭개오를 공동체에서 밀어냈지만, 주님은 그를 아브라함의 자손이라고 선언하셨습니다.</p>
+<p>사람들은 그가 과거에 어떤 사람이었는지를 보았지만, 주님은 그에게 임한 구원을 보셨습니다.</p>
+<p>여기서 하나님의 경륜을 깊이 생각해 볼 수 있습니다.</p>
+<p>하나님은 사람을 죄인이라는 상태에 그대로 두기를 원하지 않으십니다. 하나님께서 사람을 창조하신 목적은 사람이 하나님을 받아들이고 하나님을 표현하는 존재가 되는 것입니다.</p>
+<p>에베소서 3장 16절은 이렇게 말씀합니다.</p>
+<div class="verse"><p>" 아버지께서 그분의 영광의 풍성을 따라 그분의 영을 통하여 능력으로 여러분을 속사람에 이르도록 강하게 해 주시고 "</p></div>
+<p>하나님은 사람의 겉모습만 바꾸시는 것이 아니라 속사람을 강하게 하시고, 그 안에서 일하시기를 원하십니다.</p>
+<p>삭개오의 이야기는 한 사람이 예수님을 만났다는 사건을 넘어, 하나님께서 사람 안으로 들어오셔서 그 사람의 삶을 새롭게 하시는 모습을 보여 줍니다.</p>
+
+<h2 class="rv"><span class="num">6.</span>삭개오의 이야기에서 하나님의 경륜이 가장 분명하게 드러납니다</h2>
+<p>누가복음 19장 10절입니다.</p>
+<div class="verse"><p>" 람의 아들이 온 것은 잃어버린 사람을 찾아 구원하기 위한 것입니다 ."</p></div>
+<p>저는 이 말씀이 삭개오 이야기의 결론이면서 동시에 하나님의 마음을 보여 주는 말씀이라고 생각합니다.</p>
+<p>예수님은 왜 이 땅에 오셨습니까?</p>
+<p>잃어버린 사람을 찾으러 오셨습니다.</p>
+<p>여기서 우리는 '잃어버렸다'는 말의 의미를 깊이 생각해야 합니다.</p>
+<p>삭개오는 세상적으로는 잃어버린 것이 없는 사람처럼 보였습니다.</p>
+<p>돈도 있었고, 직업도 있었고, 사회적 지위도 있었습니다.</p>
+<p>그러나 하나님과의 관계에서 보면 그는 잃어버린 사람이었습니다.</p>
+<p>사람은 하나님을 떠나 자기 방식대로 살아갈 때, 세상에서 아무리 많은 것을 얻어도 하나님께서 사람을 창조하신 목적을 잃어버릴 수 있습니다.</p>
+<p>하나님은 사람에게 단순히 세상에서 잘살고 성공하는 것만을 원하신 것이 아닙니다.</p>
+<p>하나님 자신의 생명을 사람 안에 나누어 주시고, 사람이 하나님을 담고 표현하기를 원하셨습니다.</p>
+<p>이것이 하나님의 경륜입니다.</p>
+<p>그런데 사람이 타락하여 하나님에게서 멀어졌습니다. 사람은 자기 자신을 위해 살고, 돈을 위해 살고, 자신의 욕망을 채우기 위해 살게 되었습니다.</p>
+<p>삭개오는 그러한 사람의 모습을 보여 주는 한 사례입니다.</p>
+<p>그러나 주님은 그런 사람을 포기하지 않으셨습니다.</p>
+<p>주님께서 삭개오를 찾아오셨고, 그의 집에 들어가셨으며, 그에게 구원이 이르게 하셨습니다.</p>
+<p>하나님의 구원은 잃어버린 사람을 다시 하나님께로 돌아오게 하고, 하나님 자신을 사람 안에 얻으시는 것입니다.</p>
+<div class="story rv">
+<p class="tag">쉬운 예화 — 집을 떠난 자녀를 찾아가는 아버지</p>
+<p>한 아들이 아버지의 집을 떠났다고 생각해 보십시오.</p>
+<p>아들은 자기 마음대로 살고 싶어서 집을 떠났습니다. 돈을 벌고, 자기 인생을 즐기고, 자신이 원하는 것을 얻으며 살아갑니다.</p>
+<p>처음에는 자유롭다고 생각했습니다.</p>
+<p>그러나 시간이 지나면서 아들은 아버지와의 관계를 잃어버렸습니다.</p>
+<p>아들은 집을 떠나 돈을 벌었지만 아버지의 사랑을 잃었습니다.</p>
+<p>아버지는 그 아들이 돌아오기를 기다립니다.</p>
+<p>그런데 어느 날 아버지는 아들이 있는 곳으로 직접 찾아갑니다.</p>
+<p>아버지가 찾아간 이유는 아들의 재산을 빼앗거나 잘못을 따지기 위해서가 아닙니다.</p>
+<p>아들을 다시 아버지의 집으로 데려오고, 아버지와 함께하는 관계를 회복하기 위해서입니다.</p>
+</div>
+<p>삭개오를 찾아오신 예수님도 그러하셨습니다.</p>
+<p>주님은 삭개오의 재산이 필요해서 찾아가신 것이 아닙니다. 그의 사회적 지위가 필요해서도 아니었습니다.</p>
+<p><span class="key">주님은 삭개오라는 사람을 얻기 원하셨습니다.</span></p>
+<p>이것이 하나님의 마음입니다.</p>
+
+<h2 class="rv"><span class="num">7.</span>삭개오의 이야기를 통해 우리가 발견해야 할 것</h2>
+<p>이제 삭개오의 이야기를 우리의 삶에 적용해 보겠습니다.</p>
+<p>우리는 삭개오와 다른 사람이라고 생각할 수 있습니다.</p>
+<p>나는 세리도 아니고, 부당하게 세금을 거두는 사람도 아니며, 사회에서 손가락질받는 사람도 아니라고 생각할 수 있습니다.</p>
+<p>그러나 조금 더 깊이 들어가 보면 우리도 삭개오와 같은 모습을 가지고 있을 수 있습니다.</p>
+<p>어떤 사람은 돈을 붙들고 살아갑니다.</p>
+<p>어떤 사람은 자신의 자존심을 붙들고 살아갑니다.</p>
+<p>어떤 사람은 사람들에게 인정받으려고 살아갑니다.</p>
+<p>어떤 사람은 자신의 성공과 경험을 의지하며 살아갑니다.</p>
+<p>겉으로는 신앙생활을 하고 있지만 실제 삶의 중심에는 여전히 자기 자신이 자리 잡고 있을 수 있습니다.</p>
+<p>그렇다면 우리도 주님께서 찾아오셔야 할 사람들입니다.</p>
+<p>삭개오는 예수님을 보기 위해 나무에 올라갔습니다. 그러나 주님은 그를 나무 위에 계속 머물게 하지 않으셨습니다.</p>
+<div class="verse"><p>" 삭개오여, 어서 내려오십시오."</p></div>
+<p>저는 이 말씀을 묵상하면서 이런 생각을 해 봅니다.</p>
+<p>우리는 때로 주님을 보고 싶어 하면서도 자신이 만들어 놓은 위치와 방식에서 내려오지 않으려 합니다.</p>
+<p>자신의 생각, 자신의 판단, 자신의 생활방식, 자신의 자랑을 붙들고 주님을 바라보려고 합니다.</p>
+<p>그러나 주님은 우리에게 말씀하십니다.</p>
+<p>"내려오너라. 내가 너의 집에 들어가겠다."</p>
+<p>주님은 단순히 우리에게 구경거리가 되기를 원하지 않으십니다. 우리의 생활 한가운데 들어오기를 원하십니다.</p>
+<p>우리의 가정에, 우리의 일터에, 우리의 인간관계에, 우리의 마음 깊은 곳에 들어오기를 원하십니다.</p>
+<p>삭개오에게 일어난 변화는 예수님을 나무 위에서 바라보았을 때가 아니라, 예수님을 자기 집에 영접했을 때 나타났습니다.</p>
+<p>이것이 우리가 놓치지 말아야 할 부분입니다.</p>
+<p>마지막으로, 삭개오의 이야기에서 하나님의 경륜을 한눈에 살펴보겠습니다.</p>
+
+<h3 class="close-h rv">삭개오에게 일어난 하나님의 구원의 역사</h3>
+<ol class="journey">
+<li class="rv"><span class="n">1</span><span class="t">1. 잃어버린 사람</span><span class="d">삭개오는 부자였지만 하나님과의 관계에서 잃어버린 사람이었습니다.</span></li>
+<li class="rv"><span class="n">2</span><span class="t">2. 주님을 보고 싶은 갈망</span><span class="d">사람들 사이에 들어갈 수 없었지만 예수님을 보려고 나무에 올라갔습니다.</span></li>
+<li class="rv"><span class="n">3</span><span class="t">3. 먼저 찾아오신 주님</span><span class="d">주님은 삭개오를 바라보시고 그의 이름을 부르셨습니다.</span></li>
+<li class="rv"><span class="n">4</span><span class="t">4. 주님을 집에 영접함</span><span class="d">삭개오는 기뻐하며 예수님을 자기 집에 모셨습니다.</span></li>
+<li class="rv"><span class="n">5</span><span class="t">5. 생명의 변화</span><span class="d">돈을 향하던 마음이 바뀌고, 다른 사람의 손해를 회복시키려는 변화가 나타났습니다.</span></li>
+<li class="rv"><span class="n">6</span><span class="t">6. 구원의 완성으로 향하는 하나님의 목적</span><span class="d">잃어버린 사람을 찾아 구원하시고, 하나님과 사람의 관계를 회복하십니다.</span></li>
+</ol>
+
+<h3 class="close-h rv">우리가 마지막으로 마음에 새겨야 할 말씀</h3>
+<p>누가복음 19장 10절입니다.</p>
+<div class="calling rv"><p>" 사람의 아들이 온 것은 잃어버린 사람을 찾아 구원하기 위한 것입니다."</p></div>
+<p>삭개오의 이야기는 우리에게 한 가지 질문을 남깁니다.</p>
+<div class="ask rv">나는 예수님을 멀리서 바라보는 사람입니까, 아니면 예수님을 내 삶 안에 영접한 사람입니까?</div>
+<p>주님은 우리가 종교적인 생활을 잘하는 사람으로만 남아 있기를 원하지 않으십니다.</p>
+<p>우리 안에 들어오셔서 우리의 생명이 되시고, 우리의 생각과 사랑과 생활을 변화시키며, 마침내 우리를 통해 하나님 자신을 표현하기를 원하십니다.</p>
+<p>이것이 창세기에서 시작하여 요한계시록의 새 예루살렘에서 완성되는 하나님의 영원한 경륜과 연결됩니다.</p>
+<p>처음에 하나님은 사람을 그분의 형상대로 창조하셨습니다. 그리고 마지막에는 하나님과 사람이 영원히 함께 거하는 새 예루살렘이 나타납니다.</p>
+<p>삭개오의 작은 집에 들어가신 예수님은 결국 하나님과 사람이 영원히 함께 거하는 그 큰 목적을 향해 일하고 계셨던 것입니다.</p>
+<p><span class="key">사랑하는 여러분, 주님은 우리의 인생을 멀리서 바라보시는 분이 아닙니다. 우리 안에 들어오셔서 우리를 얻기 원하시는 분입니다.</span></p>
+<p>삭개오가 주님을 자기 집에 영접했듯이, 우리도 주님께 우리의 삶 전체를 열어 드리기를 원합니다.</p>
+</main>
+
+<script>
+(function(){
+  var d=document.documentElement; d.classList.remove('no-js');
+  var hero=document.getElementById('top');
+  requestAnimationFrame(function(){requestAnimationFrame(function(){hero.classList.add('go');});});
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('on');});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:.08});
+  els.forEach(function(e){io.observe(e);});
+})();
+</script>
+</body>
+</html>
