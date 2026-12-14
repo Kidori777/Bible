@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>베데스다 못의 이야기로 풀어보는 복음</title>
+<meta name="description" content="38년 동안 누워 있던 사람을 찾아오신 예수님 — 종교는 사람을 낫게 할 수 없지만, 생명이신 그리스도는 사람을 일으키십니다.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="베데스다 못의 이야기로 풀어보는 복음">
+<meta property="og:description" content="38년 동안 누워 있던 사람을 찾아오신 예수님 — 종교는 사람을 낫게 할 수 없지만, 생명이신 그리스도는 사람을 일으키십니다.">
+<meta property="og:image" content="%EB%B2%A0%EB%8D%B0%EC%8A%A4%EB%8B%A4%20%EB%AA%BB%EC%9D%98%20%EC%9D%B4%EC%95%BC%EA%B8%B0%EB%A1%9C%20%ED%92%80%EC%96%B4%EB%B3%B4%EB%8A%94%20%EB%B3%B5%EC%9D%8C.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;500;600;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0C1317;
+  --pool:#0E6B78;
+  --pool-d:#0A4259;
+  --pool-l:#CFE6EA;
+  --gold:#E3A21A;
+  --gold-d:#8A5E00;
+  --gold-l:#FFE49A;
+  --bg:#EAF3F6;
+  --serif:'Noto Serif KR','Nanum Myeongjo',serif;
+  --sans:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+em,i,cite,address,dfn{font-style:normal}
+body{
+  background:var(--bg);color:var(--ink);
+  font-family:var(--serif);font-weight:400;
+  transition:background 1.2s ease;
+  -webkit-font-smoothing:antialiased;
+  word-break:keep-all;overflow-wrap:break-word;
+}
+a{color:var(--pool-d)}
+.wrap{max-width:720px;margin:0 auto;padding:0 22px}
+
+/* progress */
+.progress{position:fixed;left:0;top:0;right:0;height:4px;z-index:50;background:transparent}
+.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--pool),var(--gold))}
+.dots{position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:40;display:none;flex-direction:column;gap:12px}
+.dots a{display:block;width:10px;height:10px;border-radius:5px;background:var(--pool-l);border:1.5px solid var(--pool);transition:all .35s}
+.dots a.on{background:var(--gold);border-color:var(--gold-d);height:26px}
+@media (min-width:1100px){.dots{display:flex}}
+
+/* hero */
+.hero{position:relative;min-height:100vh;min-height:100svh;overflow:hidden;background:linear-gradient(180deg,#F4FAFB 0%,#DCEBEF 62%,#C5DAE0 100%);display:flex;flex-direction:column;align-items:center}
+.hero-num{position:absolute;top:2vh;right:4vw;font-family:var(--serif);font-weight:900;font-size:clamp(150px,30vw,380px);line-height:1;color:transparent;-webkit-text-stroke:2px rgba(14,107,120,.35);pointer-events:none;user-select:none}
+.hero-text{position:relative;z-index:2;text-align:left;width:100%;max-width:980px;padding:clamp(120px,24vh,190px) 24px 0}
+.hero h1{font-weight:900;font-size:clamp(34px,7.2vw,76px);line-height:1.28;letter-spacing:-.01em;color:var(--ink)}
+.hero .sub{margin-top:26px;max-width:620px;font-family:var(--sans);font-weight:500;font-size:clamp(16px,2.3vw,21px);line-height:1.8;color:var(--ink)}
+.hero-scene{position:absolute;left:0;right:0;bottom:0;width:100%;height:100%;z-index:1}
+.hero-scene .water path{transform-box:view-box}
+.w1{animation:drift 14s linear infinite}
+.w2{animation:drift 10s linear infinite reverse}
+.w3{animation:drift 7s linear infinite}
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-1200px)}}
+.stage .w1{animation-name:drift8}.stage .w2{animation-name:drift8}
+@keyframes drift8{from{transform:translateX(0)}to{transform:translateX(-800px)}}
+.hero-beam{opacity:0;transform-origin:640px 0px;animation:beamIn 2.6s 3.2s ease-out forwards,beamPulse 4.5s 6s ease-in-out infinite}
+@keyframes beamIn{from{opacity:0;transform:scaleY(.2)}to{opacity:1;transform:scaleY(1)}}
+@keyframes beamPulse{0%,100%{opacity:1}50%{opacity:.72}}
+.cue{position:absolute;bottom:22px;right:24px;z-index:3;width:26px;height:44px;border:2px solid var(--ink);border-radius:14px;display:block}
+.cue span{position:absolute;left:50%;top:8px;width:4px;height:9px;margin-left:-2px;border-radius:2px;background:var(--ink);animation:cue 1.8s ease-in-out infinite}
+@keyframes cue{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(16px)}}
+
+/* sections */
+.sec{padding:84px 0 28px;position:relative}
+.sec.intro{padding-top:96px}
+.sec-head{position:relative;margin:0 0 44px;padding-top:20px}
+.numeral{position:absolute;left:-6px;top:-34px;font-weight:900;font-size:clamp(130px,30vw,220px);line-height:1;color:transparent;-webkit-text-stroke:2px rgba(14,107,120,.32);pointer-events:none;user-select:none;z-index:0}
+.sec-head h2{position:relative;z-index:1;font-weight:900;font-size:clamp(26px,5.2vw,40px);line-height:1.4;padding-top:clamp(70px,13vw,120px)}
+.sec[id=send] .sec-head h2,.sec[id=sref] .sec-head h2{padding-top:30px}
+
+.p{font-size:18px;line-height:2.05;margin:0 0 1.05em}
+@media (max-width:560px){.p{font-size:17px}}
+
+.ref{font-family:var(--sans);font-weight:700;font-size:15px;color:var(--pool-d);margin:40px 0 10px;display:flex;align-items:center;gap:10px}
+.ref::before{content:"";width:26px;height:4px;border-radius:2px;background:var(--gold)}
+.q{background:#fff;border-left:6px solid var(--pool);border-radius:4px 14px 14px 4px;padding:22px 26px;margin:0 0 34px;box-shadow:0 8px 28px rgba(10,66,89,.10)}
+.q p{font-weight:500;font-size:18.5px;line-height:1.95}
+@media (max-width:560px){.q{padding:18px 18px}.q p{font-size:17px}}
+.q + .q{margin-top:-14px}
+
+.m{margin:10px 0}
+.m span{display:inline-block;background:#fff;border:1.5px solid var(--pool-l);border-radius:20px 20px 20px 4px;padding:11px 20px;font-family:var(--sans);font-weight:500;font-size:16.5px;line-height:1.7;box-shadow:0 3px 12px rgba(10,66,89,.07)}
+.m[data-r]{opacity:0;transform:translateX(-22px);transition:opacity .6s,transform .7s cubic-bezier(.2,.9,.3,1.2)}
+.m.in{opacity:1;transform:none}
+
+.key{margin:60px 0;text-align:left}
+.key span{font-weight:900;font-size:clamp(21px,4.2vw,29px);line-height:1.75;padding:0 .15em;background-image:linear-gradient(transparent 58%,var(--gold-l) 58%);background-repeat:no-repeat;background-size:0% 100%;transition:background-size 1.1s ease .15s;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.key.in span{background-size:100% 100%}
+
+.z{margin:76px -22px;padding:52px 22px;text-align:center;font-weight:900;font-size:clamp(28px,6.6vw,58px);line-height:1.5;background:linear-gradient(180deg,transparent,rgba(14,107,120,.08) 30%,rgba(14,107,120,.08) 70%,transparent)}
+#send .z,#s5 .z,#s9 .z{background:linear-gradient(180deg,transparent,rgba(227,162,26,.20) 30%,rgba(227,162,26,.20) 70%,transparent)}
+.z .w{display:inline-block;white-space:nowrap}
+.z .c{display:inline-block;opacity:0;transform:translateY(.7em);transition:opacity .5s,transform .6s cubic-bezier(.2,.9,.3,1.3);transition-delay:calc(var(--i)*26ms)}
+.z.in .c{opacity:1;transform:none}
+.z .sp{display:inline-block;width:.3em}
+
+/* 38 years */
+.years{margin:0 0 56px}
+.yr-num{font-weight:900;font-size:clamp(70px,18vw,130px);line-height:1;color:var(--ink);display:flex;align-items:baseline;gap:6px}
+.yr-num b{font-weight:900;min-width:1.4ch;font-variant-numeric:tabular-nums}
+.yr-bars{display:flex;align-items:flex-end;gap:3px;height:120px;margin-top:20px}
+.yr-bars i{flex:1;height:var(--h);background:var(--pool-l);border-radius:3px 3px 0 0;transform:scaleY(.05);transform-origin:bottom;transition:transform .5s cubic-bezier(.2,.9,.3,1.2),background .5s}
+.yr-bars i.on{transform:scaleY(1);background:var(--pool)}
+.yr-bars i.last{background:var(--ink)}
+
+/* seek scene */
+.seek{margin:0 -22px 48px;overflow:hidden;border-radius:14px;background:linear-gradient(180deg,#F4F8F7,#DCEAEC)}
+.seek svg{display:block;width:100%;height:auto}
+.beam3{transform-origin:300px 0;transform:scaleY(0);opacity:0;transition:transform 2.2s cubic-bezier(.3,.7,.2,1),opacity 2.2s}
+.seek.in .beam3{transform:scaleY(1);opacity:1}
+
+/* stage: rise */
+.stage{margin:36px -22px 10px;border-radius:16px;overflow:hidden;background:linear-gradient(180deg,#EEF4F6,#D2E3E8);cursor:pointer;transition:background 1.6s ease}
+.stage svg{display:block;width:100%;height:auto}
+.s-beam{opacity:.25;transition:opacity 1.6s}
+.s-fig{transform-origin:400px 330px;transform:translateY(-15px) rotate(-90deg);transition:transform 1.5s cubic-bezier(.3,1.5,.5,1) .5s}
+.s-mat{transform:translate(330px,336px) rotate(0) scale(1,1);transition:transform 1.6s cubic-bezier(.3,1.3,.5,1) 1.1s}
+.s-rays path{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .7s ease;transition-delay:calc(1.6s + var(--d))}
+.stage.go{background:linear-gradient(180deg,#FFF9E2,#FFE9A8)}
+.stage.go .s-beam{opacity:1}
+.stage.go .s-fig{transform:translateY(0) rotate(0)}
+.stage.go .s-mat{transform:translate(452px,262px) rotate(-76deg) scale(.62,1)}
+.stage.go .s-rays path{stroke-dashoffset:0}
+
+/* refs */
+.refs{margin:6px 0 34px 0;padding-left:22px;font-family:var(--sans);line-height:2;font-size:16.5px}
+.refs a{font-weight:700}
+#sref strong{font-weight:700}
+
+/* scripture */
+.scripture{padding-bottom:120px}
+.sc-book{font-weight:900;font-size:clamp(48px,11vw,86px);line-height:1.15;margin-bottom:26px}
+.sc-h{font-size:clamp(18px,3.6vw,23px);line-height:1.6;font-weight:900;margin-bottom:30px;padding-bottom:18px;border-bottom:4px solid var(--gold)}
+.sc-sub{font-family:var(--sans);font-weight:700;font-size:16.5px;line-height:1.7;color:var(--pool-d);margin:38px 0 14px;padding:10px 16px;background:#fff;border-left:5px solid var(--pool);border-radius:3px 10px 10px 3px}
+.sc-v{font-size:18px;line-height:2;margin-bottom:.7em}
+.sc-v sup{font-family:var(--sans);font-weight:700;font-size:.62em;color:var(--pool-d);margin-right:.5em;vertical-align:.45em}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .m[data-r],.z .c{opacity:1;transform:none}
+  .key span{background-size:100% 100%}
+  .yr-bars i{transform:scaleY(1);background:var(--pool)}
+  .hero-beam,.beam3{opacity:1;transform:none}
+  .s-fig{transform:none}.s-mat{transform:translate(452px,262px) rotate(-76deg) scale(.62,1)}
+  .s-rays path{stroke-dashoffset:0}.s-beam{opacity:1}
+}
+
+</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+<nav class="dots" aria-label="목차"><a href="#intro" title="서문" aria-label="서문" data-dot="intro"></a><a href="#s1" title="1. 베데스다 못" aria-label="1. 베데스다 못" data-dot="s1"></a><a href="#s2" title="2. 38년 된 병자" aria-label="2. 38년 된 병자" data-dot="s2"></a><a href="#s3" title="3. 예수님께서 먼저 찾아오셨습니다" aria-label="3. 예수님께서 먼저 찾아오셨습니다" data-dot="s3"></a><a href="#s4" title="4. 병자의 대답" aria-label="4. 병자의 대답" data-dot="s4"></a><a href="#s5" title="5. 일어나십시오" aria-label="5. 일어나십시오" data-dot="s5"></a><a href="#s6" title="6. 안식일에 일어난 기적" aria-label="6. 안식일에 일어난 기적" data-dot="s6"></a><a href="#s7" title="7. 나은 사람을 다시 찾아오신 주님" aria-label="7. 나은 사람을 다시 찾아오신 주님" data-dot="s7"></a><a href="#s8" title="8. 아들은 생명을 주시는 분이십니다" aria-label="8. 아들은 생명을 주시는 분이십니다" data-dot="s8"></a><a href="#s9" title="9. 오늘 우리에게 주시는 복음의 메시지" aria-label="9. 오늘 우리에게 주시는 복음의 메시지" data-dot="s9"></a><a href="#send" title="마무리" aria-label="마무리" data-dot="send"></a><a href="#sref" title="더 깊이 살펴볼 말씀과 참고 자료" aria-label="더 깊이 살펴볼 말씀과 참고 자료" data-dot="sref"></a><a href="#sscr" title="본문 말씀" aria-label="본문 말씀" data-dot="sscr"></a></nav>
+
+<header class="hero" id="top">
+  <div class="hero-num" aria-hidden="true"><span data-count="38">0</span></div>
+  <div class="hero-text">
+    <h1>베데스다 못의 이야기로<br>풀어보는 복음</h1>
+    <p class="sub">38년 동안 누워 있던 사람을 찾아오신 예수님 — 종교는 사람을 낫게 할 수 없지만, 생명이신 그리스도는 사람을 일으키십니다.</p>
+  </div>
+  
+<svg class="hero-scene" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <defs>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD66B" stop-opacity="0"/>
+      <stop offset=".4" stop-color="#FFD66B" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#FFE9A0" stop-opacity=".5"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(0 480)">
+  <path d="M40,330 V175.0 a95.0,95.0 0 0 1 190,0 V330 Z" fill="#D3E4E9"/><path d="M56,330 V189.0 a79.0,79.0 0 0 1 158,0 V330 Z" fill="#E9F2F5"/><path d="M258,330 V175.0 a95.0,95.0 0 0 1 190,0 V330 Z" fill="#D3E4E9"/><path d="M274,330 V189.0 a79.0,79.0 0 0 1 158,0 V330 Z" fill="#E9F2F5"/><path d="M476,330 V175.0 a95.0,95.0 0 0 1 190,0 V330 Z" fill="#D3E4E9"/><path d="M492,330 V189.0 a79.0,79.0 0 0 1 158,0 V330 Z" fill="#E9F2F5"/><path d="M694,330 V175.0 a95.0,95.0 0 0 1 190,0 V330 Z" fill="#D3E4E9"/><path d="M710,330 V189.0 a79.0,79.0 0 0 1 158,0 V330 Z" fill="#E9F2F5"/><path d="M912,330 V175.0 a95.0,95.0 0 0 1 190,0 V330 Z" fill="#D3E4E9"/><path d="M928,330 V189.0 a79.0,79.0 0 0 1 158,0 V330 Z" fill="#E9F2F5"/>
+  <rect x="0" y="330" width="1200" height="90" fill="#C5DAE0"/>
+  <g transform="translate(250 372) scale(0.62)" fill="#8FAAB3"><circle cx="-92" cy="-15" r="18"/><rect x="-74" y="-27" width="122" height="27" rx="13.5"/><rect x="38" y="-19" width="58" height="17" rx="8.5"/></g>
+  <g transform="translate(430 392) scale(0.55)" fill="#9DB5BD"><circle cx="-92" cy="-15" r="18"/><rect x="-74" y="-27" width="122" height="27" rx="13.5"/><rect x="38" y="-19" width="58" height="17" rx="8.5"/></g>
+  <g transform="translate(880 376) scale(0.6)" fill="#8FAAB3"><circle cx="-92" cy="-15" r="18"/><rect x="-74" y="-27" width="122" height="27" rx="13.5"/><rect x="38" y="-19" width="58" height="17" rx="8.5"/></g>
+  <g transform="translate(1010 398) scale(0.5)" fill="#A9BFC6"><circle cx="-92" cy="-15" r="18"/><rect x="-74" y="-27" width="122" height="27" rx="13.5"/><rect x="38" y="-19" width="58" height="17" rx="8.5"/></g>
+  <g class="hero-main"><g transform="translate(640 384) scale(0.95)" fill="#0C1317"><rect x="-112" y="0" width="212" height="9" rx="4.5" fill="#C79A4B"/><circle cx="-92" cy="-15" r="18"/><rect x="-74" y="-27" width="122" height="27" rx="13.5"/><rect x="38" y="-19" width="58" height="17" rx="8.5"/></g></g>
+  </g>
+  <polygon class="hero-beam" points="615,0 665,0 735,862 545,862" fill="url(#beam)"/>
+  <g transform="translate(0 480)">
+  <g class="water">
+    <path class="w1" d="M0,400 L0,398.0 L20,400.8 L40,403.2 L60,404.7 L80,405.0 L100,404.1 L120,402.1 L140,399.5 L160,396.5 L180,393.9 L200,391.9 L220,391.0 L240,391.3 L260,392.8 L280,395.2 L300,398.0 L320,400.8 L340,403.2 L360,404.7 L380,405.0 L400,404.1 L420,402.1 L440,399.5 L460,396.5 L480,393.9 L500,391.9 L520,391.0 L540,391.3 L560,392.8 L580,395.2 L600,398.0 L620,400.8 L640,403.2 L660,404.7 L680,405.0 L700,404.1 L720,402.1 L740,399.5 L760,396.5 L780,393.9 L800,391.9 L820,391.0 L840,391.3 L860,392.8 L880,395.2 L900,398.0 L920,400.8 L940,403.2 L960,404.7 L980,405.0 L1000,404.1 L1020,402.1 L1040,399.5 L1060,396.5 L1080,393.9 L1100,391.9 L1120,391.0 L1140,391.3 L1160,392.8 L1180,395.2 L1200,398.0 L1220,400.8 L1240,403.2 L1260,404.7 L1280,405.0 L1300,404.1 L1320,402.1 L1340,399.5 L1360,396.5 L1380,393.9 L1400,391.9 L1420,391.0 L1440,391.3 L1460,392.8 L1480,395.2 L1500,398.0 L1520,400.8 L1540,403.2 L1560,404.7 L1580,405.0 L1600,404.1 L1620,402.1 L1640,399.5 L1660,396.5 L1680,393.9 L1700,391.9 L1720,391.0 L1740,391.3 L1760,392.8 L1780,395.2 L1800,398.0 L1820,400.8 L1840,403.2 L1860,404.7 L1880,405.0 L1900,404.1 L1920,402.1 L1940,399.5 L1960,396.5 L1980,393.9 L2000,391.9 L2020,391.0 L2040,391.3 L2060,392.8 L2080,395.2 L2100,398.0 L2120,400.8 L2140,403.2 L2160,404.7 L2180,405.0 L2200,404.1 L2220,402.1 L2240,399.5 L2260,396.5 L2280,393.9 L2300,391.9 L2320,391.0 L2340,391.3 L2360,392.8 L2380,395.2 L2400,398.0 L2400,400 Z" fill="#0E6B78" fill-opacity=".16"/>
+    <path class="w2" d="M0,400 L0,411.9 L20,411.5 L40,409.4 L60,406.2 L80,402.9 L100,400.6 L120,400.0 L140,401.4 L160,404.1 L180,407.5 L200,410.4 L220,411.9 L240,411.5 L260,409.4 L280,406.2 L300,402.9 L320,400.6 L340,400.0 L360,401.4 L380,404.1 L400,407.5 L420,410.4 L440,411.9 L460,411.5 L480,409.4 L500,406.2 L520,402.9 L540,400.6 L560,400.0 L580,401.4 L600,404.1 L620,407.5 L640,410.4 L660,411.9 L680,411.5 L700,409.4 L720,406.2 L740,402.9 L760,400.6 L780,400.0 L800,401.4 L820,404.1 L840,407.5 L860,410.4 L880,411.9 L900,411.5 L920,409.4 L940,406.2 L960,402.9 L980,400.6 L1000,400.0 L1020,401.4 L1040,404.1 L1060,407.5 L1080,410.4 L1100,411.9 L1120,411.5 L1140,409.4 L1160,406.2 L1180,402.9 L1200,400.6 L1220,400.0 L1240,401.4 L1260,404.1 L1280,407.5 L1300,410.4 L1320,411.9 L1340,411.5 L1360,409.4 L1380,406.2 L1400,402.9 L1420,400.6 L1440,400.0 L1460,401.4 L1480,404.1 L1500,407.5 L1520,410.4 L1540,411.9 L1560,411.5 L1580,409.4 L1600,406.2 L1620,402.9 L1640,400.6 L1660,400.0 L1680,401.4 L1700,404.1 L1720,407.5 L1740,410.4 L1760,411.9 L1780,411.5 L1800,409.4 L1820,406.2 L1840,402.9 L1860,400.6 L1880,400.0 L1900,401.4 L1920,404.1 L1940,407.5 L1960,410.4 L1980,411.9 L2000,411.5 L2020,409.4 L2040,406.2 L2060,402.9 L2080,400.6 L2100,400.0 L2120,401.4 L2140,404.1 L2160,407.5 L2180,410.4 L2200,411.9 L2220,411.5 L2240,409.4 L2260,406.2 L2280,402.9 L2300,400.6 L2320,400.0 L2340,401.4 L2360,404.1 L2380,407.5 L2400,410.4 L2400,400 Z" fill="#0E6B78" fill-opacity=".22"/>
+    <path class="w3" d="M0,400 L0,415.6 L20,411.8 L40,408.7 L60,408.1 L80,410.4 L100,414.2 L120,417.3 L140,417.9 L160,415.6 L180,411.8 L200,408.7 L220,408.1 L240,410.4 L260,414.2 L280,417.3 L300,417.9 L320,415.6 L340,411.8 L360,408.7 L380,408.1 L400,410.4 L420,414.2 L440,417.3 L460,417.9 L480,415.6 L500,411.8 L520,408.7 L540,408.1 L560,410.4 L580,414.2 L600,417.3 L620,417.9 L640,415.6 L660,411.8 L680,408.7 L700,408.1 L720,410.4 L740,414.2 L760,417.3 L780,417.9 L800,415.6 L820,411.8 L840,408.7 L860,408.1 L880,410.4 L900,414.2 L920,417.3 L940,417.9 L960,415.6 L980,411.8 L1000,408.7 L1020,408.1 L1040,410.4 L1060,414.2 L1080,417.3 L1100,417.9 L1120,415.6 L1140,411.8 L1160,408.7 L1180,408.1 L1200,410.4 L1220,414.2 L1240,417.3 L1260,417.9 L1280,415.6 L1300,411.8 L1320,408.7 L1340,408.1 L1360,410.4 L1380,414.2 L1400,417.3 L1420,417.9 L1440,415.6 L1460,411.8 L1480,408.7 L1500,408.1 L1520,410.4 L1540,414.2 L1560,417.3 L1580,417.9 L1600,415.6 L1620,411.8 L1640,408.7 L1660,408.1 L1680,410.4 L1700,414.2 L1720,417.3 L1740,417.9 L1760,415.6 L1780,411.8 L1800,408.7 L1820,408.1 L1840,410.4 L1860,414.2 L1880,417.3 L1900,417.9 L1920,415.6 L1940,411.8 L1960,408.7 L1980,408.1 L2000,410.4 L2020,414.2 L2040,417.3 L2060,417.9 L2080,415.6 L2100,411.8 L2120,408.7 L2140,408.1 L2160,410.4 L2180,414.2 L2200,417.3 L2220,417.9 L2240,415.6 L2260,411.8 L2280,408.7 L2300,408.1 L2320,410.4 L2340,414.2 L2360,417.3 L2380,417.9 L2400,415.6 L2400,400 Z" fill="#0A4259" fill-opacity=".28"/>
+  </g>
+  </g>
+</svg>
+  <a class="cue" href="#intro" aria-label="아래로"><span></span></a>
+</header>
+<main>
+<section class="sec intro" id="intro" data-tone="water" data-label="서문"><div class="wrap"><p class="p">요한복음 5장의 베데스다 이야기는 단순히 예수님께서 한 병자를 고쳐 주신 기적의 이야기가 아닙니다.</p>
+<p class="p">이 이야기 안에는 복음의 깊은 의미가 담겨 있습니다. 특히 우리가 사람을 어떻게 바라보아야 하는지, 사람이 왜 스스로 변화될 수 없는지, 그리고 하나님께서 사람에게 주시고자 하는 것이 무엇인지를 보여 줍니다.</p>
+<p class="p">이 말씀을 전개할 때 한 가지 중심을 붙잡으면 좋겠습니다.</p>
+<p class="key" data-r><span>복음은 사람이 자신의 힘으로 하나님께 나아가는 이야기가 아니라, 하나님께서 생명이신 그리스도 안에서 무기력한 사람에게 찾아오시는 이야기입니다.</span></p>
+<p class="p">이제 베데스다 못의 장면을 하나씩 따라가 보겠습니다.</p></div></section>
+<section class="sec" id="s1" data-tone="water" data-label="1. 베데스다 못"><div class="wrap"><header class="sec-head"><span class="numeral" aria-hidden="true">1</span><h2>베데스다 못 — 사람들의 소망이 모여 있는 곳이지만, 참된 생명은 없는 곳</h2></header><p class="ref">요한복음 5장 2~3절입니다.</p>
+<blockquote class="q" data-r><p>예루살렘에 있는 ‘양 문’ 가까이에 히브리 말로 베데스다라는 못이 있고 거기에 주랑 다섯이 있는데, 그 안에 수많은 병든 이, 눈먼 이, 다리 저는 이, 손발이 오그라든 이들이 누워, 물이 움직이기를 기다리고 있었다.</p></blockquote>
+<p class="p">먼저 베데스다라는 장소를 생각해 보겠습니다.</p>
+<p class="p">베데스다는 예루살렘에 있는 못이었습니다. 그곳에는 다섯 개의 주랑이 있었고, 그 안에는 수많은 병자가 누워 있었습니다.</p>
+<p class="p">그 사람들은 모두 한 가지 소망을 가지고 있었습니다.</p>
+<p class="m" data-r><span>'언젠가 물이 움직이면 나도 나을 수 있을 것이다.'</span></p>
+<p class="p">그들에게는 희망이 있었습니다. 그러나 그 희망은 매우 제한적이었습니다.</p>
+<p class="p">물이 움직여야 했고, 다른 사람보다 먼저 들어가야 했으며, 누군가 자신을 못에 넣어 주어야 했습니다.</p>
+<p class="p">여기서 우리는 인간의 모습을 볼 수 있습니다.</p>
+<p class="p">사람은 누구나 자신의 문제를 해결하고 싶어 합니다. 어떤 사람은 돈이 있으면 행복해질 것이라고 생각하고, 어떤 사람은 좋은 직장을 얻으면 인생이 달라질 것이라고 생각합니다. 또 어떤 사람은 결혼을 하면 외로움이 사라질 것이라고 생각합니다.</p>
+<p class="p">신앙생활을 하는 사람도 마찬가지입니다.</p>
+<p class="m" data-r><span>'내가 조금 더 열심히 기도하면 괜찮아지겠지.'</span></p>
+<p class="m" data-r><span>'성경을 더 많이 읽으면 달라지겠지.'</span></p>
+<p class="m" data-r><span>'내가 나쁜 습관을 고치고 좀 더 선하게 살면 하나님께서 기뻐하시겠지.'</span></p>
+<p class="p">물론 기도하고 말씀을 읽고 선하게 사는 것은 귀한 일입니다. 그러나 여기에는 중요한 문제가 하나 있습니다.</p>
+<p class="key" data-r><span>우리에게 정말 필요한 것은 단순히 생활을 개선하는 것이 아니라, 우리 안에 생명이 들어오는 것입니다.</span></p>
+<p class="p">베데스다 못에 있던 사람들은 모두 물이 움직이기를 기다렸지만, 그 물이 그들의 존재 자체를 생명으로 바꾸어 주지는 못했습니다.</p>
+<p class="p">오늘날에도 사람들은 여러 가지 방법으로 자신의 인생을 개선하려고 합니다. 그러나 인간의 가장 깊은 문제는 외부 환경만 바뀐다고 해결되지 않습니다.</p>
+<p class="key" data-r><span>우리에게는 생명이 필요합니다.</span></p>
+<p class="p">이것이 요한복음 5장이 보여 주는 첫 번째 복음의 의미입니다.</p></div></section>
+<section class="sec" id="s2" data-tone="still" data-label="2. 38년 된 병자"><div class="wrap"><header class="sec-head"><span class="numeral" aria-hidden="true">2</span><h2>38년 된 병자 — 사람은 자신의 힘으로 자신을 구원할 수 없습니다</h2></header><div class="years" data-years><div class="yr-num"><b>0</b>년</div><div class="yr-bars"><i style="--h:34%"></i><i style="--h:71%"></i><i style="--h:62%"></i><i style="--h:53%"></i><i style="--h:44%"></i><i style="--h:35%"></i><i style="--h:72%"></i><i style="--h:63%"></i><i style="--h:54%"></i><i style="--h:45%"></i><i style="--h:36%"></i><i style="--h:73%"></i><i style="--h:64%"></i><i style="--h:55%"></i><i style="--h:46%"></i><i style="--h:37%"></i><i style="--h:74%"></i><i style="--h:65%"></i><i style="--h:56%"></i><i style="--h:47%"></i><i style="--h:38%"></i><i style="--h:75%"></i><i style="--h:66%"></i><i style="--h:57%"></i><i style="--h:48%"></i><i style="--h:39%"></i><i style="--h:76%"></i><i style="--h:67%"></i><i style="--h:58%"></i><i style="--h:49%"></i><i style="--h:40%"></i><i style="--h:77%"></i><i style="--h:68%"></i><i style="--h:59%"></i><i style="--h:50%"></i><i style="--h:41%"></i><i style="--h:78%"></i><i style="--h:69%"></i></div></div>
+<p class="ref">요한복음 5장 5절입니다.</p>
+<blockquote class="q" data-r><p>거기에 병든 지 삼십팔 년 된 한 사람이 있었다.</p></blockquote>
+<p class="p">38년이라는 시간을 생각해 보십시오.</p>
+<p class="p">이 사람은 잠깐 아팠던 것이 아닙니다. 며칠 동안 치료받으면 나을 수 있는 병도 아니었습니다.</p>
+<p class="p">그는 오랜 세월 누워 있었습니다.</p>
+<p class="p">아마 처음에는 자신도 나을 수 있다고 생각했을 것입니다.</p>
+<p class="m" data-r><span>'오늘은 나을 수 있을 거야.'</span></p>
+<p class="m" data-r><span>'다음번에는 반드시 물에 들어가야지.'</span></p>
+<p class="p">그러나 시간이 흐르면서 그의 소망은 점점 약해졌을 것입니다.</p>
+<p class="p">다른 사람들은 물이 움직일 때마다 먼저 들어갔고, 그는 여전히 그 자리에 남아 있었습니다.</p>
+<p class="p">이제 그는 병에서 벗어나고 싶어도 자기 힘으로는 아무것도 할 수 없는 사람이 되었습니다.</p>
+<p class="p">여기서 38년 된 병자는 단순히 육체적인 질병을 가진 사람만을 의미하는 것이 아니라, 인간의 무기력함과 스스로 자신을 구원할 수 없는 상태를 보여 주는 사람으로 볼 수 있습니다.</p>
+<p class="p">우리도 그렇지 않습니까?</p>
+<p class="p">어떤 사람은 화를 내지 않겠다고 결심하지만 또 화를 냅니다.</p>
+<p class="p">어떤 사람은 남을 미워하지 않겠다고 결심하지만 마음속에서 미움이 사라지지 않습니다.</p>
+<p class="p">어떤 사람은 세상의 욕심을 내려놓겠다고 하지만 어느새 다시 그것을 붙잡습니다.</p>
+<p class="p">신앙생활을 오래 한 사람도 마찬가지입니다.</p>
+<p class="p">성경을 많이 알고, 집회에 참석하고, 봉사도 하지만 자신의 내적인 생명은 여전히 약할 수 있습니다.</p>
+<p class="p">왜 그렇습니까?</p>
+<p class="p">사람에게는 단순히 올바른 지식이나 결심만 필요한 것이 아니기 때문입니다.</p>
+<p class="p">예를 들어 자동차가 고장 났다고 생각해 보십시오.</p>
+<p class="p">운전자가 아무리 운전하는 방법을 잘 알고 있어도 엔진이 작동하지 않으면 자동차는 움직일 수 없습니다. 운전 방법을 더 열심히 공부한다고 엔진이 살아나는 것은 아닙니다.</p>
+<p class="p">이와 같이 사람에게는 바른 가르침만이 아니라, 사람 안에서 작용하는 생명이 필요합니다.</p>
+<p class="p">바울도 로마서 7장 18절에서 이렇게 말합니다.</p>
+<blockquote class="q" data-r><p>내 안에, 곧 내 육체 안에 선한 것이 거하지 않는다는 것을 내가 압니다. 왜냐하면 원하는 것은 나에게 있으나, 선을 행하는 것은 없기 때문입니다.</p></blockquote>
+<p class="p">이것이 인간의 실상입니다.</p>
+<p class="p">우리는 무엇이 옳은지 알 수 있습니다. 무엇을 해야 하는지도 알고 있습니다. 그러나 안다고 해서 그것을 행할 능력이 생기는 것은 아닙니다.</p>
+<p class="key" data-r><span>인간의 문제는 단지 무엇이 옳은지 모르는 데 있지 않고, 옳은 것을 행할 생명의 능력이 없다는 데 있습니다.</span></p>
+<p class="p">그래서 복음이 필요한 것입니다.</p></div></section>
+<section class="sec" id="s3" data-tone="dawn" data-label="3. 예수님께서 먼저 찾아오셨습니다"><div class="wrap"><header class="sec-head"><span class="numeral" aria-hidden="true">3</span><h2>예수님께서 먼저 찾아오셨습니다 — 복음은 하나님의 찾아오심에서 시작됩니다</h2></header>
+<div class="seek" data-seek>
+<svg viewBox="0 0 600 260" aria-hidden="true">
+  <defs>
+    <linearGradient id="beam3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD66B" stop-opacity=".0"/>
+      <stop offset=".5" stop-color="#FFD66B" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#FFF3C4" stop-opacity=".95"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="212" width="600" height="48" fill="#CFE0E5"/>
+  <polygon class="beam3" points="268,0 332,0 392,214 208,214" fill="url(#beam3)"/>
+  <g transform="translate(300 214) scale(0.95)" fill="#0C1317"><rect x="-112" y="0" width="212" height="9" rx="4.5" fill="#C79A4B"/><circle cx="-92" cy="-15" r="18"/><rect x="-74" y="-27" width="122" height="27" rx="13.5"/><rect x="38" y="-19" width="58" height="17" rx="8.5"/></g>
+</svg></div>
+<p class="ref">요한복음 5장 6절입니다.</p>
+<blockquote class="q" data-r><p>예수님께서 그 사람이 누워 있는 것을 보시고, 또 이미 오랫동안 그런 상태로 있어 온 것을 아시고 “그대가 낫기를 원하십니까?”라고 하시니,</p></blockquote>
+<p class="p">이 장면에서 우리가 주목해야 할 것이 있습니다.</p>
+<p class="p">38년 된 병자가 예수님을 찾아간 것이 아닙니다. 예수님께서 그 사람에게 찾아오셨습니다.</p>
+<p class="p">그 사람은 예수님께 치료해 달라고 요청하지도 않았습니다. 예수님을 알아보고 도움을 청한 것도 아닙니다.</p>
+<p class="p">그런데 예수님께서 먼저 그를 보셨습니다.</p>
+<p class="p">여기에 하나님의 마음이 있습니다.</p>
+<p class="p">우리는 흔히 복음을 생각할 때 사람이 하나님을 찾고, 하나님께 나아가고, 하나님을 위해 무엇인가 하는 것으로 생각합니다.</p>
+<p class="p">그러나 성경 전체를 보면 하나님께서 먼저 사람을 찾아오시는 장면이 반복됩니다.</p>
+<p class="p">아담이 죄를 지은 후 하나님께서 동산에 오셔서 부르셨습니다.</p>
+<p class="ref">창세기 3장 9절입니다.</p>
+<blockquote class="q" data-r><p>여호와 하나님께서 그 사람을 부르시며 말씀하셨다. “너 어디 있느냐?”</p></blockquote>
+<p class="p">아담이 하나님을 찾아간 것이 아니라 하나님께서 아담을 찾아오셨습니다.</p>
+<p class="p">신약에서도 마찬가지입니다.</p>
+<p class="ref">누가복음 19장 10절에서 주님은 말씀하십니다.</p>
+<blockquote class="q" data-r><p>사람의 아들이 온 것은 잃어버린 사람을 찾아 구원하기 위한 것입니다.</p></blockquote>
+<p class="p">삭개오를 생각해 보십시오.</p>
+<p class="p">삭개오는 세리라는 직업 때문에 사람들에게 외면당하고 있었지만, 주님께서 먼저 그를 찾아가셨습니다.</p>
+<p class="p">38년 된 병자도 마찬가지입니다.</p>
+<p class="p">그는 예수님을 찾아갈 능력도 없었고, 자신을 구원할 방법도 없었습니다. 그러나 주님은 그를 찾아오셨습니다.</p>
+<p class="key" data-r><span>이것이 복음입니다.</span></p>
+<p class="p">우리가 하나님을 찾아갈 수 없을 만큼 무기력할 때에도 하나님은 우리를 찾아오십니다. 우리가 주님을 붙잡기 전에 주님께서 먼저 우리를 보고 계십니다.</p>
+<p class="p">여기서 예수님께서 하신 질문을 생각해 보십시오.</p>
+<p class="z" data-z>“그대가 낫기를 원하십니까?”</p>
+<p class="p">예수님께서는 그 사람이 38년 동안 병들어 있었다는 사실을 모르셔서 질문하신 것이 아닙니다.</p>
+<p class="p">그의 상태를 이미 알고 계셨습니다.</p>
+<p class="p">그런데도 질문하신 이유는 무엇일까요?</p>
+<p class="p">주님은 그 사람의 필요를 아실 뿐 아니라, 그 사람과 인격적인 관계를 맺고 그를 생명의 역사 안으로 이끌기 원하셨기 때문이라고 볼 수 있습니다.</p>
+<p class="p">우리에게도 주님은 질문하십니다.</p>
+<p class="m" data-r><span>'당신은 정말 변화되기를 원합니까?'</span></p>
+<p class="m" data-r><span>'당신은 지금까지 붙잡고 살아온 자신의 방식에서 벗어나기를 원합니까?'</span></p>
+<p class="m" data-r><span>'당신은 단지 어려운 상황이 해결되기를 원합니까, 아니면 당신 안에 나의 생명이 충만하기를 원합니까?'</span></p>
+<p class="p">우리는 주님께 무엇을 구하고 있습니까?</p>
+<p class="p">환경의 변화입니까? 아니면 생명이신 주님 자신입니까?</p>
+<p class="p">이 질문 앞에서 우리의 마음을 돌아볼 필요가 있습니다.</p></div></section>
+<section class="sec" id="s4" data-tone="still" data-label="4. 병자의 대답"><div class="wrap"><header class="sec-head"><span class="numeral" aria-hidden="true">4</span><h2>병자의 대답 — 사람은 자신의 방법과 환경을 바라보고 있습니다</h2></header><p class="ref">요한복음 5장 7절입니다.</p>
+<blockquote class="q" data-r><p>그 병든 사람이 예수님께 대답하였다. “선생님, 물이 휘저어질 때에 나를 못에 넣어 주는 사람이 없습니다. 그래서 내가 가는 동안 다른 사람이 나보다 먼저 내려갑니다.”</p></blockquote>
+<p class="p">이 대답을 자세히 살펴보십시오.</p>
+<p class="p">예수님은 “낫기를 원하십니까?”라고 물으셨는데, 병자는 자신의 어려운 환경을 설명합니다.</p>
+<p class="p">“물이 움직일 때 나를 넣어 주는 사람이 없습니다.”</p>
+<p class="p">“내가 가는 동안 다른 사람이 나보다 먼저 내려갑니다.”</p>
+<p class="p">그는 자신이 왜 낫지 못하는지 알고 있었습니다.</p>
+<p class="p">자신을 도와줄 사람이 없다는 것, 다른 사람이 자신보다 빠르다는 것, 자신에게는 기회가 없다는 것이었습니다.</p>
+<p class="p">그의 시선은 여전히 물에 머물러 있었습니다.</p>
+<p class="p">그에게는 물이 움직이는 것이 중요했습니다. 자신을 도와줄 사람이 있는지가 중요했습니다. 다른 사람보다 먼저 들어갈 수 있는지가 중요했습니다.</p>
+<p class="p">그런데 정작 그의 앞에는 누가 계십니까?</p>
+<p class="p">생명이신 예수 그리스도께서 계셨습니다.</p>
+<p class="p">그는 물이 움직이기를 기다리고 있었지만, 참된 생명이신 분이 바로 자기 앞에 와 계신다는 사실을 알지 못했습니다.</p>
+<p class="p">이것은 오늘날 우리의 신앙생활에서도 매우 중요한 문제입니다.</p>
+<p class="p">우리는 주님을 믿는다고 하면서도 여전히 어떤 조건이 갖추어지기를 기다릴 때가 있습니다.</p>
+<p class="m" data-r><span>'이 문제가 해결되면 주님을 더 잘 믿겠습니다.'</span></p>
+<p class="m" data-r><span>'나를 이해해 주는 사람이 있으면 교회생활을 잘하겠습니다.'</span></p>
+<p class="m" data-r><span>'내 형편이 좋아지면 봉사하겠습니다.'</span></p>
+<p class="m" data-r><span>'내 마음이 좀 편안해지면 말씀을 따르겠습니다.'</span></p>
+<p class="p">그러나 주님은 우리에게 다른 것을 보여 주십니다.</p>
+<p class="key" data-r><span>우리를 살리는 것은 환경이 아니라 주님 자신입니다.</span></p>
+<p class="p">병자는 자신을 못에 넣어 줄 사람이 없다고 말했지만, 주님은 그에게 필요한 사람이 되어 주셨습니다.</p>
+<p class="p">그에게 필요한 것은 물에 들어갈 수 있도록 도와줄 사람이 아니라, 그를 직접 일으키실 수 있는 생명이신 주님이었습니다.</p>
+<p class="p">이 차이를 이해해야 합니다.</p>
+<p class="p">우리는 주님께서 내 문제를 해결해 주시기를 원하지만, 주님은 때로 우리의 시선 자체를 바꾸기 원하십니다.</p>
+<p class="p">문제만 바라보던 눈을 주님께 돌리게 하시고, 사람의 도움만 기다리던 마음을 생명이신 그리스도께 향하게 하십니다.</p></div></section>
+<section class="sec" id="s5" data-tone="gold" data-label="5. 일어나십시오"><div class="wrap"><header class="sec-head"><span class="numeral" aria-hidden="true">5</span><h2>일어나십시오 — 주님의 말씀은 생명을 전달합니다</h2></header><p class="ref">요한복음 5장 8~9절입니다.</p>
+<blockquote class="q" data-r><p>예수님께서 그에게 말씀하셨다. “일어나 그대의 자리를 들고 걸어가십시오.”</p></blockquote>
+<blockquote class="q" data-r><p>그러자 그 사람이 즉시 나아서 자리를 들고 걸어갔다.</p></blockquote>
+<p class="p">이제 이 이야기에서 가장 놀라운 장면이 나옵니다.</p>
+<p class="p">예수님께서는 병자에게 물이 움직일 때까지 기다리라고 하지 않으셨습니다.</p>
+<p class="p">다른 사람의 도움을 구하라고도 하지 않으셨습니다.</p>
+<p class="p">병이 조금 나아질 때까지 기다리라고 하지도 않으셨습니다.</p>
+<p class="p">단지 말씀하셨습니다.</p>
+
+<div class="stage" data-stage role="img" aria-label="38년 된 병자가 일어나 자리를 들고 걸어감">
+<svg viewBox="0 0 800 420">
+  <defs>
+    <linearGradient id="beamS" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD66B" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#FFD66B" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#FFF3C4" stop-opacity=".95"/>
+    </linearGradient>
+  </defs>
+  <g class="s-arches"><path d="M60,340 V180.0 a60.0,60.0 0 0 1 120,0 V340 Z" fill="#DCE9ED"/><path d="M76,340 V194.0 a44.0,44.0 0 0 1 88,0 V340 Z" fill="#EEF5F7"/><path d="M208,340 V180.0 a60.0,60.0 0 0 1 120,0 V340 Z" fill="#DCE9ED"/><path d="M224,340 V194.0 a44.0,44.0 0 0 1 88,0 V340 Z" fill="#EEF5F7"/><path d="M356,340 V180.0 a60.0,60.0 0 0 1 120,0 V340 Z" fill="#DCE9ED"/><path d="M372,340 V194.0 a44.0,44.0 0 0 1 88,0 V340 Z" fill="#EEF5F7"/><path d="M504,340 V180.0 a60.0,60.0 0 0 1 120,0 V340 Z" fill="#DCE9ED"/><path d="M520,340 V194.0 a44.0,44.0 0 0 1 88,0 V340 Z" fill="#EEF5F7"/><path d="M652,340 V180.0 a60.0,60.0 0 0 1 120,0 V340 Z" fill="#DCE9ED"/><path d="M668,340 V194.0 a44.0,44.0 0 0 1 88,0 V340 Z" fill="#EEF5F7"/></g>
+  <polygon class="s-beam" points="330,-40 470,-40 560,340 240,340" fill="url(#beamS)"/>
+  <rect x="0" y="330" width="800" height="90" fill="#CDE0E5"/>
+  <g class="s-rays" fill="none" stroke="#E3A21A" stroke-width="6" stroke-linecap="round">
+    <path pathLength="1" style="--d:0.00s" d="M308.0 185.0 L250.0 185.0"/><path pathLength="1" style="--d:0.06s" d="M313.5 153.5 L259.0 133.7"/><path pathLength="1" style="--d:0.12s" d="M329.5 125.9 L285.1 88.6"/><path pathLength="1" style="--d:0.18s" d="M354.0 105.3 L325.0 55.1"/><path pathLength="1" style="--d:0.24s" d="M384.0 94.4 L374.0 37.3"/><path pathLength="1" style="--d:0.30s" d="M416.0 94.4 L426.0 37.3"/><path pathLength="1" style="--d:0.36s" d="M446.0 105.3 L475.0 55.1"/><path pathLength="1" style="--d:0.42s" d="M470.5 125.9 L514.9 88.6"/><path pathLength="1" style="--d:0.48s" d="M486.5 153.5 L541.0 133.7"/><path pathLength="1" style="--d:0.54s" d="M492.0 185.0 L550.0 185.0"/><path pathLength="1" style="--d:0.60s" d="M492.0 185.0 L550.0 185.0"/>
+  </g>
+  <g class="s-mat"><rect x="-100" y="-5" width="200" height="10" rx="5" fill="#C79A4B"/></g>
+  <g class="s-fig" fill="#0C1317" stroke="#0C1317" stroke-linecap="round">
+    <circle cx="400" cy="178" r="20" stroke="none"/>
+    <path d="M400 206 L400 268" stroke-width="28"/>
+    <path d="M400 268 L387 330" stroke-width="13"/>
+    <path d="M400 268 L413 330" stroke-width="13"/>
+    <path d="M400 216 L371 262" stroke-width="11"/>
+    <path d="M400 216 L429 262" stroke-width="11"/>
+  </g>
+  <g class="water">
+    <path class="w1" d="M0,400 L0,404.0 L20,406.3 L40,408.1 L60,409.0 L80,408.7 L100,407.3 L120,405.2 L140,402.8 L160,400.7 L180,399.3 L200,399.0 L220,399.9 L240,401.7 L260,404.0 L280,406.3 L300,408.1 L320,409.0 L340,408.7 L360,407.3 L380,405.2 L400,402.8 L420,400.7 L440,399.3 L460,399.0 L480,399.9 L500,401.7 L520,404.0 L540,406.3 L560,408.1 L580,409.0 L600,408.7 L620,407.3 L640,405.2 L660,402.8 L680,400.7 L700,399.3 L720,399.0 L740,399.9 L760,401.7 L780,404.0 L800,406.3 L820,408.1 L840,409.0 L860,408.7 L880,407.3 L900,405.2 L920,402.8 L940,400.7 L960,399.3 L980,399.0 L1000,399.9 L1020,401.7 L1040,404.0 L1060,406.3 L1080,408.1 L1100,409.0 L1120,408.7 L1140,407.3 L1160,405.2 L1180,402.8 L1200,400.7 L1220,399.3 L1240,399.0 L1260,399.9 L1280,401.7 L1300,404.0 L1320,406.3 L1340,408.1 L1360,409.0 L1380,408.7 L1400,407.3 L1420,405.2 L1440,402.8 L1460,400.7 L1480,399.3 L1500,399.0 L1520,399.9 L1540,401.7 L1560,404.0 L1580,406.3 L1600,408.1 L1600,400 Z" fill="#0E6B78" fill-opacity=".14"/>
+    <path class="w2" d="M0,400 L0,414.7 L20,414.8 L40,413.1 L60,410.4 L80,408.0 L100,407.0 L120,407.9 L140,410.2 L160,412.9 L180,414.7 L200,414.8 L220,413.1 L240,410.4 L260,408.0 L280,407.0 L300,407.9 L320,410.2 L340,412.9 L360,414.7 L380,414.8 L400,413.1 L420,410.4 L440,408.0 L460,407.0 L480,407.9 L500,410.2 L520,412.9 L540,414.7 L560,414.8 L580,413.1 L600,410.4 L620,408.0 L640,407.0 L660,407.9 L680,410.2 L700,412.9 L720,414.7 L740,414.8 L760,413.1 L780,410.4 L800,408.0 L820,407.0 L840,407.9 L860,410.2 L880,412.9 L900,414.7 L920,414.8 L940,413.1 L960,410.4 L980,408.0 L1000,407.0 L1020,407.9 L1040,410.2 L1060,412.9 L1080,414.7 L1100,414.8 L1120,413.1 L1140,410.4 L1160,408.0 L1180,407.0 L1200,407.9 L1220,410.2 L1240,412.9 L1260,414.7 L1280,414.8 L1300,413.1 L1320,410.4 L1340,408.0 L1360,407.0 L1380,407.9 L1400,410.2 L1420,412.9 L1440,414.7 L1460,414.8 L1480,413.1 L1500,410.4 L1520,408.0 L1540,407.0 L1560,407.9 L1580,410.2 L1600,412.9 L1600,400 Z" fill="#0A4259" fill-opacity=".2"/>
+  </g>
+</svg></div>
+<p class="z" data-z>“일어나십시오.”</p>
+<p class="p">그런데 놀랍게도 그 사람이 즉시 나았습니다.</p>
+<p class="p">여기서 우리는 주님의 말씀과 생명의 관계를 볼 수 있습니다.</p>
+<p class="p">사람의 말은 때로 정보를 전달합니다. 하지만 주님의 말씀은 생명을 전달하고 사람을 일으키는 능력이 있습니다.</p>
+<p class="p">죽은 사람에게 생명이 주어지면 일어날 수 있는 것처럼, 주님께서 말씀하실 때 그 사람은 이전과 다른 사람이 되었습니다.</p>
+<p class="p">이것은 요한복음 5장 25절과도 연결됩니다.</p>
+<blockquote class="q" data-r><p>죽은 사람들이 하나님의 아들의 음성을 들을 때가 오고 있는데, 바로 지금입니다. 듣는 사람들은 살 것입니다.</p></blockquote>
+<p class="p">여기서 중요한 것은 하나님의 아들의 음성을 듣는 것입니다.</p>
+<p class="p">주님은 죽음 가운데 있는 사람에게 생명을 주십니다.</p>
+<p class="p">이것이 복음의 본질입니다.</p>
+<p class="p">우리가 스스로를 고쳐서 주님께 나아가는 것이 아닙니다. 주님의 생명이 우리 안에 들어와 우리를 변화시키는 것입니다.</p>
+<p class="p">예를 들어 어두운 방을 생각해 보십시오.</p>
+<p class="p">어둠을 없애기 위해 빗자루로 쓸거나 손으로 밀어낼 필요가 없습니다. 빛이 들어오면 어둠은 물러갑니다.</p>
+<p class="p">마찬가지로 우리 안의 문제를 해결하는 가장 근본적인 길은 자신의 힘으로 어둠과 싸우는 것만이 아닙니다.</p>
+<p class="p">빛이신 주님을 받아들이는 것입니다.</p>
+<p class="ref">요한복음 1장 4절은 말씀합니다.</p>
+<blockquote class="q" data-r><p>그분 안에 생명이 있었으며, 그 생명은 사람들의 빛이었다.</p></blockquote>
+<p class="p">생명은 우리에게 새로운 능력을 주고, 그 생명이 우리 안에서 빛으로 나타날 때 우리의 생활도 변화됩니다.</p>
+<p class="p">그러므로 주님께서 병자에게 “일어나십시오”라고 하신 말씀은 단순한 명령이 아니었습니다.</p>
+<p class="p">그 말씀에는 그를 일으키는 생명의 능력이 있었습니다.</p>
+<p class="key" data-r><span>이것이 종교와 복음의 차이입니다.</span></p>
+<p class="p">종교는 사람에게 무엇을 해야 하는지 알려 줄 수 있습니다. 그러나 생명이신 그리스도는 사람이 할 수 없었던 것을 하도록 사람 안에서 역사하십니다.</p>
+<p class="p">여기서 우리는 한 가지를 더 보아야 합니다.</p>
+<p class="p">예수님께서는 “그대의 자리를 들고 걸어가십시오”라고 하셨습니다.</p>
+<p class="p">과거에는 자리가 그 사람을 붙들고 있었습니다. 그는 그 자리에 누워 있어야 했습니다.</p>
+<p class="p">그러나 이제는 그 사람이 자리를 들고 걸어갑니다.</p>
+<p class="p">과거에는 병자의 무기력함을 보여 주던 자리가 이제는 주님의 생명으로 변화되었다는 증거가 되었습니다.</p>
+<p class="p">이것은 참으로 의미 있는 장면입니다.</p>
+<p class="p">주님을 만나기 전에는 우리가 약함과 실패와 무기력함에 붙잡혀 있을 수 있습니다. 그러나 주님의 생명이 우리 안에서 역사할 때, 이전에 우리를 붙들던 것들이 더 이상 우리를 지배하지 못하게 됩니다.</p>
+<p class="p">우리는 더 이상 과거의 자리에 누워 있는 사람이 아닙니다.</p>
+<p class="p">주님의 생명으로 일어나 걷는 사람이 되는 것입니다.</p></div></section>
+<section class="sec" id="s6" data-tone="gold" data-label="6. 안식일에 일어난 기적"><div class="wrap"><header class="sec-head"><span class="numeral" aria-hidden="true">6</span><h2>안식일에 일어난 기적 — 종교는 규례를 지키지만 생명은 사람을 살립니다</h2></header><p class="ref">요한복음 5장 9~10절입니다.</p>
+<blockquote class="q" data-r><p>그러자 그 사람이 즉시 나아서 자리를 들고 걸어갔다. 그런데 그날은 안식일이었다.</p></blockquote>
+<blockquote class="q" data-r><p>그래서 유대인들은 병이 나은 사람에게 “오늘은 안식일이니 자리를 들고 가는 것은 옳지 않습니다.”라고 하자,</p></blockquote>
+<p class="p">여기서 이야기가 예상하지 못한 방향으로 흘러갑니다.</p>
+<p class="p">38년 동안 누워 있던 사람이 일어났습니다.</p>
+<p class="p">얼마나 기쁜 일입니까?</p>
+<p class="p">그런데 유대인들은 그 사람의 회복을 기뻐하지 않았습니다.</p>
+<p class="p">그들이 가장 먼저 주목한 것은 무엇입니까?</p>
+<p class="p">그 사람이 안식일에 자리를 들고 걸어갔다는 사실이었습니다.</p>
+<p class="p">38년 동안 병들어 있던 사람이 나았는데, 그들에게는 안식일 규례를 어겼다는 것이 더 중요했습니다.</p>
+<p class="p">이것이 요한복음 5장이 보여 주는 종교의 문제입니다.</p>
+<p class="p">종교적인 사람들은 규례를 지키는 데에는 관심이 있었지만, 사람 안에 생명이 들어와 회복되는 것에는 관심이 없었습니다.</p>
+<p class="p">물론 안식일 자체가 잘못된 것은 아닙니다. 하나님께서 주신 안식일의 의미는 사람을 위한 것이었습니다.</p>
+<p class="p">그런데 사람을 위한 안식일이 오히려 사람을 살리신 주님을 대적하는 도구가 되었습니다.</p>
+<p class="p">마가복음 2장 27절에서 주님은 말씀하셨습니다.</p>
+<blockquote class="q" data-r><p>“안식일이 사람을 위해 있는 것이요, 사람이 안식일을 위해 있는 것이 아니니,”.</p></blockquote>
+<p class="p">생각해 보십시오.</p>
+<p class="p">어떤 사람이 오랫동안 굶주리다가 음식을 얻어 살아났습니다. 그런데 주변 사람들이 그 음식을 먹은 시간이 규칙에 맞지 않는다고 비난한다면 얼마나 안타깝겠습니까?</p>
+<p class="p">사람을 살리는 것보다 규칙을 지키는 것을 더 중요하게 여기는 것입니다.</p>
+<p class="p">우리의 신앙생활도 돌아보아야 합니다.</p>
+<p class="p">우리가 성경을 얼마나 알고 있는가, 집회에 얼마나 참석하는가, 봉사를 얼마나 하는가도 중요할 수 있습니다.</p>
+<p class="p">그러나 그 모든 것보다 더 중요한 것은 우리 안에 그리스도의 생명이 자라고 있는가 하는 것입니다.</p>
+<p class="p">말씀을 많이 알면서도 다른 사람을 사랑하지 못하고, 봉사를 많이 하면서도 다른 사람의 약함을 품지 못하고, 종교적인 일은 열심히 하면서도 사람을 생명으로 공급하지 못한다면 우리는 무엇인가 놓치고 있는 것입니다.</p>
+<p class="p">하나님께서 원하시는 것은 단순히 종교적인 활동을 잘하는 사람이 아니라, 그리스도의 생명으로 충만하여 다른 사람에게 생명을 공급하는 사람입니다.</p>
+<p class="p">이것이 베데스다 이야기에서 종교와 생명이 대립하는 이유입니다.</p></div></section>
+<section class="sec" id="s7" data-tone="gold" data-label="7. 나은 사람을 다시 찾아오신 주님"><div class="wrap"><header class="sec-head"><span class="numeral" aria-hidden="true">7</span><h2>나은 사람을 다시 찾아오신 주님 — 육체의 회복보다 더 깊은 회복이 필요합니다</h2></header><p class="ref">요한복음 5장 14절입니다.</p>
+<blockquote class="q" data-r><p>이 일이 있은 후에 예수님께서 성전에서 그 사람을 만나 말씀하셨다. “보십시오, 그대가 나았으니, 더 심한 병이 생기지 않도록 다시는 죄를 짓지 마십시오.”</p></blockquote>
+<p class="p">여기서 또 하나 중요한 장면이 나옵니다.</p>
+<p class="p">예수님께서 병을 고쳐 주신 후 그 사람을 다시 만나셨습니다.</p>
+<p class="p">그런데 왜 주님은 다시 그에게 말씀하셨을까요?</p>
+<p class="p">“더 심한 병이 생기지 않도록 다시는 죄를 짓지 마십시오.”</p>
+<p class="p">이 말씀을 단순히 모든 질병이 개인의 죄 때문에 발생한다는 뜻으로 이해해서는 안 됩니다. 성경은 그렇게 가르치지 않습니다(요 9:1~3).</p>
+<p class="p">여기서 주님은 육체적인 회복만으로 사람의 모든 필요가 충족된 것이 아니라는 사실을 보여 주십니다.</p>
+<p class="p">38년 동안 누워 있던 사람은 이제 걸을 수 있게 되었습니다.</p>
+<p class="p">그러나 사람의 가장 깊은 필요는 육체의 건강만이 아닙니다.</p>
+<p class="p">사람에게는 하나님과의 관계가 회복되어야 하고, 죄의 문제에서 벗어나야 하며, 하나님의 생명으로 살아가는 것이 필요합니다.</p>
+<p class="p">가령 오랫동안 감옥에 갇혀 있던 사람이 있다고 생각해 보십시오.</p>
+<p class="p">어느 날 감옥 문이 열려 밖으로 나왔습니다.</p>
+<p class="p">그것은 분명 기쁜 일입니다.</p>
+<p class="p">그런데 그 사람이 감옥 밖으로 나왔다는 사실만으로 그의 인생 전체가 회복된 것은 아닙니다. 이제는 새로운 삶을 살아야 합니다.</p>
+<p class="p">마찬가지로 주님은 우리를 단순히 어려움에서 건져 내시는 것으로 끝내지 않으십니다.</p>
+<p class="p">우리를 하나님께로 돌이키시고, 그분의 생명 안에서 살도록 이끄십니다.</p>
+<p class="p">이것이 하나님의 경륜의 방향입니다.</p>
+<p class="p">하나님은 죄 용서함을 받은 사람들을 얻으시는 데서 멈추지 않으시고, 그분 자신의 생명을 사람 안에 분배하시어 그분을 표현하는 사람들로 얻기를 원하십니다.</p>
+<p class="p">베드로후서 1장 4절은 우리가 하나님의 본성에 참여하는 사람들이 되었다고 말씀합니다.</p>
+<p class="p">그러므로 복음의 목표는 단지 병이 낫고, 생활이 좋아지고, 어려움이 해결되는 것이 아닙니다.</p>
+<p class="p">하나님께서 사람 안에 들어오셔서 사람의 생명과 생활의 내용이 되시는 것입니다.</p></div></section>
+<section class="sec" id="s8" data-tone="sun" data-label="8. 아들은 생명을 주시는 분이십니다"><div class="wrap"><header class="sec-head"><span class="numeral" aria-hidden="true">8</span><h2>아들은 생명을 주시는 분이십니다 — 베데스다 사건의 가장 깊은 의미</h2></header><p class="p">이제 요한복음 5장 17~21절로 나아가 보겠습니다.</p>
+<blockquote class="q" data-r><p>나의 아버지께서 지금까지 일하고 계시니, 나도 일하고 있습니다. (요 5:17)</p></blockquote>
+<p class="ref">그리고 21절입니다.</p>
+<blockquote class="q" data-r><p>아버지께서 죽은 사람들을 살리시어 생명을 주시는 것같이, 아들도 자기가 원하는 사람에게 생명을 줍니다.</p></blockquote>
+<p class="p">이 말씀은 베데스다 사건 전체를 이해하는 열쇠입니다.</p>
+<p class="p">왜 예수님께서는 안식일에 병자를 고치셨을까요?</p>
+<p class="p">왜 유대인들의 규례보다 한 사람의 회복을 중요하게 여기셨을까요?</p>
+<p class="p">그분은 단순히 기적을 행하는 분이 아니셨기 때문입니다.</p>
+<p class="p">그분은 아버지와 함께 일하시며 사람들에게 생명을 주시는 하나님의 아들이십니다.</p>
+<p class="p">하나님께서는 사람을 창조하셨을 뿐 아니라, 사람 안에 그분 자신의 생명을 주시기를 원하십니다.</p>
+<p class="p">그러므로 예수님께서 베데스다에 오신 것은 단순히 한 사람의 질병을 치료하기 위해서만이 아니었습니다.</p>
+<p class="p">그곳에서 주님은 자신이 누구이신지를 나타내셨습니다.</p>
+<p class="p">물이 움직이기를 기다리는 사람들 가운데 생명이신 분이 오셨습니다.</p>
+<p class="p">사람들은 물을 바라보았지만, 주님은 사람을 바라보셨습니다.</p>
+<p class="p">사람들은 누가 먼저 들어갈 수 있는지를 생각했지만, 주님은 무기력한 사람에게 생명을 주셨습니다.</p>
+<p class="p">사람들은 규례를 지키는 데 관심이 있었지만, 주님은 사람을 살리는 일을 하셨습니다.</p>
+<p class="key" data-r><span>이것이 요한복음 5장의 중심입니다.</span></p></div></section>
+<section class="sec" id="s9" data-tone="sun" data-label="9. 오늘 우리에게 주시는 복음의 메시지"><div class="wrap"><header class="sec-head"><span class="numeral" aria-hidden="true">9</span><h2>오늘 우리에게 주시는 복음의 메시지</h2></header><p class="p">이제 이 이야기를 오늘 우리의 신앙생활에 적용해 보겠습니다.</p>
+<p class="p">베데스다 못에는 세 가지 모습이 있었습니다.</p>
+<p class="p">첫째, 사람들은 물이 움직이기를 기다렸습니다.</p>
+<p class="p">오늘날 사람들도 무엇인가 자신의 인생을 바꾸어 줄 조건을 기다립니다.</p>
+<p class="p">그러나 환경이 바뀐다고 우리의 내적인 생명이 바뀌는 것은 아닙니다.</p>
+<p class="p">둘째, 38년 된 병자는 자신을 도와줄 사람이 없다고 말했습니다.</p>
+<p class="p">우리도 사람의 도움과 자신의 능력에 의지할 때가 많습니다.</p>
+<p class="p">그러나 우리를 근본적으로 살리시는 분은 오직 생명이신 그리스도이십니다.</p>
+<p class="p">셋째, 예수님께서 오셔서 그에게 말씀하셨습니다.</p>
+<p class="z" data-z>“일어나십시오.”</p>
+<p class="p">그 말씀은 그 사람의 삶을 완전히 바꾸었습니다.</p>
+<p class="p">우리에게 필요한 것도 바로 이것입니다.</p>
+<p class="p">그리스도께서 우리 안에서 생명으로 역사하시는 것입니다.</p>
+<p class="ref">요한복음 10장 10절에서 주님은 말씀하셨습니다.</p>
+<blockquote class="q" data-r><p>내가 온 것은 양들이 생명을 얻고 더 풍성히 얻도록 하기 위한 것입니다.</p></blockquote>
+<p class="p">이것이 주님께서 이 땅에 오신 목적입니다.</p>
+<p class="p">우리가 복음을 전할 때도 이 점을 놓치지 않아야 합니다.</p>
+<p class="p">사람들에게 단지 착하게 살라고 말하는 것이 복음의 전부가 아닙니다.</p>
+<p class="p">더 열심히 노력하라고 권하는 것도 복음의 핵심이 아닙니다.</p>
+<p class="p">사람들에게 필요한 분은 예수 그리스도이십니다.</p>
+<p class="p">그분은 우리의 죄를 담당하시고 부활하셨으며, 이제 생명 주시는 영으로 우리 안에 들어오셔서 우리를 새롭게 하십니다.</p></div></section>
+<section class="sec" id="send" data-tone="sun2" data-label="마무리"><div class="wrap"><header class="sec-head"><h2>마무리 — 베데스다에서 예수님을 발견하십시오</h2></header><p class="p">사랑하는 여러분, 베데스다 못의 이야기를 다시 생각해 보십시오.</p>
+<p class="p">38년 된 병자는 그곳에서 오랜 세월 물이 움직이기만 기다렸습니다.</p>
+<p class="p">그에게는 희망이 있었지만 능력이 없었습니다. 낫고 싶은 마음은 있었지만 자신을 일으킬 힘이 없었습니다.</p>
+<p class="p">그런데 어느 날 예수님께서 그곳에 오셨습니다.</p>
+<p class="p">그 사람은 예수님을 찾아간 것이 아니었습니다. 예수님께서 먼저 그를 찾아오셨습니다.</p>
+<p class="p">그리고 그에게 말씀하셨습니다.</p>
+<p class="z" data-z>“일어나 그대의 자리를 들고 걸어가십시오.”</p>
+<p class="p">그 말씀을 들었을 때 그의 인생은 달라졌습니다.</p>
+<p class="key" data-r><span>이것이 복음입니다.</span></p>
+<p class="p">우리도 어쩌면 오랫동안 자신의 베데스다 못에 누워 있었는지 모릅니다.</p>
+<p class="p">어떤 사람은 물질이라는 못에, 어떤 사람은 자신의 성공이라는 못에, 어떤 사람은 사람들의 인정이라는 못에, 또 어떤 사람은 종교적인 열심이라는 못에 누워 있을 수 있습니다.</p>
+<p class="p">그것이 우리를 살려 줄 것이라고 생각하면서 계속 기다리고 있었을지도 모릅니다.</p>
+<p class="p">그러나 오늘 주님은 우리에게 말씀하십니다.</p>
+<p class="z" data-z>“더 이상 그것만 바라보지 마십시오. 생명이신 내가 여기에 있습니다.”</p>
+<p class="key" data-r><span>복음은 우리가 얼마나 오랫동안 누워 있었는가를 묻지 않습니다. 우리가 얼마나 실패했는가를 따지지 않습니다.</span></p>
+<p class="key" data-r><span>생명이신 그리스도께서 우리에게 오셨다는 것이 중요합니다.</span></p>
+<p class="p">이제 우리는 물이 움직이기를 기다리는 사람이 아니라, 우리 안에 오신 그리스도를 누리고 그분의 생명으로 살아가는 사람이 되어야 합니다.</p>
+<p class="p">그리고 주님께서 우리를 일으키신 목적은 단지 우리 자신의 삶을 편안하게 만들어 주시기 위한 것이 아닙니다.</p>
+<p class="p">우리 안에 그리스도께서 자라시고, 그리스도의 생명이 우리를 통해 나타나며, 마침내 하나님께서 사람 안에서 표현되시는 것입니다.</p>
+<p class="p">베데스다의 기적은 한 사람의 병이 나은 사건으로 끝나지 않습니다. 생명이신 하나님의 아들께서 사람에게 오셔서 사람을 살리시는 하나님의 경륜을 보여 주는 사건입니다.</p></div></section>
+<section class="sec" id="sref" data-tone="paper" data-label="더 깊이 살펴볼 말씀과 참고 자료"><div class="wrap"><header class="sec-head"><h2>더 깊이 살펴볼 말씀과 참고 자료</h2></header><p class="p">요한복음 5장의 이 사건은 위트니스 리의 《요한복음 라이프 스타디》 메시지 14, <strong>「무기력한 사람들의 필요 — 생명의 소생시키심」</strong>에서 더욱 깊이 다루고 있습니다. 특히 종교적인 방법과 생명의 역사의 차이를 살펴보는 데 도움이 됩니다.</p>
+<ul class="refs">
+<li>《요한복음 라이프 스타디》 목차 및 메시지 14</li>
+<li>Living Stream Ministry — 요한복음 라이프 스타디</li>
+<li><a href="https://www.rv.or.kr/read_recovery.php?bibleVer=1&amp;bibleSelOp=4&amp;bibChapt=5&amp;bibVerse=1" target="_blank" rel="noopener">회복역 요한복음 5장</a></li>
+</ul>
+<p class="p">개인적으로 한 가지 질문을 던져 보겠습니다.</p>
+<p class="z" data-z>“여러분은 지금 무엇이 움직이기를 기다리고 계십니까? 아니면 이미 여러분을 찾아오신 생명이신 예수 그리스도를 만나셨습니까?”</p>
+<p class="p">이 이야기는 사람의 마음이 머물러 있는 자신의 자리와 환경에서 주님 자신에게로 돌이키게 하는 좋은 시작이 될 것입니다.</p></div></section>
+
+<section class="sec scripture" id="sscr" data-tone="paper" data-label="본문 말씀">
+  <div class="wrap">
+    <h2 class="sc-book">요한복음<br>5장</h2>
+    <h3 class="sc-h">4. 무기력한 사람들의 필요 ― 생명이 사람들을 소생시키심 ― 5:1-47</h3><h4 class="sc-sub">a. 종교가 율법을 지키게 하는 것은 충분하지 않으나 아들께서 생명을 주시는 것은 충분함 ― 5:1-9</h4><p class="sc-v"><sup>1</sup>이 일이 있은 후에 유대인의 명절이 되어, 예수님께서 예루살렘에 올라가셨다.</p><p class="sc-v"><sup>2</sup>예루살렘에 있는 ‘양 문’ 가까이에 히브리 말로 베데스다라는 못이 있고 거기에 주랑 다섯이 있는데,</p><p class="sc-v"><sup>3</sup>그 안에 수많은 병든 이, 눈먼 이, 다리 저는 이, 손발이 오그라든 이들이 누워, 물이 움직이기를 기다리고 있었다.</p><p class="sc-v"><sup>4</sup>왜냐하면 천사가 때때로 못에 내려와 물을 휘저어 놓는데, 물이 움직인 다음 제일 먼저 들어가는 사람은 어떤 병에 걸렸든지 낫게 되었기 때문이다.</p><p class="sc-v"><sup>5</sup>거기에 병든 지 삼십팔 년 된 한 사람이 있었다.</p><p class="sc-v"><sup>6</sup>예수님께서 그 사람이 누워 있는 것을 보시고, 또 이미 오랫동안 그런 상태로 있어 온 것을 아시고 “그대가 낫기를 원하십니까?”라고 하시니,</p><p class="sc-v"><sup>7</sup>그 병든 사람이 예수님께 대답하였다. “선생님, 물이 휘저어질 때에 나를 못에 넣어 주는 사람이 없습니다. 그래서 내가 가는 동안 다른 사람이 나보다 먼저 내려갑니다.”</p><p class="sc-v"><sup>8</sup>예수님께서 그에게 말씀하셨다. “일어나 그대의 자리를 들고 걸어가십시오.”</p><p class="sc-v"><sup>9</sup>그러자 그 사람이 즉시 나아서 자리를 들고 걸어갔다. 그런데 그날은 안식일이었다.</p><h4 class="sc-sub">b. 종교는 생명을 대적함 ― 5:10-16</h4><p class="sc-v"><sup>10</sup>그래서 유대인들은 병이 나은 사람에게 “오늘은 안식일이니 자리를 들고 가는 것은 옳지 않습니다.”라고 하자,</p><p class="sc-v"><sup>11</sup>그가 그들에게 대답하였다. “나를 낫게 해 주신 그분께서 나에게 ‘그대의 자리를 들고 걸어가십시오.’라고 말씀하셨습니다.”</p><p class="sc-v"><sup>12</sup>그들이 그에게 물었다. “자리를 들고 걸어가라고 한 사람이 누구입니까?”</p><p class="sc-v"><sup>13</sup>그러나 병이 나은 사람은 그분께서 누구이신지 알지 못하였다. 왜냐하면 그곳에 사람이 많으므로 예수님께서 이미 떠나셨기 때문이다.</p><p class="sc-v"><sup>14</sup>이 일이 있은 후에 예수님께서 성전에서 그 사람을 만나 말씀하셨다. “보십시오, 그대가 나았으니, 더 심한 병이 생기지 않도록 다시는 죄를 짓지 마십시오.”</p><p class="sc-v"><sup>15</sup>그 사람이 가서, 유대인들에게 자기를 낫게 하신 분은 예수님이셨다고 말하였다.</p><p class="sc-v"><sup>16</sup>그래서 유대인들이 예수님을 박해하고 죽이려 하였는데, 이것은 예수님께서 안식일에 이러한 일들을 하셨기 때문이다.</p><h4 class="sc-sub">c. 생명을 주시는 것과 심판을 집행하시는 것에서 아들은 아버지와 동등하심 ― 5:17-30</h4><p class="sc-v"><sup>17</sup>그러나 예수님께서 그들에게 대답하셨다. “나의 아버지께서 지금까지 일하고 계시니, 나도 일하고 있습니다.”</p><p class="sc-v"><sup>18</sup>이 때문에 유대인들이 더욱 예수님을 죽이려고 하였는데, 왜냐하면 그분께서 안식일을 어기셨을 뿐 아니라, 하나님을 그분의 친아버지라고 부르심으로써 그분 자신을 하나님과 동등한 위치에 두셨기 때문이다.</p><p class="sc-v"><sup>19</sup>그때에 예수님께서 그들에게 말씀하셨다. “내가 진실로 진실로 여러분에게 말합니다. 아들은 아버지께서 하시는 일을 보지 않고는 아무것도 스스로 할 수 없습니다. 왜냐하면 아버지께서 무엇을 하시든지 아들도 그와 같이 하기 때문입니다.</p><p class="sc-v"><sup>20</sup>아버지께서 아들을 사랑하시므로 자신이 하시는 모든 일을 아들에게 보여 주시며, 또 이보다 더 큰 일들을 아들에게 보여 주셔서 여러분을 놀라게 하실 것입니다.</p><p class="sc-v"><sup>21</sup>아버지께서 죽은 사람들을 살리시어 생명을 주시는 것같이, 아들도 자기가 원하는 사람에게 생명을 줍니다.</p>
+  </div>
+</section>
+</main>
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var TONES = {water:'#EAF3F6',still:'#E2EBEE',dawn:'#F1F6F3',gold:'#FFF8E4',sun:'#FFF5D6',sun2:'#FFF0BE',paper:'#F7F9F5'};
+
+  function countTo(el, to, dur){
+    if(reduce){ el.textContent = to; return; }
+    var t0 = null;
+    function step(ts){
+      if(!t0) t0 = ts;
+      var p = Math.min((ts - t0) / dur, 1);
+      var e = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(to * e);
+      if(p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+
+  /* hero counter */
+  var hc = document.querySelector('[data-count]');
+  if(hc) setTimeout(function(){ countTo(hc, 38, 2600); }, 300);
+
+  /* split Z lines into letters */
+  document.querySelectorAll('.z[data-z]').forEach(function(p){
+    var text = p.textContent; p.setAttribute('aria-label', text);
+    p.textContent = '';
+    var i = 0;
+    text.split(' ').forEach(function(word, wi, arr){
+      var w = document.createElement('span'); w.className = 'w'; w.setAttribute('aria-hidden','true');
+      Array.from(word).forEach(function(ch){
+        var c = document.createElement('span'); c.className = 'c'; c.textContent = ch;
+        c.style.setProperty('--i', Math.min(i++, 70)); w.appendChild(c);
+      });
+      p.appendChild(w);
+      if(wi < arr.length - 1){ var s = document.createElement('span'); s.className = 'sp'; s.setAttribute('aria-hidden','true'); s.textContent = ' '; p.appendChild(s); i++; }
+    });
+  });
+
+  /* generic reveal */
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold:.35});
+  document.querySelectorAll('[data-r],[data-z],[data-seek]').forEach(function(el){ if(reduce) el.classList.add('in'); else io.observe(el); });
+
+  /* 38 years */
+  var yrs = document.querySelector('[data-years]');
+  if(yrs){
+    var bars = yrs.querySelectorAll('.yr-bars i'), num = yrs.querySelector('.yr-num b');
+    var yio = new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(!e.isIntersecting) return; yio.disconnect();
+        if(reduce){ bars.forEach(function(b){ b.classList.add('on'); }); bars[bars.length-1].classList.add('last'); num.textContent = 38; return; }
+        countTo(num, 38, 38 * 70);
+        bars.forEach(function(b, i){ setTimeout(function(){ b.classList.add('on'); if(i === bars.length - 1) b.classList.add('last'); }, i * 70); });
+      });
+    }, {threshold:.4});
+    yio.observe(yrs);
+  }
+
+  /* rise stage */
+  var stage = document.querySelector('[data-stage]');
+  if(stage){
+    var sio = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ stage.classList.add('go'); sio.disconnect(); } });
+    }, {threshold:.6});
+    if(reduce) stage.classList.add('go'); else sio.observe(stage);
+    stage.addEventListener('click', function(){
+      stage.classList.remove('go'); void stage.offsetWidth;
+      setTimeout(function(){ stage.classList.add('go'); }, 60);
+    });
+  }
+
+  /* tone + progress + dots */
+  var secs = Array.prototype.slice.call(document.querySelectorAll('section[data-tone]'));
+  var dots = {};
+  document.querySelectorAll('[data-dot]').forEach(function(a){ dots[a.getAttribute('data-dot')] = a; });
+  var tio = new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(!e.isIntersecting) return;
+      document.body.style.setProperty('--bg', TONES[e.target.getAttribute('data-tone')] || TONES.water);
+      Object.keys(dots).forEach(function(k){ dots[k].classList.toggle('on', k === e.target.id); });
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  secs.forEach(function(s){ tio.observe(s); });
+
+  var bar = document.querySelector('.progress i');
+  function prog(){
+    var h = document.documentElement.scrollHeight - innerHeight;
+    bar.style.width = (h > 0 ? (scrollY / h) * 100 : 0) + '%';
+  }
+  addEventListener('scroll', prog, {passive:true}); prog();
+})();
+
+</script>
+</body>
+</html>
