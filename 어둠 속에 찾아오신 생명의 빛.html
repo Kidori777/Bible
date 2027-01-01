@@ -572,4 +572,15 @@ details{background:#fff3c9;padding:12px 18px;border-radius:10px}summary{font-wei
 <p>한 문장으로 정리하면 이렇습니다.</p>
 <p>죄인을 구원하신 그리스도는 그 죄인이 앞으로 걸어가야 할 길을 비추시는 분이시며, 그 길을 걸어갈 수 있도록 자신의 생명을 공급하시는 세상의 빛이십니다.</p></article></main><div id="bar"></div><div id="zoom"><button data-d="-2">가−</button><button data-d="2">가+</button></div>
 <script>let s=18;document.querySelectorAll('#zoom button').forEach(b=>b.onclick=()=>{s=Math.min(28,Math.max(15,s+Number(b.dataset.d)));document.body.style.setProperty('--s',s+'px')});
-addEventListener('scroll',()=>{const h=document.documentElement;document.getElementById('bar').style.width=100*h.scrollTop/(h.scrollHeight-h.clientHeight)+'%'});</script></body></html>
+addEventListener('scroll',()=>{const h=document.documentElement;document.getElementById('bar').style.width=100*h.scrollTop/(h.scrollHeight-h.clientHeight)+'%'});</script><style>#zoom{display:flex;gap:4px;left:8px;right:8px;justify-content:flex-end;pointer-events:none}#zoom button{pointer-events:auto}main{padding-bottom:120px}
+#menu{position:fixed;inset:0 0 70px;overflow:auto;background:#fffdf7;padding:20px;z-index:5}#menu[hidden]{display:none}</style>
+<div id="menu" hidden></div>
+<script>(()=>{const z=document.getElementById('zoom'),m=document.getElementById('menu'),K='john8-pos';
+const H=()=>document.documentElement.scrollHeight,pos=()=>scrollY/H(),go=r=>scrollTo(0,r*H());
+let back=0;try{back=Number(localStorage.getItem(K))||0}catch(e){}
+const mk=(t,f)=>{const b=document.createElement('button');b.textContent=t;b.onclick=f;z.prepend(b);return b};
+const r=mk('읽던 곳',()=>{const t=back;back=pos();m.hidden=true;go(t)});r.hidden=!back;
+mk('차례',()=>{m.hidden=!m.hidden});
+m.append(document.querySelector('details nav').cloneNode(true));
+document.addEventListener('click',e=>{if(e.target.closest('nav a')){back=pos();r.hidden=false;m.hidden=true}});
+addEventListener('scroll',()=>{if(scrollY>300)try{localStorage.setItem(K,pos())}catch(e){}})})();</script></body></html>
